@@ -12,7 +12,8 @@ If you have **docker** and **docker-compose** you can use only this command
 docker compose up
 ```
 
-**Note:** If you are updating `config.yml` or `_config.dev.yml` please **restart** container.
+Open <http://localhost:4000>. Restart the container after changing
+`_config.yml` or `_config.dev.yml`.
 
 # Install ruby and run on your host
 
@@ -20,7 +21,7 @@ If you want install all environment on your desktop you need to install **ruby**
 
 https://gorails.com/setup/ubuntu/20.04#ruby-rbenv
 * Using rbenv
-* version 2.7.3
+* Install the Ruby version in `.ruby-version`, matching the [GitHub Pages dependency list](https://pages.github.com/versions/) used for this setup.
 
 When is done, please run:
 
@@ -31,10 +32,24 @@ bundle
 to run on your local machine, please execute:
 
 ```
-rake serve
+bundle exec jekyll serve --config _config.yml,_config.dev.yml
 ```
 
-eq of: `bundle exec jekyll serve --config _config.yml,_config.dev.yml --incremental --livereload`
+## Preview a pull request on iPad
+
+1. In Safari, open the pull request on GitHub and select **Code → Codespaces → +**.
+2. Wait for the container setup and `bundle install` to finish. In the Codespace terminal, run:
+
+   ```sh
+   bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml
+   ```
+
+3. In **Ports**, find port **4000** and select **Open in Browser**. Keep the port private.
+4. Stop the Codespace at <https://github.com/codespaces> when finished.
+
+The preview does not publish to rnext.it. The PR workflow builds and checks
+the site without deploying it. The standalone `/jetson_stats/` documentation
+is a separate public site and is not served by this preview.
 
 # Theme reference
 

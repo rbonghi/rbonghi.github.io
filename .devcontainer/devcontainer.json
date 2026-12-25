@@ -1,0 +1,12 @@
+{
+  "name": "rnext.it — Jekyll preview",
+  "image": "ruby:3.3.4-bookworm",
+  "postCreateCommand": "bundle install",
+  "forwardPorts": [4000],
+  "portsAttributes": {
+    "4000": {
+      "label": "rnext.it preview",
+      "onAutoForward": "notify"
+    }
+  }
+}
