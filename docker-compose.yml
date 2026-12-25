@@ -1,9 +1,14 @@
 
 services:
   site:
-    image: jekyll/jekyll
-    command: rake serve
-    network_mode: host
+    image: ruby:3.3.4-bookworm
+    working_dir: /site
+    command: sh -c 'bundle install && bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml'
+    ports:
+      - "127.0.0.1:4000:4000"
     volumes:
-      - .:/srv/jekyll
-      - ./vendor/bundle:/usr/local/bundle
+      - .:/site
+      - bundle:/usr/local/bundle
+
+volumes:
+  bundle:

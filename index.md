@@ -1,5 +1,6 @@
 ---
 layout: splash
+permalink: /
 title: "rnext"
 excerpt: "I'm Raffaello Bonghi an Italian enthusiastic robotics engineer, born in the eternal city of 🛵 Rome."
 tagline: "Robotics & Automation<br/> <small>Welcome to <b>Raffaello Bonghi</b> website!</small>"
@@ -35,7 +36,7 @@ feature_row:
     alt: "jetson-stats"
     title: "📊 jetson-stats"
     excerpt: "Simple package for monitoring and control your NVIDIA Jetson [Orin, Xavier, Nano, TX] series"
-    url: "jetson_stats"
+    url: "/jetson_stats/"
     btn_label: "Install"
     btn_class: "btn--success"
 footer: 
