@@ -2,6 +2,8 @@
 services:
   site:
     image: ruby:3.3.4-bookworm
+    environment:
+      JEKYLL_ENV: preview
     working_dir: /site
     command: sh -c 'bundle install && bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml'
     ports:

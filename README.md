@@ -4,52 +4,40 @@ My personal website
 
 To open the website go to [https://rnext.it/](https://rnext.it/)
 
-# Run locally
+## Local preview
 
-If you have **docker** and **docker-compose** you can use only this command
+With Docker Compose v2, run `docker compose up` and open <http://localhost:4000>.
+Alternatively, use Ruby from `.ruby-version` and Bundler:
 
-```
-docker compose up
-```
-
-Open <http://localhost:4000>. Restart the container after changing
-`_config.yml` or `_config.dev.yml`.
-
-# Install ruby and run on your host
-
-If you want install all environment on your desktop you need to install **ruby**:
-
-https://gorails.com/setup/ubuntu/20.04#ruby-rbenv
-* Using rbenv
-* Install the Ruby version in `.ruby-version`, matching the [GitHub Pages dependency list](https://pages.github.com/versions/) used for this setup.
-
-When is done, please run:
-
-```
-bundle
+```sh
+bundle install
+JEKYLL_ENV=preview bundle exec jekyll serve --config _config.yml,_config.dev.yml
 ```
 
-to run on your local machine, please execute:
+Restart Jekyll after configuration changes. The preview environment keeps
+search results on the browser's origin instead of the server's bind address.
 
-```
-bundle exec jekyll serve --config _config.yml,_config.dev.yml
-```
+## Preview a pull request in Codespaces
 
-## Preview a pull request on iPad
-
-1. In Safari, open the pull request on GitHub and select **Code → Codespaces → +**.
-2. Wait for the container setup and `bundle install` to finish. In the Codespace terminal, run:
+1. Create a codespace for the PR branch, or open an existing one on that branch.
+2. In an existing codespace, stop Jekyll and run `git pull --ff-only`.
+3. In the terminal, run:
 
    ```sh
-   bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml
+   bundle install
+   JEKYLL_ENV=preview bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml
    ```
 
-3. In **Ports**, find port **4000** and select **Open in Browser**. Keep the port private.
-4. Stop the Codespace at <https://github.com/codespaces> when finished.
+4. In **Ports**, open private port **4000** in the browser. Do not browse to
+   `0.0.0.0`. Stop the codespace at <https://github.com/codespaces> when done.
 
-The preview does not publish to rnext.it. The PR workflow builds and checks
-the site without deploying it. The standalone `/jetson_stats/` documentation
-is a separate public site and is not served by this preview.
+**Posts** opens the yearly archive at `/posts/`, with category and tag views.
+The separate paginated listing is at `/blog/`, not in the main menu.
+The original relative Install link targets `jetson_stats`; the documentation
+is hosted separately and isn't built by this repository.
+
+The PR workflow checks production and preview builds without deploying.
+To run the same route checks after a local build: `python3 scripts/check_site.py _site`.
 
 # Theme reference
 

@@ -8,6 +8,7 @@ permissions:
 
 jobs:
   build:
+    timeout-minutes: 10
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
@@ -21,5 +22,12 @@ jobs:
           JEKYLL_ENV: production
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
         run: bundle exec jekyll build --safe
-      - name: Check public routes and homepage links
+      - name: Check production routes, archives, pagination and search
         run: python3 scripts/check_site.py _site
+      - name: Check preview links behind a forwarded port
+        env:
+          JEKYLL_ENV: preview
+          JEKYLL_GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          bundle exec jekyll build --safe --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
+          python3 scripts/check_site.py "$RUNNER_TEMP/preview"
