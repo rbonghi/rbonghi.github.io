@@ -83,41 +83,30 @@ def check(root):
         errors.append(f"Missing homepage link: {route}")
     for route in sorted((MENU - ARCHIVES) | {"/contact/"}):
         read(route)
-    archived = set()
+    archived = []
     for route in sorted(ARCHIVES):
         archive = read(route)
         if route == "/posts/":
-            archived.update(archive.posts)
+            archived = archive.posts
         for missing in sorted(ARCHIVES - {route} - archive.buttons):
             errors.append(f"Missing archive button: {route} -> {missing}")
 
-    # The blog is separate from the main menu. Check every generated page.
-    numbers = sorted(int(p.name[4:]) for p in (root / "blog").glob("page*")
-                     if p.is_dir() and p.name[4:].isdigit())
-    if not numbers or numbers != list(range(2, len(numbers) + 2)):
-        errors.append("Missing or nonconsecutive blog pagination")
-    routes = ["/blog/"] + [f"/blog/page{n}/" for n in numbers]
-    # The published homepage paginator linked through page 20 before the move.
-    for n in range(2, 21):
-        target = f"/blog/page{n}/"
-        if target not in routes:
-            errors.append(f"Missing legacy redirect destination: {target}")
-        read(f"/page{n}/", redirect_to=target)
-    seen = set()
-    for i, route in enumerate(routes):
-        page = read(route)
-        for neighbor in (i - 1, i + 1):
-            if 0 <= neighbor < len(routes) and routes[neighbor] not in page.links:
-                errors.append(f"Missing pagination link: {route} -> {routes[neighbor]}")
-        if not 1 <= len(page.posts) <= 5 or (i < len(routes) - 1 and len(page.posts) != 5):
-            errors.append(f"Unexpected post count on {route}: {len(page.posts)}")
-        for post in page.posts:
-            if post in seen:
-                errors.append(f"Duplicate paginated post: {post}")
-            seen.add(post)
+    read("/blog/", redirect_to="/posts/")
+    if home.posts != archived[:2] or "/posts/" not in home.links:
+        errors.append("Expected the two latest posts and the full archive link on the splash")
+    if not archived or len(archived) != len(set(archived)):
+        errors.append("Empty or duplicate Posts archive")
 
-    if archived != seen:
-        errors.append(f"Archive and blog disagree: {sorted(archived ^ seen)}")
+    # The splash replaces page one. Subsequent pages keep their original offsets.
+    size = 5
+    routes = ["/"] + [f"/page{n}/" for n in range(2, (len(archived) + size - 1) // size + 1)]
+    for i, route in enumerate(routes[1:], start=1):
+        page = read(route)
+        if page.posts != archived[i * size:(i + 1) * size]:
+            errors.append(f"Wrong post order or count on {route}")
+        for neighbor in (i - 1, i + 1):
+            if neighbor < len(routes) and routes[neighbor] not in page.links:
+                errors.append(f"Missing pagination link: {route} -> {routes[neighbor]}")
 
     store = root / "assets/js/lunr/lunr-store.js"
     if not store.is_file():
@@ -127,7 +116,7 @@ def check(root):
         if not any(urlsplit(url).path.rstrip("/") == "/posts" for url in urls):
             errors.append("Lunr is missing the static Posts archive")
         if any(re.fullmatch(r"/(?:blog(?:/page\d+)?|page\d+)/?", urlsplit(url).path) for url in urls):
-            errors.append("Lunr includes duplicate blog listing pages")
+            errors.append("Lunr includes redirect or pagination pages")
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
     return errors
