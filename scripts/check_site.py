@@ -9,10 +9,9 @@ from urllib.parse import urljoin, urlsplit
 ORIGIN = "https://rnext.it"
 ROUTES = (
     "/", "/raffaello-bonghi/", "/contact/", "/robot/", "/sport/",
-    "/project/", "/review/", "/posts/", "/jetson_stats/",
+    "/project/", "/review/", "/posts/", "/blog/",
 )
-HOME_LINKS = set(ROUTES) - {"/"}
-LEGACY_ROUTES = ("/blog/", *(f"/page{n}/" for n in range(2, 21)))
+HOME_LINKS = (set(ROUTES) - {"/"}) | {"/jetson_stats/"}
 
 
 class Page(HTMLParser):
@@ -42,7 +41,7 @@ def parse_page(root, route):
 def check(root):
     errors = []
     pages = {}
-    for route in (*ROUTES, *LEGACY_ROUTES):
+    for route in (*ROUTES, "/blog/page2/"):
         try:
             pages[route] = parse_page(root, route)
         except FileNotFoundError:
@@ -57,15 +56,14 @@ def check(root):
         for route in sorted(HOME_LINKS - paths):
             errors.append(f"Homepage link missing: {route}")
 
-    for route in LEGACY_ROUTES:
-        if route in pages:
-            targets = [
-                urlsplit(urljoin(ORIGIN + route, value.split("=", 1)[1].strip(" \"'")))
-                for value in pages[route].refresh
-                if "=" in value
-            ]
-            if not any(url.hostname == "rnext.it" and url.path == "/posts/" for url in targets):
-                errors.append(f"Legacy route must redirect to /posts/: {route}")
+    for route, target in (("/blog/", "/blog/page2/"), ("/blog/page2/", "/blog/")):
+        if route not in pages:
+            continue
+        page = pages[route]
+        if page.refresh:
+            errors.append(f"Unexpected blog redirect: {route}")
+        if not any(urljoin(ORIGIN + route, href) == ORIGIN + target for href in page.links):
+            errors.append(f"Missing pagination link: {route} -> {target}")
 
     return errors
 
@@ -74,4 +72,4 @@ if __name__ == "__main__":
     errors = check(Path(sys.argv[1] if len(sys.argv) > 1 else "_site"))
     if errors:
         sys.exit("\n".join(errors))
-    print("Verified homepage, main routes, and legacy post redirects.")
+    print("Verified homepage, main routes, and blog pagination.")
