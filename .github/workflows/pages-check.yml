@@ -24,7 +24,7 @@ jobs:
         run: bundle exec jekyll build --safe
       - name: Check production routes, archives, pagination and search
         run: python3 scripts/check_site.py _site
-      - name: Check preview links behind a forwarded port
+      - name: Build and check the preview configuration
         env:
           JEKYLL_ENV: preview
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}

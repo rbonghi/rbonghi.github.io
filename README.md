@@ -75,7 +75,9 @@ The separate paginated listing is at `/blog/`, not in the main menu.
 The original relative Install link targets `jetson_stats`; the documentation
 is hosted separately and isn't built by this repository.
 
-The PR workflow checks production and preview builds without deploying.
+The PR workflow builds both configurations without deploying. It checks generated
+files, not a running Codespace. The theme follows upstream as on the original site;
+Ruby is fixed across Docker, Codespaces and CI to keep the runtimes consistent.
 To run the same route checks after a local build: `python3 scripts/check_site.py _site`.
 
 # Theme reference

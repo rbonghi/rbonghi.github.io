@@ -1,8 +1,7 @@
 # minimal mistakes Jekyll reference
 # https://github.com/mmistakes/minimal-mistakes/blob/master/docs/_config.yml
 
-# Keep the theme revision fixed for Pages and preview builds.
-remote_theme: mmistakes/minimal-mistakes@fc49a0a119f2d447665f4f2f5a6c3d0ca8e13b14
+remote_theme: mmistakes/minimal-mistakes
 
 minimal_mistakes_skin: "air"
 

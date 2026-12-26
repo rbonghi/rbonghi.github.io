@@ -16,6 +16,8 @@ class Page(HTMLParser):
         super().__init__()
         self.route = route
         self.links = set()
+        self.in_menu = False
+        self.menu = []
         self.buttons = set()
         self.posts = []
         self.text = []
@@ -23,6 +25,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "nav":
+            self.in_menu = attrs.get("id") == "site-nav"
         if tag == "meta" and attrs.get("http-equiv", "").lower() == "refresh":
             self.redirect = True
         if tag != "a" or not attrs.get("href"):
@@ -32,10 +36,16 @@ class Page(HTMLParser):
             return
         path = target.path.rstrip("/") + "/"
         self.links.add(path)
+        if self.in_menu and path != "/":
+            self.menu.append(path)
         if "btn" in attrs.get("class", "").split():
             self.buttons.add(path)
         if "permalink" in attrs.get("rel", "").split():
             self.posts.append(path)
+
+    def handle_endtag(self, tag):
+        if tag == "nav":
+            self.in_menu = False
 
     def handle_data(self, data):
         self.text.append(data)
@@ -55,15 +65,25 @@ def check(root):
             errors.append(f"Unexpected redirect: {route}")
         return page
 
+    for name in ("AGENTS.md", "AGENTS.html", "Gemfile", "Gemfile.lock", "docker-compose.yml",
+                 "rakefile", "scripts/check_site.py", ".devcontainer/devcontainer.json"):
+        if (root / name).exists():
+            errors.append(f"Development file published: {name}")
+
     home = read("/")
     if "Robotics & Automation" not in "".join(home.text):
         errors.append("Expected splash homepage at /")
-    for route in sorted((MENU | {"/contact/", "/jetson_stats/"}) - home.links):
+    if set(home.menu) != MENU or len(home.menu) != len(MENU):
+        errors.append(f"Unexpected primary menu: {home.menu}")
+    for route in sorted({"/contact/", "/jetson_stats/"} - home.links):
         errors.append(f"Missing homepage link: {route}")
     for route in sorted((MENU - ARCHIVES) | {"/contact/"}):
         read(route)
+    archived = set()
     for route in sorted(ARCHIVES):
         archive = read(route)
+        if route == "/posts/":
+            archived.update(archive.posts)
         for missing in sorted(ARCHIVES - {route} - archive.buttons):
             errors.append(f"Missing archive button: {route} -> {missing}")
 
@@ -86,6 +106,9 @@ def check(root):
                 errors.append(f"Duplicate paginated post: {post}")
             seen.add(post)
 
+    if archived != seen:
+        errors.append(f"Archive and blog disagree: {sorted(archived ^ seen)}")
+
     store = root / "assets/js/lunr/lunr-store.js"
     if not store.is_file():
         errors.append("Missing Lunr store")
@@ -93,7 +116,7 @@ def check(root):
         urls = re.findall(r'"url"\s*:\s*"([^"]+)"', store.read_text(encoding="utf-8"))
         if not any(urlsplit(url).path.rstrip("/") == "/posts" for url in urls):
             errors.append("Lunr is missing the static Posts archive")
-        if any(re.fullmatch(r"/blog/page\d+/?", urlsplit(url).path) for url in urls):
+        if any(re.fullmatch(r"/blog(?:/page\d+)?/?", urlsplit(url).path) for url in urls):
             errors.append("Lunr includes duplicate blog listing pages")
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
@@ -104,4 +127,4 @@ if __name__ == "__main__":
     errors = check(Path(sys.argv[1] if len(sys.argv) > 1 else "_site"))
     if errors:
         sys.exit("\n".join(errors))
-    print("Verified splash, routes, archive buttons, pagination and Lunr.")
+    print("Verified splash, primary menu, development exclusions, routes, archive buttons, pagination and Lunr.")
