@@ -1,0 +1,35 @@
+# Working on rnext.it
+
+These instructions apply throughout the repository.
+
+## General engineering rules
+
+- Start from the user's latest goal. For a question or review, explain findings without changing files. For an implementation, make the smallest complete change.
+- Before removing or replacing anything, trace its purpose and consumers. Preserve user edits, existing commands, public URLs, SEO metadata and integrations unless the requested change requires otherwise.
+- Prefer native platform features. Add a dependency, workflow, abstraction or version pin only for a demonstrated need. Explain the trade-off.
+- Resolve routine technical issues independently. Ask before changing product behavior or architecture when the user has not made that decision. Do not merge or deploy without explicit approval.
+- When requirements change, revisit the whole PR. Remove obsolete work introduced by the PR, not unrelated existing features. Update affected configuration, documentation, tests and PR description together.
+- Review the final diff against the PR base, not just the previous commit. For each changed file, explain why it is still needed. Check for broken links, duplicate outputs and unintended behavior changes.
+- Report what changed, what was actually tested and what remains unverified. Distinguish syntax checks, simulated tests, real builds and browser checks.
+
+## Site conventions
+
+- Keep GitHub Pages' native Jekyll publishing model and Minimal Mistakes. PR checks must not deploy. Keep development files, including AGENTS.md, out of the generated site.
+- Preserve the splash as the only homepage at `/`. Keep **Posts** pointing to `/posts/` with the existing year, category and tag navigation. Do not add a competing menu item or duplicate archive buttons.
+- Treat pagination as a separate decision from menu visibility. Before changing it, check the template, generated routes, inbound links, redirects, Lunr results and tests. Do not invent a range of legacy redirects.
+- Keep Lunr search local. Check static pages and avoid duplicate search results. The external jetson_stats documentation is not built here; preserve the original Install link unless asked to change it.
+- Support local Ruby, Docker Compose and Codespaces. Preserve `bundle exec rake serve` and document any environment-specific differences in README.md. Keep forwarded ports private.
+
+## Verification
+
+Run the checks relevant to the change from the repository root. For site or build changes, use full builds, not incremental output:
+
+```sh
+bundle install
+JEKYLL_ENV=production bundle exec jekyll build --safe
+python3 scripts/check_site.py _site
+JEKYLL_ENV=preview bundle exec jekyll build --safe --config _config.yml,_config.dev.yml
+python3 scripts/check_site.py _site
+```
+
+If local dependencies are unavailable, check the PR workflow for the exact commit. Do not claim success from a previous run. For UI changes, also test the affected pages at desktop and mobile widths when possible. A passing build does not verify video playback, external destinations or LiveReload.

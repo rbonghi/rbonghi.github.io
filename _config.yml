@@ -98,6 +98,7 @@ include:
   - _pages
   - ads.txt
 exclude:
+  - AGENTS.md
   - README.md
   - LICENSE
   - Gemfile
