@@ -28,7 +28,7 @@ class Page(HTMLParser):
         if tag == "nav":
             self.in_menu = attrs.get("id") == "site-nav"
         if tag == "meta" and attrs.get("http-equiv", "").lower() == "refresh":
-            self.redirect = True
+            self.redirect = attrs.get("content", "invalid")
         if tag != "a" or not attrs.get("href"):
             return
         target = urlsplit(urljoin(ORIGIN + self.route, attrs["href"]))
@@ -54,14 +54,18 @@ class Page(HTMLParser):
 def check(root):
     errors = []
 
-    def read(route):
+    def read(route, redirect_to=None):
         page = Page(route)
         file = root / route.strip("/") / "index.html"
         if not file.is_file():
             errors.append(f"Missing generated page: {route}")
             return page
         page.feed(file.read_text(encoding="utf-8"))
-        if page.redirect:
+        if redirect_to:
+            target = str(page.redirect).split("=", 1)[-1].strip()
+            if urljoin(ORIGIN + route, target) != ORIGIN + redirect_to:
+                errors.append(f"Expected redirect: {route} -> {redirect_to}, got {target}")
+        elif page.redirect:
             errors.append(f"Unexpected redirect: {route}")
         return page
 
@@ -93,6 +97,12 @@ def check(root):
     if not numbers or numbers != list(range(2, len(numbers) + 2)):
         errors.append("Missing or nonconsecutive blog pagination")
     routes = ["/blog/"] + [f"/blog/page{n}/" for n in numbers]
+    # The published homepage paginator linked through page 20 before the move.
+    for n in range(2, 21):
+        target = f"/blog/page{n}/"
+        if target not in routes:
+            errors.append(f"Missing legacy redirect destination: {target}")
+        read(f"/page{n}/", redirect_to=target)
     seen = set()
     for i, route in enumerate(routes):
         page = read(route)
@@ -116,7 +126,7 @@ def check(root):
         urls = re.findall(r'"url"\s*:\s*"([^"]+)"', store.read_text(encoding="utf-8"))
         if not any(urlsplit(url).path.rstrip("/") == "/posts" for url in urls):
             errors.append("Lunr is missing the static Posts archive")
-        if any(re.fullmatch(r"/blog(?:/page\d+)?/?", urlsplit(url).path) for url in urls):
+        if any(re.fullmatch(r"/(?:blog(?:/page\d+)?|page\d+)/?", urlsplit(url).path) for url in urls):
             errors.append("Lunr includes duplicate blog listing pages")
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
