@@ -11,7 +11,7 @@ ROUTES = (
     "/", "/raffaello-bonghi/", "/contact/", "/robot/", "/sport/",
     "/project/", "/review/", "/posts/", "/blog/",
 )
-HOME_LINKS = (set(ROUTES) - {"/"}) | {"/jetson_stats/"}
+HOME_LINKS = (set(ROUTES) - {"/", "/blog/"}) | {"/jetson_stats/"}
 
 
 class Page(HTMLParser):
