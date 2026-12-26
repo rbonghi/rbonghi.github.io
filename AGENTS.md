@@ -6,6 +6,8 @@ These instructions apply throughout the repository.
 
 - Start from the user's latest goal. For a question or review, explain findings without changing files. For an implementation, make the smallest complete change.
 - Before removing or replacing anything, trace its purpose and consumers. Preserve user edits, existing commands, public URLs, SEO metadata and integrations unless the requested change requires otherwise.
+- Solve the underlying problem with the least ongoing cost. First check whether keeping the existing design or reverting part of the PR meets the goal. Compare correctness, runtime and build cost, complexity and maintenance before adding code.
+- If a change requires repetitive files, exceptions or compatibility workarounds, stop and reconsider the change that caused them. Prefer a single source of truth. Before committing, justify any remaining repetition against the simpler alternative; passing tests alone are not a justification.
 - Prefer native platform features. Add a dependency, workflow, abstraction or version pin only for a demonstrated need. Explain the trade-off.
 - Resolve routine technical issues independently. Ask before changing product behavior or architecture when the user has not made that decision. Do not merge or deploy without explicit approval.
 - When requirements change, revisit the whole PR. Remove obsolete work introduced by the PR, not unrelated existing features. Update affected configuration, documentation, tests and PR description together.
@@ -16,7 +18,7 @@ These instructions apply throughout the repository.
 
 - Keep GitHub Pages' native Jekyll publishing model and Minimal Mistakes. PR checks must not deploy. Keep development files, including AGENTS.md, out of the generated site.
 - Preserve the splash as the only homepage at `/`. Keep **Posts** pointing to `/posts/` with the existing year, category and tag navigation. Do not add a competing menu item or duplicate archive buttons.
-- Treat pagination as a separate decision from menu visibility. Before changing it, check the template, generated routes, inbound links, redirects, Lunr results and tests. Do not invent a range of legacy redirects.
+- Treat pagination as a separate decision from menu visibility. Before changing it, check the template, generated routes, inbound links, redirects, Lunr results and tests. Keep published pagination URLs in place by default. Do not move them and add per-page redirects to compensate.
 - Keep Lunr search local. Check static pages and avoid duplicate search results. The external jetson_stats documentation is not built here; preserve the original Install link unless asked to change it.
 - Support local Ruby, Docker Compose and Codespaces. Preserve `bundle exec rake serve` and document any environment-specific differences in README.md. Keep forwarded ports private.
 
