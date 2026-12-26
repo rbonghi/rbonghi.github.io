@@ -6,16 +6,40 @@ To open the website go to [https://rnext.it/](https://rnext.it/)
 
 ## Local preview
 
-With Docker Compose v2, run `docker compose up` and open <http://localhost:4000>.
-Alternatively, use Ruby from `.ruby-version` and Bundler:
+Use the Ruby version in `.ruby-version` and install the dependencies with
+`bundle install`. To rebuild changed files and refresh the browser automatically:
 
 ```sh
-bundle install
+bundle exec rake serve
+```
+
+This runs the existing `rake serve` task with the project's gems. It is equivalent to:
+
+```sh
+bundle exec jekyll serve --config _config.yml,_config.dev.yml --incremental --livereload
+```
+
+Open <http://localhost:4000>. Restart Jekyll after configuration changes.
+For a full rebuild, stop the server and run:
+
+```sh
 JEKYLL_ENV=preview bundle exec jekyll serve --config _config.yml,_config.dev.yml
 ```
 
-Restart Jekyll after configuration changes. The preview environment keeps
-search results on the browser's origin instead of the server's bind address.
+## Docker Compose
+
+Run `docker compose up` for the regular preview at <http://localhost:4000>.
+For the equivalent of `rake serve` inside Docker, stop the regular preview
+first, then run this instead (Compose v2):
+
+```sh
+docker compose run --rm -p 127.0.0.1:4000:4000 -p 127.0.0.1:35729:35729 site \
+  sh -c 'bundle install && bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml --incremental --livereload'
+```
+
+Port 4000 serves the site and 35729 serves LiveReload. Both are published
+only on the local machine. If bind-mounted edits go unnoticed, add
+`--force_polling` to the Jekyll command.
 
 ## Preview a pull request in Codespaces
 
@@ -30,6 +54,21 @@ search results on the browser's origin instead of the server's bind address.
 
 4. In **Ports**, open private port **4000** in the browser. Do not browse to
    `0.0.0.0`. Stop the codespace at <https://github.com/codespaces> when done.
+
+### Faster edits in Codespaces
+
+- **Browser or iPad:** optionally append `--incremental` to the serve command
+  above. Refresh the tab after Jekyll finishes rebuilding. Jekyll 3's LiveReload
+  script uses HTTP on the same hostname at port 35729, not the separate HTTPS
+  hostname Codespaces assigns to that port.
+- **VS Code desktop:** forward private ports 4000 and 35729 to the same local
+  port numbers. Run `bundle exec rake serve` in the codespace and open
+  <http://localhost:4000> locally instead of the forwarded HTTPS URL.
+
+Incremental builds can miss changes to lists derived from other documents.
+After adding, deleting or renaming posts, or before checking archives,
+pagination and Lunr, stop the server and restart without `--incremental`.
+The PR workflow always uses full builds.
 
 **Posts** opens the yearly archive at `/posts/`, with category and tag views.
 The separate paginated listing is at `/blog/`, not in the main menu.
