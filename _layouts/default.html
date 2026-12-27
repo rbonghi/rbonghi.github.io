@@ -11,7 +11,7 @@
   Edit from:
   https://github.com/mmistakes/minimal-mistakes/blob/master/_layouts/default.html
 -->
-<html lang="{{ site.locale | slice: 0,2 | default: "en" }}" class="no-js">
+<html lang="{{ site.locale | slice: 0,2 | default: "en" }}" class="no-js" data-build="{{ jekyll.environment | escape }}">
   <head>
     {% include head.html %}
     <!-- Google Tag Manager -->
