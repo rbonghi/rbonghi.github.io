@@ -26,7 +26,7 @@ premi:
     title: "2005 Neverland - 2 posto"
 ---
 
-Blue Devil nasce come robot da minisumo di supporto e sviluppo per [NX-01](/robot/NX-01), [Dark Blade](/robot/enigma) ed [Enigma](/robot/enigma). Questo robot commerciale prodotto della [Solarbotics](http://www.solarbotics.com/) chiamato Sumovore, il funzionamento del robot è basato su una rete neurale BEAM e grazie ai suoi 4 sensori di linea e due sensori infrarossi frontali per riconoscere l'avversario è riconosciuto come un ottimo robot commerciale per iniziare a gareggiare nelle gare di minisumo. Sul robot si possono modificare i tempi di risposta del robot al riconoscimento dell'avversario e la sensibilità dei vari sensori.
+Blue Devil nasce come robot da minisumo di supporto e sviluppo per [NX-01](/robot/nx-01), [Dark Blade](/robot/dark-blade) ed [Enigma](/robot/enigma). Questo robot commerciale prodotto della [Solarbotics](http://www.solarbotics.com/) chiamato Sumovore, il funzionamento del robot è basato su una rete neurale BEAM e grazie ai suoi 4 sensori di linea e due sensori infrarossi frontali per riconoscere l'avversario è riconosciuto come un ottimo robot commerciale per iniziare a gareggiare nelle gare di minisumo. Sul robot si possono modificare i tempi di risposta del robot al riconoscimento dell'avversario e la sensibilità dei vari sensori.
 
 {% include figure image_path="/assets/robot/blue-devil/Sumovore.jpg" alt="Sumovore" caption="Sumovore" %}
 

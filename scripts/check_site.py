@@ -1,14 +1,15 @@
 """Check the generated rnext.it site without making network requests."""
 
+import os
 import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 
 ORIGIN = "https://rnext.it"
 ARCHIVES = {"/posts/", "/categories/", "/tags/"}
-MENU = {"/raffaello-bonghi/", "/robot/", "/sport/", "/project/", "/review/", "/posts/"}
+PREVIEW = os.environ.get("JEKYLL_ENV") == "preview"
 
 
 class Page(HTMLParser):
@@ -20,11 +21,22 @@ class Page(HTMLParser):
         self.menu = []
         self.buttons = set()
         self.posts = []
-        self.text = []
+        self.splash = False
+        self.ids = set()
+        self.references = set()
+        self.absolute = set()
         self.redirect = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "body":
+            self.splash = "layout--splash" in attrs.get("class", "").split()
+        if attrs.get("id"):
+            self.ids.add(attrs["id"])
+        for attr in ("href", "src", "poster", "data-src"):
+            value = attrs.get(attr)
+            if value:
+                self.reference(value)
         if tag == "nav":
             self.in_menu = attrs.get("id") == "site-nav"
         if tag == "meta" and attrs.get("http-equiv", "").lower() == "refresh":
@@ -34,6 +46,8 @@ class Page(HTMLParser):
         target = urlsplit(urljoin(ORIGIN + self.route, attrs["href"]))
         if target.hostname != "rnext.it":
             return
+        if urlsplit(attrs["href"]).netloc and (self.in_menu or "permalink" in attrs.get("rel", "")):
+            self.absolute.add(attrs["href"])
         path = target.path.rstrip("/") + "/"
         self.links.add(path)
         if self.in_menu and path != "/":
@@ -47,20 +61,43 @@ class Page(HTMLParser):
         if tag == "nav":
             self.in_menu = False
 
-    def handle_data(self, data):
-        self.text.append(data)
+    def reference(self, value):
+        target = urlsplit(urljoin(ORIGIN + self.route, value))
+        if target.hostname in {"rnext.it", "www.rnext.it"}:
+            self.references.add((unquote(target.path), unquote(target.fragment)))
 
 
 def check(root):
     errors = []
+    files = {f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file()}
+    pages = {}
+    for name in sorted(files):
+        if name.endswith(".html"):
+            route = "/" + name
+            page = Page(route.removesuffix("/index.html") + "/" if route.endswith("/index.html") else route)
+            page.feed((root / name).read_text(encoding="utf-8"))
+            pages[name] = page
+
+    def validate(source, path, fragment=""):
+        name = path.lstrip("/") or "index.html"
+        candidates = (name, name + ".html", name.rstrip("/") + "/index.html")
+        dest = next((f for f in candidates if f in files), None)
+        if not dest:
+            errors.append(f"{source}: missing target {path}")
+        elif fragment and dest in pages and fragment not in pages[dest].ids:
+            errors.append(f"{source}: missing anchor {path}#{fragment}")
+
+    for name, page in pages.items():
+        for path, fragment in sorted(page.references):
+            validate(name, path, fragment)
+        if PREVIEW and page.absolute:
+            errors.append(f"{name}: production navigation in preview: {sorted(page.absolute)}")
 
     def read(route, redirect_to=None):
-        page = Page(route)
-        file = root / route.strip("/") / "index.html"
-        if not file.is_file():
+        page = pages.get(route.lstrip("/") + "index.html")
+        if not page:
             errors.append(f"Missing generated page: {route}")
-            return page
-        page.feed(file.read_text(encoding="utf-8"))
+            return Page(route)
         if redirect_to:
             target = str(page.redirect).split("=", 1)[-1].strip()
             if urljoin(ORIGIN + route, target) != ORIGIN + redirect_to:
@@ -75,13 +112,13 @@ def check(root):
             errors.append(f"Development file published: {name}")
 
     home = read("/")
-    if "Robotics & Automation" not in "".join(home.text):
+    if not home.splash:
         errors.append("Expected splash homepage at /")
-    if set(home.menu) != MENU or len(home.menu) != len(MENU):
+    if "/posts/" not in home.menu or len(home.menu) != len(set(home.menu)):
         errors.append(f"Unexpected primary menu: {home.menu}")
     for route in sorted({"/contact/", "/jetson_stats/"} - home.links):
         errors.append(f"Missing homepage link: {route}")
-    for route in sorted((MENU - ARCHIVES) | {"/contact/"}):
+    for route in sorted((set(home.menu) - ARCHIVES) | {"/contact/"}):
         read(route)
     archived = []
     for route in sorted(ARCHIVES):
@@ -98,7 +135,8 @@ def check(root):
         errors.append("Empty or duplicate Posts archive")
 
     # The splash replaces page one. Subsequent pages keep their original offsets.
-    size = 5
+    config = (Path(__file__).resolve().parents[1] / "_config.yml").read_text(encoding="utf-8")
+    size = int(re.search(r"^paginate:\s*(\d+)", config, re.MULTILINE)[1])
     routes = ["/"] + [f"/page{n}/" for n in range(2, (len(archived) + size - 1) // size + 1)]
     for i, route in enumerate(routes[1:], start=1):
         page = read(route)
@@ -113,6 +151,13 @@ def check(root):
         errors.append("Missing Lunr store")
     else:
         urls = re.findall(r'"url"\s*:\s*"([^"]+)"', store.read_text(encoding="utf-8"))
+        for url in urls:
+            target = urlsplit(url)
+            if PREVIEW and target.netloc:
+                errors.append(f"Absolute Lunr URL in preview: {url}")
+            validate("Lunr", unquote(target.path))
+        if len(urls) != len(set(urls)):
+            errors.append("Duplicate URLs in Lunr")
         if not any(urlsplit(url).path.rstrip("/") == "/posts" for url in urls):
             errors.append("Lunr is missing the static Posts archive")
         if any(re.fullmatch(r"/(?:blog(?:/page\d+)?|page\d+)/?", urlsplit(url).path) for url in urls):

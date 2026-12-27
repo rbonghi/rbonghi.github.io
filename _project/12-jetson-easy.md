@@ -15,11 +15,11 @@ header:
       url: "https://github.com/rbonghi/jetson_easy"
 ---
 
-The idea of this project is automatically update and setup your [NVIDIA Jetson][NVIDIA Jetson] [Nano, Xavier, TX2i, TX2, TX1, TK1] embedded board without wait a lot of time.
+The idea of this project is automatically update and setup your [NVIDIA Jetson](https://developer.nvidia.com/embedded-computing) [Nano, Xavier, TX2i, TX2, TX1, TK1] embedded board without wait a lot of time.
 
 Main features:
-* [**Biddibi Boddibi Boo**](#biddibi-boddibi-boo) is an automatic and **REMOTE** NVIDIA Jetson installer, from update&upgrade, patch the kernel or install [ROS][ROS]
-* The [**Jetson_performance**](#jetson_performance-jetson_variables-and-jetson_release) is a service to control the performance of the board, [**jetson_variables**](#jetson_performance-jetson_variables-and-jetson_release) add new environments variables and [**jetson_release**](#jetson_performance-jetson_variables-and-jetson_release) show the information about the board.
+* [**Biddibi Boddibi Boo**]({{ page.link }}#biddibi-boddibi-boo) is an automatic and **REMOTE** NVIDIA Jetson installer, from update&upgrade, patch the kernel or install [ROS](https://www.ros.org/)
+* The [**Jetson_performance**]({{ page.link }}#jetson_performance-jetson_variables-and-jetson_release) is a service to control the performance of the board, [**jetson_variables**]({{ page.link }}#jetson_performance-jetson_variables-and-jetson_release) add new environments variables and [**jetson_release**]({{ page.link }}#jetson_performance-jetson_variables-and-jetson_release) show the information about the board.
 
 If you want start with this toolkit you can write in your server bash:
 ```console
@@ -28,4 +28,4 @@ ubuntu@server:~$ cd jetson_easy
 ubuntu@server:~/jetson_easy$ ./biddibi_boddibi_boo.sh
 ```
 
-Follow the direct link:
+[Jetson Easy on GitHub]({{ page.link }})
