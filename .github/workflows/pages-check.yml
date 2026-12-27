@@ -16,6 +16,7 @@ jobs:
           persist-credentials: false
       - uses: ruby/setup-ruby@v1
         with:
+          ruby-version: '3.3'
           bundler-cache: true
       - name: Build with GitHub Pages dependencies
         env:

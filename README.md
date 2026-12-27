@@ -6,7 +6,7 @@ To open the website go to [https://rnext.it/](https://rnext.it/)
 
 ## Local preview
 
-Use the Ruby version in `.ruby-version` and install the dependencies with
+Use Ruby 3.3.x to match CI and Codespaces. Install the dependencies with
 `bundle install`. To rebuild changed files and refresh the browser automatically:
 
 ```sh
@@ -68,8 +68,7 @@ The original relative Install link targets `jetson_stats`; the documentation
 is hosted separately and isn't built by this repository.
 
 The PR workflow builds both configurations without deploying. It checks generated
-files, not a running Codespace. The theme follows upstream as on the original site;
-Local Ruby, Codespaces and CI use the same Ruby version.
+files, not a running Codespace. The theme follows upstream as on the original site.
 To run the same route checks after a local build: `python3 scripts/check_site.py _site`.
 
 # Theme reference
