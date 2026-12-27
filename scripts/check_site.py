@@ -9,7 +9,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ORIGIN = "https://rnext.it"
 ARCHIVES = {"/posts/", "/categories/", "/tags/"}
-PREVIEW = os.environ.get("JEKYLL_ENV") == "preview"
+ADSENSE = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
 
 
 class Page(HTMLParser):
@@ -25,10 +25,25 @@ class Page(HTMLParser):
         self.ids = set()
         self.references = set()
         self.absolute = set()
+        self.environment = None
+        self.ad_slots = 0
+        self.invalid_loader = False
+        self.ad_loaders = 0
         self.redirect = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "ins" and "adsbygoogle" in attrs.get("class", "").split():
+            self.ad_slots += 1
+        if tag == "html":
+            self.environment = attrs.get("data-build")
+        if tag == "script" and attrs.get("src"):
+            src = urlsplit(attrs["src"])
+            if src.path.endswith("/adsbygoogle.js"):
+                if src._replace(query="", fragment="").geturl() == ADSENSE:
+                    self.ad_loaders += 1
+                else:
+                    self.invalid_loader = True
         if tag == "body":
             self.splash = "layout--splash" in attrs.get("class", "").split()
         if attrs.get("id"):
@@ -78,6 +93,11 @@ def check(root):
             page.feed((root / name).read_text(encoding="utf-8"))
             pages[name] = page
 
+    # Use the actual build, even when the shell no longer has JEKYLL_ENV set.
+    environment = pages["index.html"].environment if "index.html" in pages else None
+    if not environment or os.environ.get("JEKYLL_ENV", environment) != environment:
+        errors.append("Missing or inconsistent Jekyll build environment")
+
     def validate(source, path, fragment=""):
         name = path.lstrip("/") or "index.html"
         candidates = (name, name + ".html", name.rstrip("/") + "/index.html")
@@ -90,7 +110,7 @@ def check(root):
     for name, page in pages.items():
         for path, fragment in sorted(page.references):
             validate(name, path, fragment)
-        if PREVIEW and page.absolute:
+        if environment == "preview" and page.absolute:
             errors.append(f"{name}: production navigation in preview: {sorted(page.absolute)}")
 
     def read(route, redirect_to=None):
@@ -134,6 +154,16 @@ def check(root):
     if not archived or len(archived) != len(set(archived)):
         errors.append("Empty or duplicate Posts archive")
 
+    # Posts are the only pages eligible for the manual banner.
+    posts = set(archived) if environment == "production" else set()
+    for name, page in pages.items():
+        if page.invalid_loader:
+            errors.append(f"{name}: unexpected AdSense loader URL")
+        expected = int(page.route in posts)
+        if page.ad_slots != expected or page.ad_loaders != expected:
+            errors.append(f"{name}: expected {expected} ad slot and loader, "
+                          f"found {page.ad_slots} slots and {page.ad_loaders} loaders")
+
     # The splash replaces page one. Subsequent pages keep their original offsets.
     config = (Path(__file__).resolve().parents[1] / "_config.yml").read_text(encoding="utf-8")
     size = int(re.search(r"^paginate:\s*(\d+)", config, re.MULTILINE)[1])
@@ -153,7 +183,7 @@ def check(root):
         urls = re.findall(r'"url"\s*:\s*"([^"]+)"', store.read_text(encoding="utf-8"))
         for url in urls:
             target = urlsplit(url)
-            if PREVIEW and target.netloc:
+            if environment == "preview" and target.netloc:
                 errors.append(f"Absolute Lunr URL in preview: {url}")
             validate("Lunr", unquote(target.path))
         if len(urls) != len(set(urls)):
