@@ -28,18 +28,9 @@ JEKYLL_ENV=preview bundle exec jekyll serve --config _config.yml,_config.dev.yml
 
 ## Docker Compose
 
-Run `docker compose up` for the regular preview at <http://localhost:4000>.
-For the equivalent of `rake serve` inside Docker, stop the regular preview
-first, then run this instead (Compose v2):
-
-```sh
-docker compose run --rm -p 127.0.0.1:4000:4000 -p 127.0.0.1:35729:35729 site \
-  sh -c 'bundle install && bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml --incremental --livereload'
-```
-
-Port 4000 serves the site and 35729 serves LiveReload. Both are published
-only on the local machine. If bind-mounted edits go unnoticed, add
-`--force_polling` to the Jekyll command.
+Run `docker compose up` and open <http://localhost:4000>. The container uses
+host networking and runs `rake serve` with incremental builds and LiveReload.
+Restart the container after changing `_config.yml` or `_config.dev.yml`.
 
 ## Preview a pull request in Codespaces
 
@@ -78,7 +69,7 @@ is hosted separately and isn't built by this repository.
 
 The PR workflow builds both configurations without deploying. It checks generated
 files, not a running Codespace. The theme follows upstream as on the original site;
-Ruby is fixed across Docker, Codespaces and CI to keep the runtimes consistent.
+Local Ruby, Codespaces and CI use the same Ruby version.
 To run the same route checks after a local build: `python3 scripts/check_site.py _site`.
 
 # Theme reference
