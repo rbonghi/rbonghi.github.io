@@ -1,6 +1,7 @@
 # Develop override settings
 
-url: http://localhost:4000
+# Keep preview links on the browser origin, including forwarded ports.
+url: ""
 
 analytics:
   provider: false

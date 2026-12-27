@@ -16,6 +16,10 @@ teaser: /assets/images/intro.jpg
 
 search: true
 search_full_content: true
+search_provider: lunr
+
+lunr:
+  search_within_pages: true
 
 github: [metadata]
 
@@ -93,9 +97,14 @@ include:
   - _pages
   - ads.txt
 exclude:
+  - AGENTS.md
   - README.md
   - LICENSE
   - Gemfile
+  - Gemfile.lock
+  - docker-compose.yml
+  - rakefile
+  - scripts
   - vendor
 
 # Build settings

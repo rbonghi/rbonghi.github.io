@@ -8,6 +8,7 @@ git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
 gem "github-pages", group: :jekyll_plugins
 # gem "minimal-mistakes-jekyll"
 
+gem "rake", require: false
 gem "tzinfo-data"
 gem "wdm", "~> 0.1.0" if Gem.win_platform?
 
@@ -19,7 +20,6 @@ group :jekyll_plugins do
   gem "jekyll-feed"
   gem "jemoji"
   gem "jekyll-include-cache"
-  gem "jekyll-algolia"
   gem 'jekyll-redirect-from'
 #  gem "jekyll-maps"
 end

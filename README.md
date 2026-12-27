@@ -4,37 +4,72 @@ My personal website
 
 To open the website go to [https://rnext.it/](https://rnext.it/)
 
-# Run locally
+## Local preview
 
-If you have **docker** and **docker-compose** you can use only this command
+Use Ruby 3.3.x to match CI and Codespaces. Install the dependencies with
+`bundle install`. To rebuild changed files and refresh the browser automatically:
 
-```
-docker compose up
-```
-
-**Note:** If you are updating `config.yml` or `_config.dev.yml` please **restart** container.
-
-# Install ruby and run on your host
-
-If you want install all environment on your desktop you need to install **ruby**:
-
-https://gorails.com/setup/ubuntu/20.04#ruby-rbenv
-* Using rbenv
-* version 2.7.3
-
-When is done, please run:
-
-```
-bundle
+```sh
+bundle exec rake serve
 ```
 
-to run on your local machine, please execute:
+This runs the existing `rake serve` task with the project's gems. It is equivalent to:
 
-```
-rake serve
+```sh
+bundle exec jekyll serve --config _config.yml,_config.dev.yml --incremental --livereload
 ```
 
-eq of: `bundle exec jekyll serve --config _config.yml,_config.dev.yml --incremental --livereload`
+Open <http://localhost:4000>. Restart Jekyll after configuration changes.
+For a full rebuild, stop the server and run:
+
+```sh
+JEKYLL_ENV=preview bundle exec jekyll serve --config _config.yml,_config.dev.yml
+```
+
+## Docker Compose
+
+Run `docker compose up` and open <http://localhost:4000>. The container uses
+host networking and runs `rake serve` with incremental builds and LiveReload.
+Restart the container after changing `_config.yml` or `_config.dev.yml`.
+
+## Preview a pull request in Codespaces
+
+1. Create a codespace for the PR branch, or open an existing one on that branch.
+2. In an existing codespace, stop Jekyll and run `git pull --ff-only`.
+3. In the terminal, run:
+
+   ```sh
+   bundle install
+   JEKYLL_ENV=preview bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml
+   ```
+
+4. In **Ports**, open private port **4000** in the browser. Do not browse to
+   `0.0.0.0`. Stop the codespace at <https://github.com/codespaces> when done.
+
+### Faster edits in Codespaces
+
+- **Browser or iPad:** optionally append `--incremental` to the serve command
+  above. Refresh the tab after Jekyll finishes rebuilding. Jekyll 3's LiveReload
+  script uses HTTP on the same hostname at port 35729, not the separate HTTPS
+  hostname Codespaces assigns to that port.
+- **VS Code desktop:** forward private ports 4000 and 35729 to the same local
+  port numbers. Run `bundle exec rake serve` in the codespace and open
+  <http://localhost:4000> locally instead of the forwarded HTTPS URL.
+
+Incremental builds can miss changes to lists derived from other documents.
+After adding, deleting or renaming posts, or before checking archives,
+pagination and Lunr, stop the server and restart without `--incremental`.
+The PR workflow always uses full builds.
+
+**Posts** opens the yearly archive at `/posts/`, with category and tag views.
+The splash shows the two latest posts. `/page2/` onwards keeps the original
+five-post pagination. `/blog/` redirects to `/posts/` as before.
+The original relative Install link targets `jetson_stats`; the documentation
+is hosted separately and isn't built by this repository.
+
+The PR workflow builds both configurations without deploying. It checks generated
+files, not a running Codespace. The theme follows upstream as on the original site.
+To run the same route checks after a local build: `python3 scripts/check_site.py _site`.
 
 # Theme reference
 
