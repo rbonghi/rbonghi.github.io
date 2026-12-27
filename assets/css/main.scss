@@ -10,5 +10,6 @@
 
 .author__avatar img {
   width: 100%;
-  aspect-ratio: auto 1;
+  aspect-ratio: 1;
+  object-fit: cover;
 }
