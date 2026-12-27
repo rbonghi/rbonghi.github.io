@@ -69,7 +69,7 @@ reComputerJ1020-connections:
     image_path: /assets/review/reComputerJ1020/Jetsonh01carriedboard-top.jpg
     alt: "Seeed Studio NVIDIA Jetson Nano custom carrier board - connection chart - Top"
     title: "Seeed Studio NVIDIA Jetson Nano custom carrier board - connection chart - Top"
-  - url: /assets/review/reComputerJ1020/Jetsonh01carriedboard-top.bottom
+  - url: /assets/review/reComputerJ1020/Jetsonh01carriedboard-bottom.jpg
     image_path: /assets/review/reComputerJ1020/Jetsonh01carriedboard-bottom.jpg
     alt: "Seeed Studio NVIDIA Jetson Nano custom carrier board - connection chart - Bottom"
     title: "Seeed Studio NVIDIA Jetson Nano custom carrier board - connection chart - Bottom"

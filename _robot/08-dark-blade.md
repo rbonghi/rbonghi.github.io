@@ -111,7 +111,7 @@ dark-blade-premi:
 
 {% include figure image_path="/assets/robot/dark-blade/Telaio-2.jpg" alt="Dark blade telaio" caption="Dark blade telaio" %}
 
-Dark Blade nacque nel 2005, Milano, come evoluzione del robot [NX-01](/robot/NX-01), l’idea del robot era di riuscire ad essere sufficientemente piccolo da non essere visto ed avere una forma di una “lama” tale da poter infilarsi sotto la benna dei robot avversari.
+Dark Blade nacque nel 2005, Milano, come evoluzione del robot [NX-01](/robot/nx-01), l’idea del robot era di riuscire ad essere sufficientemente piccolo da non essere visto ed avere una forma di una “lama” tale da poter infilarsi sotto la benna dei robot avversari.
 Si iniziò quindi a progettare il telaio, in figura, partendo da un pezzo di lamiera di alluminio recuperato da una grondaia. L’obiettivo principale era quello di non farlo più alto di 3cm dal suolo, quindi tutta l’elettronica doveva essere a basso profilo ed essere costruita per lo specifico compito senza nessun componente superfluo.
 
 {% include figure image_path="/assets/robot/dark-blade/darkblade-motori.jpg" alt="Dark blade motori" caption="Dark blade motori" %}
@@ -140,7 +140,7 @@ Questa soluzione però non poteva durare a lungo, in quanto l’ingranaggio era 
 
 {% include figure image_path="/assets/robot/dark-blade/darkblade-laterale.jpg" alt="Dark blade laterale" caption="Dark blade laterale" %}
 
-La nuova ruota aveva un incavo per poter permettere alla gomma di poter incastrarsi con maggiore precisione, il robot era oramai ultimato e con tutto l’insieme di aggiornamenti iniziò a superare come numero di vittorie il robot [NX-01](/robot/NX-01) diventanto uno dei robot con più vittore sul campo.
+La nuova ruota aveva un incavo per poter permettere alla gomma di poter incastrarsi con maggiore precisione, il robot era oramai ultimato e con tutto l’insieme di aggiornamenti iniziò a superare come numero di vittorie il robot [NX-01](/robot/nx-01) diventanto uno dei robot con più vittore sul campo.
 
 L’uso delle due strategie di comportamento influivano particolarmente nel corso della competizione. Riuscire quindi a trovare più rapidamente l’avversario o aspettare il robot ed attaccarlo al suo primo errore, risultarono cruciali per poter vincere le varie partite. L’altezza del robot ed il suo assetto così basso garantirono per molti anni di rimanere un robot difficile da battere.
 

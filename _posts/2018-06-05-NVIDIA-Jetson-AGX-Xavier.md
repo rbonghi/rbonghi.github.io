@@ -18,7 +18,7 @@ xavier:
   - image_path: "/assets/review/NVIDIA-jetson-AGX-xavier/DevelopmentKit.png"
 ---
 
-Yes! I’m excited After the first announcement in the [European GTC17](http://rnext.it/review/gtc-europe-2017/) in Munich last October, yesterday was officially announced the new **NVIDIA Jetson Xavier** the evolution of the [NVIDIA Jetson TX2](http://rnext.it/review/nvidia-jetson-tx2/).
+Yes! I’m excited After the first announcement in the [European GTC17](/events/NVIDIA-GTC-EU-2017/) in Munich last October, yesterday was officially announced the new **NVIDIA Jetson Xavier** the evolution of the [NVIDIA Jetson TX2](/review/nvidia-jetson-tx2/).
 
 Now are available the new [technical specification](https://developer.nvidia.com/jetson-xavier) about this board, and the [F.A.Q.](https://developer.nvidia.com/embedded/jetson-xavier-faq)
 

@@ -10,6 +10,8 @@ jobs:
   build:
     timeout-minutes: 10
     runs-on: ubuntu-24.04
+    env:
+      JEKYLL_ENV: production
     steps:
       - uses: actions/checkout@v5
         with:
@@ -20,7 +22,6 @@ jobs:
           bundler-cache: true
       - name: Build with GitHub Pages dependencies
         env:
-          JEKYLL_ENV: production
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
         run: bundle exec jekyll build --safe
       - name: Check production routes, archives, pagination and search

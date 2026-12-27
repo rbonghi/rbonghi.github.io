@@ -34,7 +34,7 @@ Il telaio partiva da una versione commerciale di [robot-italy](http://www.robot-
 
 {% include figure image_path="/assets/robot/enigma/enigma-millefori.jpg" alt="Enigma millefori" caption="Enigma millefori" %}
 
-Nel corso dei vari test e di più e più schede saldate si iniziò a veder funzionare il robot, ma non ottenne mai i successi sperati, molto spesso veniva battuto da robot di altri concorrenti o da [NX-01](/robot/NX-01). Nel 2006 si iniziò a riprogettare il robot cercando di essere più competitivo rispetto alla precedente versione, l'idea era quella di poter realizzare una guida didattica sulla costruzione di questo robot, il progetto quindi si divise in varie fasi, da una riprogettazione meccanica, e di una elettronica BEAM ed una seconda digitale con un microcontrollore.
+Nel corso dei vari test e di più e più schede saldate si iniziò a veder funzionare il robot, ma non ottenne mai i successi sperati, molto spesso veniva battuto da robot di altri concorrenti o da [NX-01](/robot/nx-01). Nel 2006 si iniziò a riprogettare il robot cercando di essere più competitivo rispetto alla precedente versione, l'idea era quella di poter realizzare una guida didattica sulla costruzione di questo robot, il progetto quindi si divise in varie fasi, da una riprogettazione meccanica, e di una elettronica BEAM ed una seconda digitale con un microcontrollore.
 
 La guida venne divisa in più parti, dalla progettazione del telaio venne realizzata la guida per farsi la scheda BEAM di controllo del robot (questa volta senza usare millefori) ed infine  la scheda di controllo con il 16F84A. Il robot era dotato di due sensori di linea QRB1134 e due sensori per riconoscere l'avversario dati dai GP2D15.
 
