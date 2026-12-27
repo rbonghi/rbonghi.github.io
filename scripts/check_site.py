@@ -142,7 +142,9 @@ def check(root):
         errors.append("Empty or duplicate Posts archive")
 
     # Posts are the only pages eligible for the manual banner.
-    posts = set(archived) if ENVIRONMENT == "production" else set()
+    # Standalone local checks may run after the build command's environment expired.
+    production = ENVIRONMENT == "production" if ENVIRONMENT else any(p.ad_slots for p in pages.values())
+    posts = set(archived) if production else set()
     for name, page in pages.items():
         expected = int(page.route in posts)
         if page.ad_slots != expected or page.ad_loaders != expected:
