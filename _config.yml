@@ -98,6 +98,7 @@ include:
   - ads.txt
 exclude:
   - AGENTS.md
+  - ROADMAP.md
   - README.md
   - LICENSE
   - Gemfile

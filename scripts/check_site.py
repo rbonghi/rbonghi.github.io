@@ -216,7 +216,8 @@ def check(root):
             errors.append(f"Unexpected redirect: {route}")
         return page
 
-    for name in ("AGENTS.md", "AGENTS.html", "Gemfile", "Gemfile.lock", "docker-compose.yml",
+    for name in ("AGENTS.md", "AGENTS.html", "ROADMAP.md", "ROADMAP.html",
+                 "Gemfile", "Gemfile.lock", "docker-compose.yml",
                  "rakefile", "scripts/check_site.py", ".devcontainer/devcontainer.json"):
         if (root / name).exists():
             errors.append(f"Development file published: {name}")
