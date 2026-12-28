@@ -24,31 +24,6 @@ jobs:
         env:
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
         run: bundle exec jekyll build --safe
-      - name: Compare editorial metadata in isolated builds (diagnostic only)
-        env:
-          JEKYLL_GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          probe() {
-            python3 - "$1" <<'PY'
-          import sys, re, pathlib, xml.etree.ElementTree as ET
-          from urllib.parse import urlsplit
-          root = pathlib.Path(sys.argv[1])
-          urls = {urlsplit(u.findtext('{*}loc')).path.rstrip('/'):u.findtext('{*}lastmod') for u in ET.parse(root/'sitemap.xml').getroot()}
-          for route in ['robot/zippy','project/hook-kitchen-bag','sport/water-bottle-barbell-holder']:
-              f = next(f for f in [root/route,root/(route+'.html'),root/route/'index.html'] if f.is_file())
-              s = f.read_text()
-              print('PROBE',root.name,route, re.findall(r'<(?:meta|time) [^>]*(?:article:published_time|datePublished|dateModified|dt-published|dt-updated)[^>]*>',s), 'lastmod',urls['/'+route])
-          PY
-          }
-          probe _site
-          for variant in first_documented_at last_modified_at date; do
-            sed -i "1a $variant: 2021-02-14" _robot/02-zippy.md
-            sed -i "1a $variant: 2023-06-19" _project/21-hook-kitchen-bag.md
-            sed -i "1a $variant: 2025-04-28" _sport/barbell-holder.md
-            bundle exec jekyll build --safe --destination "$RUNNER_TEMP/$variant"
-            probe "$RUNNER_TEMP/$variant"
-            sed -i '2d' _robot/02-zippy.md _project/21-hook-kitchen-bag.md _sport/barbell-holder.md
-          done
       - name: Check production routes, archives, pagination and search
         run: python3 scripts/check_site.py _site
       - name: Build and check the preview configuration
