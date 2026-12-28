@@ -24,6 +24,11 @@ These instructions apply throughout the repository.
 - Keep Lunr search local. Check static pages and avoid duplicate search results. The external jetson_stats documentation is not built here; preserve the original Install link unless asked to change it.
 - Support local Ruby, Docker Compose and Codespaces. Preserve `bundle exec rake serve` and document any environment-specific differences in README.md. Keep forwarded ports private.
 
+## Editorial style
+
+- Keep Raffaello's voice personal and professional. Write in the first person about what he built, tried or learned. Use concrete details from the source instead of marketing phrases or invented anecdotes.
+- Use plain punctuation in new copy. Avoid long dashes and curly quotes. Keep natural emoji, language accents, technical names, code, URLs and direct quotations intact.
+
 ## Review accuracy
 
 - Trace Liquid includes through local overrides and the upstream Minimal Mistakes theme. A missing local copy does not mean the include is missing.
