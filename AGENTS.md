@@ -2,6 +2,11 @@
 
 These instructions apply throughout the repository.
 
+## Resuming work
+
+- Check [open technical issues](https://github.com/rbonghi/rbonghi.github.io/issues), active pull requests and recent merges. Follow the user's current scope. Record verification and remaining work in the relevant issue.
+- Keep public changes limited to technical decisions and approved content. Do not include private plans, analytics exports or unpublished drafts in branches, issues or PRs.
+
 ## General engineering rules
 
 - Start from the user's latest goal. For a question or review, explain findings without changing files. For an implementation, make the smallest complete change.
