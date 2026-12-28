@@ -23,7 +23,21 @@ jobs:
       - name: Build with GitHub Pages dependencies
         env:
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
-        run: bundle exec jekyll build --safe
+        run: |
+          bundle exec ruby -rjekyll -e '
+            module DateTrace
+              def date
+                if collection.label == "project" && !data["date"] && !$reported
+                  $reported = true
+                  warn "Date source: future=#{site.future}"
+                  warn caller.take(18)
+                end
+                super
+              end
+            end
+            Jekyll::Document.prepend(DateTrace)
+            load Gem.bin_path("jekyll", "jekyll")
+          ' build --safe
       - name: Check production routes, archives, pagination and search
         run: python3 scripts/check_site.py _site
       - name: Build and check the preview configuration
