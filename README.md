@@ -81,6 +81,23 @@ For non-redirect HTML pages, the audit reports three levels:
   descriptions shared only by generated pagination pages. Unexpected jumps
   remain warnings. Line numbers refer to generated HTML.
 
+## Optimized preview
+
+PR checks upload an `optimized-preview` artifact for three days. This is not
+a deployment. Extract the archive and serve it with a local HTTP server.
+The normal Jekyll site, Docker and Codespaces commands are unchanged.
+
+To reproduce from the repository root with Node 22.12+ and npm, run
+`bash scripts/optimize-images.sh` after a full production build. It requires
+a fresh `_optimized` directory name and copies `_site` without modifying it.
+Move any previous `_optimized` output aside before repeating. The image
+cache in `.jampack/cache` can be reused between builds.
+
+Keep using standard Markdown, gallery, figure and header images. The build
+optimizes local images in the generated site and uses a static first frame
+for GIF gallery thumbnails. Check diagrams, covers and animations in the
+preview. External images are not processed.
+
 # Theme reference
 
 Allowed plugins https://pages.github.com/versions/

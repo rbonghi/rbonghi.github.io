@@ -9,3 +9,5 @@ vendor/
 Gemfile.lock
 # VScode
 .vscode/
+/_optimized/
+/.jampack/
