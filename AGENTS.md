@@ -4,7 +4,7 @@ These instructions apply throughout the repository.
 
 ## Resuming work
 
-- Check [the technical roadmap](ROADMAP.md), open issues, active pull requests and recent merges. Follow the user's current scope. Record verification and remaining work in the relevant issue.
+- Check [open technical issues](https://github.com/rbonghi/rbonghi.github.io/issues), active pull requests and recent merges. Follow the user's current scope. Record verification and remaining work in the relevant issue.
 - Keep public changes limited to technical decisions and approved content. Do not include private plans, analytics exports or unpublished drafts in branches, issues or PRs.
 
 ## General engineering rules
