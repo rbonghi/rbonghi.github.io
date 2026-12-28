@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 locale: it-IT
 title: "Dark Blade"
 excerpt: "(:it: in Italian) It was my first robot wit the highter ratio win. Eight champions in high schools and one first place in the national minisumo competition during the RomeCup 2007. Darkblade is a thin robot high only 3cm, with a long blade. This robot before the match could change the tattics in attack or defence."

@@ -1,4 +1,5 @@
 ---
+date: 2021-02-16 # Estimated from site history (see #7)
 title: "Pulibot"
 excerpt: "A cleaning robot with a swiffer and a Parallax board. (2004)"
 permalink: /robot/pulibot

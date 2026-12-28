@@ -1,4 +1,5 @@
 ---
+date: 2023-06-19 # Estimated from site history (see #7)
 title: "Hook kitchen bag"
 excerpt: "This practical hook provides a solution for those who need to store small bags in their kitchen cabinets without having to drill any screws."
 permalink: /project/hook-kitchen-bag/

@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 locale: it-IT
 title: "Explorer"
 excerpt: "(:it: in Italian) A simple exploration robot, evolution from Ottobot"

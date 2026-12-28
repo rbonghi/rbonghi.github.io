@@ -1,4 +1,5 @@
 ---
+date: 2021-12-23 # Estimated from site history (see #7)
 title: "NVIDIA Jetson AGX Xavier Adapters"
 excerpt: "NVIDIA Jetson AGX Xavier, adapters, covers and antenna docks"
 permalink: /project/AGXXavier-adapter/

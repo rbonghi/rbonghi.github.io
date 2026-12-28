@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "roboteq_control"
 excerpt: ":gear: Driver for Roboteq devices using ros_control"
 permalink: /project/roboteq_control/

@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "Panther"
 excerpt: "🐆 Powerful Autonomous eNTity High-End Robot"
 permalink: /robot/panther

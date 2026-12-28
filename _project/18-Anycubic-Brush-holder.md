@@ -1,4 +1,5 @@
 ---
+date: 2021-12-23 # Estimated from site history (see #7)
 title: "Anycubic Brush holder"
 excerpt: "This brush clean your Anycubic i3 Mega nozzle before start to print"
 permalink: /project/Anycubic-Brush-holder/

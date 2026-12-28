@@ -6,6 +6,7 @@ layout: collection
 permalink: /sport/
 collection: sport
 entries_layout: grid
+sort_by: path
 classes: wide
 sidebar:
   - nav: "about"

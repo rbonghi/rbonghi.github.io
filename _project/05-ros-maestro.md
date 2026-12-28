@@ -1,4 +1,5 @@
 ---
+date: 2021-12-27 # Estimated from site history (see #7)
 title: "ROS maestro"
 excerpt: "With this package you can control different servos with Maestro pololu board. From this node you can update the servos status with angle position. Setup the velocity of all servos and set a goal position."
 permalink: /project/ros-maestro/

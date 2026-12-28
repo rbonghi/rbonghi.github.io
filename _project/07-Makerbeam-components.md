@@ -1,4 +1,5 @@
 ---
+date: 2021-12-23 # Estimated from site history (see #7)
 title: "Makerbeam components"
 excerpt: "Basic makerbeam components to use with SolidWorks"
 permalink: /project/Makerbeam-components/

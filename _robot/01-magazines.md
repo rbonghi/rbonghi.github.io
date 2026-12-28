@@ -1,4 +1,5 @@
 ---
+date: 2021-02-16 # Estimated from site history (see #7)
 title: "Magazines"
 excerpt: "I made severals robot during my childhood, some of these was from magazines. My first one was 'Panettone' a robot with a look like a blue cake."
 permalink: /robot/magazines

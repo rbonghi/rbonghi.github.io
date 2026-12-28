@@ -1,4 +1,5 @@
 ---
+date: 2025-04-28 # Estimated from site history (see #7)
 title: "Kiteboard RRD srew cap"
 excerpt: "It's a quick repair kit for your RRD kitboard."
 permalink: /sport/kiteboard-rrd-cap

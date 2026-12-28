@@ -1,4 +1,5 @@
 ---
+date: 2025-04-28 # Estimated from site history (see #7)
 title: "Kiteboard Big Air handle"
 excerpt: "You want to jump high, you need an handle for your acrobatics jump, light, bigger and strong!"
 permalink: /sport/kiteboard-bigair-handle

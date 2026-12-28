@@ -1,4 +1,5 @@
 ---
+date: 2025-04-28 # Estimated from site history (see #7)
 title: "Kiteboard Handle"
 excerpt: "You don't like the default handle, I made a set of personalized handle for your kiteboard."
 permalink: /sport/kiteboard-handle

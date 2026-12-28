@@ -1,4 +1,5 @@
 ---
+date: 2021-02-16 # Estimated from site history (see #7)
 title: "ARVI"
 excerpt: "Autonomous Rover for Video Inspection and service. Robot designed and made on my PhD thesis"
 permalink: /robot/arvi

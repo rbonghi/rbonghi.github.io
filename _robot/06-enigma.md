@@ -1,4 +1,5 @@
 ---
+date: 2021-02-16 # Estimated from site history (see #7)
 locale: it-IT
 title: "Enigma"
 excerpt: "(:it: in Italian) Enigma was my first minisumo project for didactics. The core of this robot was two different controller. The first one with BEAM technology (only two transistor control the robot movement inside the ring and find the enemy. The last one with an little micro 16F628A for expriment in Basic and C."

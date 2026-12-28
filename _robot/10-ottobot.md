@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 locale: it-IT
 title: "Ottobot"
 excerpt: "(:it: in Italian) Exploration robot, base with Microchip dsPIC"

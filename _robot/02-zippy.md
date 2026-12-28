@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "Zippy"
 excerpt: "My first homemade robot (2003)"
 permalink: /robot/zippy

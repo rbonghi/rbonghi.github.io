@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "ROS Orchestrator"
 excerpt: ":notes: Orchestrator manager to launch scripts via service"
 permalink: /project/ros_orchestrator/

@@ -6,6 +6,7 @@ layout: collection
 permalink: /project/
 collection: project
 entries_layout: grid
+sort_by: path
 classes: wide
 sort_order: reverse
 sidebar:

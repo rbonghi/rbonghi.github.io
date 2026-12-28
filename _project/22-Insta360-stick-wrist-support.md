@@ -1,4 +1,5 @@
 ---
+date: 2023-12-30 # Estimated from site history (see #7)
 title: "Insta360 stick wrist support"
 excerpt: "This simple model simplify your life when you want to use your Insta360 stick and hold with and keep secure on your wrist."
 permalink: /project/Insta360-stick-wrist-support/
