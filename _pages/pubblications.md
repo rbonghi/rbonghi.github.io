@@ -1,5 +1,6 @@
 ---
 title: Publications
+description: "Explore Raffaello Bonghi’s publications and research posters on robotics and automation."
 layout: category
 permalink: /publications/
 redirect_from:

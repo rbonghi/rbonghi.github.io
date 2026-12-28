@@ -48,7 +48,8 @@ class Page(HTMLParser):
         elif self.in_head and tag == "meta" and (attrs.get("name") or "").lower() == "description":
             self.metadata["description"].append(attrs.get("content") or "")
         elif re.fullmatch("h[1-6]", tag):
-            self.headings.append((int(tag[1]), self.getpos()[0]))
+            classes = (attrs.get("class") or "").split()
+            self.headings.append((int(tag[1]), self.getpos()[0], classes))
         elif tag == "img" and "alt" not in attrs:
             self.missing_alt.append(self.getpos()[0])
         if tag == "ins" and "adsbygoogle" in attrs.get("class", "").split():
@@ -126,14 +127,15 @@ def audit(pages):
             for value in {" ".join(v.split()).casefold() for v in values if v.strip()}:
                 owners[field, value].append(page.route)
 
-        h1_count = sum(level == 1 for level, _ in page.headings)
+        h1_count = sum(level == 1 for level, _, _ in page.headings)
         if h1_count != 1:
             warnings["missing H1" if not h1_count else "multiple H1"].append(page.route)
         previous = 0
-        for level, line in page.headings:
+        for level, line, classes in page.headings:
             if level > previous + 1:
                 start = f"H{previous}" if previous else "start"
-                warnings[f"{start} -> H{level}"].append(f"{page.route}:{line}")
+                component = f" (.{classes[0]})" if classes else ""
+                warnings[f"{start} -> H{level}{component}"].append(f"{page.route}:{line}")
             previous = level
         for line in page.missing_alt:
             warnings["img without alt"].append(f"{page.route}:{line}")

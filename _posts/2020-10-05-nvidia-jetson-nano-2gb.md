@@ -49,7 +49,7 @@ Many of the favorite sensors of the AI community such as the recently launched R
 
 This robust out-of-the-box support for popular peripherals enables learners to focus on developing their projects rather than waste time on installation and debug of drivers.
 
-# Packaging and unboxing
+## Packaging and unboxing
 
 {% include figure image_path="/assets/review/NVIDIA-jetson-nano-2gb/NVIDIA-Jetson-Nano-2GB-Package2-edited.jpg" alt="NVIDIA Jetson Nano 2gb package" caption="NVIDIA Jetson Nano 2gb package" %}
 
@@ -73,7 +73,7 @@ If you already have an NVIDIA Jetson 4Gb you can change the carrier and use on y
 
 {% include figure image_path="/assets/review/NVIDIA-jetson-nano-2gb/JetsonNanoCarriers.jpg" alt="NVIDIA Jetson Nano carriers" caption="NVIDIA Jetson Nano carriers" %}
 
-# Architecture and specifications
+## Architecture and specifications
 
 The NVIDIA Jetson Nano 2Gb use the same architecture of the 4Gb version, the main difference is the Memory size, only 2Gb. The NVIDIA Jetson Nano use a ARM57 CPU with a NVIDIA Maxwell 128core GPU, but below a short list of the main specifications for this developer kit:
 
@@ -93,7 +93,7 @@ The NVIDIA Jetson Nano 2Gb use the same architecture of the 4Gb version, the mai
 | Size | 100mm x 80mm x 29mm |
 | Power	| USB-C port (power brick not included) |
 
-## Difference between Nano 4Gb & 2Gb
+### Difference between Nano 4Gb & 2Gb
 
 The NVIDIA Jetson Nano 2GB is an excellent entry-level Jetson board. 
 
@@ -116,7 +116,7 @@ Now the **Jetson Nano 2Gb** code name **Batuu**. It was a remote terrestrial [pl
 
 The Jetson Nano 4Gb is the Porg were a species of sea-dwelling bird. They were native to the planet Ahch-To, where Jedi Master Luke Skywalker made his exile in the years prior to the Battle of Crait. More info from [Wookiepedia](https://starwars.fandom.com/wiki/Porg)
 
-# Jetson AI Certification Programs
+## Jetson AI Certification Programs
 
 The NVIDIA Deep Learning Institute (DLI) is launching the NVIDIA Jetson AI Certification Program, a series of hands-on self-paced educational tutorials, video walkthroughs, and project-based assessments aimed at educators and learners. The Jetson AI Fundamentals course teaches the fundamentals of training/inference workflow, data collection, and real-time computer vision. It covers classification and regression networks, along with object detection and semantic segmentation.
 
@@ -133,7 +133,7 @@ There are currently two certifications included in the program:
 1. **The Jetson AI Specialist** certification for students, makers, hobbyists, or anyone looking to get started with AI.
 2. **The Jetson AI Educator** certification for educators and instructors who may want to teach AI in their own classes or courses.
 
-## Jetson Community Projects
+### Jetson Community Projects
 There are amazing NVIDIA Jetson projects available, yes, sure, I kindly suggest first for all my jetson-stats to read the status of your board, but as well there are other friends that are made really cool projects, below I list some projects that I suggest:
 
 | Project | Image | Description |
@@ -143,7 +143,7 @@ There are amazing NVIDIA Jetson projects available, yes, sure, I kindly suggest 
 | **Real-time human pose estimation** | ![realtime pose estimation]({{ '/assets/review/NVIDIA-jetson-nano-2gb/realtime-pose-estimation.png' | relative_url }}) | This project features multi-instance pose estimation accelerated by NVIDIA TensorRT. It is ideal for applications where low latency is necessary. It includes:<br/>– Training scripts to train on any key point task data in MSCOCO format<br/>– A collection of models that may be easily optimized with TensorRT using torch2trt<br/>This project can be used easily for the task of human pose estimation or extended for something new.|
 | **Recognizing sign language with Jetson Nano**<br/>by [Dennis Faucher](https://twitter.com/dennisfaucher) | ![Sign language]({{ '/assets/review/NVIDIA-jetson-nano-2gb/community-sign_language.png' | relative_url }}) | The Jetson Nano caches this model into memory and uses its 128 core GPU to recognize live images at up to 60fps. That high fps live recognition is what sets the Nano apart from other IoT devices. I have been hearing recommendations toward “Train in the cloud, deploy at the edge” and this seemed like a good reason to test that concept. Mission accomplished. |
 
-# Benchmarks
+## Benchmarks
 Running inference benchmarks is easy with our benchmarking utility hosted at [jetson_benchmarks](https://github.com/NVIDIA-AI-IOT/jetson_benchmarks.git).
 The utility provides a simple interface to run benchmarks.
 

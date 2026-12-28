@@ -84,7 +84,7 @@ Seeed Studio also sells different solutions of the same reComputer J10 series:
 * [reComputer J1010](https://www.seeedstudio.com/Jetson-10-1-A0-p-5336.html)
 * [reComputer J1020](https://www.seeedstudio.com/Jetson-10-1-H0-p-5335.html)
 
-# Product overview
+## Product overview
 
 The [Seeed Studio reComputer J1020](https://www.seeedstudio.com/Jetson-10-1-H0-p-5335.html) appears in a nice black carton package where the Aluminum case is cushioned by foam.
 
@@ -104,7 +104,7 @@ This box looks pretty nice and safe for transport. I liked the engraved logo whe
 **ℹ️ INFO** If you want to see a review of the unboxing, open my [📸 robo.panther](https://www.instagram.com/robo.panther/) instagram account and watch my [🎞️ **reel**](https://www.instagram.com/reel/Cg4t5ZSlNfa/?igshid=YmMyMTA2M2Y=)
 {: .notice--primary}
 
-## Main features
+### Main features
 
 * **Hand-size edge AI device** built with NVIDIA Jetson Nano 4GB Production Module, with onboard rich IOs including Gigabit Ethernet port, USB 3.0 & USB 2.0 ports, HDMI port, and SD card slot.
 * **128 NVIDIA CUDA® cores deliver 0.5 TFLOPs (FP16)** to run AI frameworks and models for applications like image classification, object detection, segmentation, and speech processing.
@@ -112,7 +112,7 @@ This box looks pretty nice and safe for transport. I liked the engraved logo whe
 * **Incredibly power efficient**: powered by Type C 5V/3A, consuming as little as 5 watts.
 * **Expandable** with the onboard interfaces and reComputer case, able to mount on the wall with mounting holes on the back.
 
-# reComputer J1020
+## reComputer J1020
 
 The box looks pretty solid and well-designed. Inside the Aluminum case are assembled on the Seeed Studio custom developer board the NVIDIA Jetson Nano module with heatsink, same of the official NVIDIA Developer Kit.
 
@@ -132,7 +132,7 @@ In the second box is available a 12V power supply with all adapters, for all mai
 
 This power supply works with a 100-240V input with an output of 12V at 2A continuous. This power AC/DC adapter has a power jack output that fits with the NVIDIA Jetson Nano custom carrier board.
 
-## Aluminum case
+### Aluminum case
 
 The Aluminum case is pretty solid and straightforward to use a Jetson Nano for server application or AI.
 
@@ -154,7 +154,7 @@ I suggest that NVIDIA Jetson Nano not use the cover and make it possible to plug
 
 This aluminum case is also fit for an [NVIDIA Jetson Xavier NX](https://rnext.it/review/nvidia-jetson-xavier-nx/) board. In this case, you don’t need to modify anything; the heatsink already has a little fan.
 
-## Carrier board
+### Carrier board
 
 The Seeed Studio reComputer J1020 offers an excellent custom carrier well design. In addition, it looks like to have on your hands an official NVIDIA Jetson Nano Developer kit.
 
@@ -189,7 +189,7 @@ Compared to the official Developer Kit, this carrier reComputer J1020 uses an NV
 **ℹ️ INFO** This NVIDIA Jetson has already installed the **Jetpack 4.6**. So you can use it directly when you power on the system.
 {: .notice--primary}
 
-# Install on SD card
+## Install on SD card
 
 Here we are!
 
@@ -212,7 +212,7 @@ For the first option, pretty simple and you can follow the SDK wizard, just reme
 
 Below you can follow another way to build your NVIDIA Jetson Nano image starting from binaries and sample files.
 
-## Assemble rootfs
+### Assemble rootfs
 
 Open the command line of your host machine and write:
 
@@ -228,7 +228,7 @@ where:
 * `L4T_RELEASE_PACKAGE` is the Linux for Tegra folder
 * `SAMPLE_FS_PACKAGE` is the Tegra Linux sample root file system you downloaded from NVIDIA Jetpack website
 
-## Flash system on Jetson
+### Flash system on Jetson
 
 Now you need only to flash the NVIDIA Jetson Nano with SSD following the command below:
 
@@ -256,7 +256,7 @@ sudo apt update
 sudo apt full-upgrade
 ```
 
-## Format and Install SD card
+### Format and Install SD card
 
 **ℹ️ INFO** This Guide is part of the Seeed Studio documentation [Expansion Via M.2 Slot On Carrier Board And SSD](https://wiki.seeedstudio.com/reComputer_Jetson_Memory_Expansion/#expansion-via-m2-slot-on-carrier-board-and-ssd)
 {: .notice--primary}
@@ -301,7 +301,7 @@ and finally complete the installation running the last script:
 
 When you restart reComputer, you will see that the eMMC has become an external storage device on the main interface.
 
-# Reference
+## Reference
 
 All reference you can find here:
 * [Seeed Studio](https://www.seeedstudio.com)

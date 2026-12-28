@@ -37,7 +37,7 @@ Le caratteristiche salienti della scheda sono qui elencate:
 
 Per poter verificare il perfetto funzionamento del motore e dell’H-Bridge, si è predisposto un sistema di test, i cui elementi sono mostrati nella figura precedente.
 
-# Test
+## Test
 
 Misurando la tensione ai capi del motore, si è misurato il ripple presente in uscita dalla scheda di controllo (nella figura successiva) e la frequenza di PWM massima sopportabile dal sistema. Alla fine di tali test si sono quindi definiti i valori effettivamente utili per il sistema di controllo.
 

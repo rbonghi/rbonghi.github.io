@@ -48,7 +48,7 @@ The new development board has the Jetson TX1 core mounted in a discovery board w
 
 NVIDIA Jetson TX1 has a continuous voltage supply converter and it works from 5.5V to 19V. In the NVIDIA box contains an AC-DC converter with an output of 19V.
 
-# On board – detail
+## On board – detail
 
 The Jetson development board has many different connectors. The first one, in the center of this figure, it is mounted with four screws the Jetson TX1 core. Around the TX1 there are many connectors, PCI express for differents expansion boards (example a NVIDIA GTX or audio interface, etc etc). In the corner are mounted four buttons to re-flash the board, control the volume or power on.
 
@@ -69,7 +69,7 @@ More interesting a free space available for expansion board for:
 
 All GPIO availables can works at 1.8V or 3.3V. This is set with a jumper near the connector.
 
-# Basic information
+## Basic information
 
 When Jetson TX1 start, it run with Ubuntu 14.04, in fact if you launch a in command line “lsb_release” you can read all information about the operative system. The Jetson TX1 compare with the Jetson TK1 is more quickly to load all graphical components.
 ```
@@ -154,7 +154,7 @@ Revision    : 0000
 Serial        : 088403e800000000
 ```
 
-# Devices
+## Devices
 
 The Jetson TX1 have availables all wi-fi and bluetooth connection with an internal USB connection, in fact when you launch the command “lsusb” you can find a particular device called “Nvidia corp”
 ```

@@ -1,6 +1,6 @@
 ---
 title: "Desktop PC Assembly"
-excerpt: "After two weeks and say bye to my lab in Rome I change to my new city, Milan. In this video we see in action  the NVIDIA Jetson Nano in action, the power consumption compare with the Raspberry Pi 3 and the power life of the board."
+excerpt: "Watch a desktop PC build from the Cooler Master case to the finished assembly, with photos of the parts and each stage."
 classes: wide
 redirect_from:
   - /2017/03/pc-building/
@@ -34,14 +34,14 @@ Last July I have built my robot, and promised a video. Now after nine month I ha
 
 Good vision!
 
-# Case
+## Case
 
 {% include gallery id="case" caption="Cooler Master case" layout="half" %}
 
-# PC parts
+## PC parts
 
 {% include gallery id="parts" caption="Components" %}
 
-# Assembly
+## Assembly
 
 {% include gallery id="assembly" caption="PC assembly" %}

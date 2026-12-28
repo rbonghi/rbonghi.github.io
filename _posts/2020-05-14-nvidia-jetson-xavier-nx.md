@@ -61,7 +61,7 @@ The new NVIDIA Jetson Xavier NX deliver the following key benefits to edge AI de
 
 **The Jetson Xavier NX Developer Kit is now available for *$399* at [NVIDIA.com](https://nvda.ws/3bqcNEx) and from channel partners worldwide. But now hands on this new developer kit!** 
 
-# Package and unboxing
+## Package and unboxing
 
 When you bring your box, the first difference that I notice is the box size. I bigger than the Jetson Nano package, and compare the Jetson Nano is included a Power supply to switch on the NVIDIA Jetson Xavier NX. In particular in the second picture is listed all components included.
 
@@ -75,7 +75,7 @@ Inside the box is included a **45W Power Supply Unit** (PSU) and works at **19V*
 
 Yes compare the NVIDIA Jetson Nano, the new NVIDIA Jetson Xavier NX require 19V at 2.3A to works! To control more power the new Jetson Xavier NX require more POWER! I will go more in deep about the power supply on the next chapter.
 
-# Hardware and Design
+## Hardware and Design
 
 The new look of the **Jetson Xavier NX** is similar to the previous Jetson Nano, but there are some new parts just leap out at you. The first one is FINALLY a new integrated fan on the dissipator. I love this new engineering choice for this developer board! Now when I will use on my robots I will not count an extra space for the fan. It’s a compact board with all I needed.
 
@@ -87,7 +87,7 @@ On bottom the carrier is completely different compare the Jetson Nano developer 
 
 A great point for the new Jetson Xavier NX developer kit is included a WiFi module with antennas, and we can see already mounted on the bottom of the board.
 
-## Architecture
+### Architecture
 
 The NVIDIA Jetson Xavier NX is born from a the [NVIDIA Volta Architecture](https://www.nvidia.com/en-gb/data-center/volta-gpu-architecture/) with 384 NVIDIA CUDA cores plus 48 Tensor cores! A new evolution from a Maxwell 128-core on Jetson Nano. The CPU architecture works on a 6 core [ARMv8.2](https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/armv8-a-architecture-evolution) at 64bit and use 2 NVLDA engines plus 8GB RAM DDR4.
 
@@ -150,7 +150,7 @@ Finally the default memory configuration use 6 ZRAM slot at 500Mb. Below a scree
 
 {% include figure image_path="/assets/review/NVIDIA-jetson-xavier-nx/jetson-xaviernx-mem.png" alt="jtop memory - NVIDIA Jetson Xavier NX" caption="jtop memory - NVIDIA Jetson Xavier NX" %}
 
-## Difference between Jetson Nano
+### Difference between Jetson Nano
 
 Like what I show before, the Jetson Xavier NX have a similar carrier of the Jetson Nano.
 
@@ -179,7 +179,7 @@ This board have the same name of the scavenger Rey home world in Star wars. Who 
 
 {% include figure image_path="/assets/review/NVIDIA-jetson-xavier-nx/jtop-info-xaviernx.png" alt="jtop architecture and libraries" caption="jtop architecture and libraries" %}
 
-# Cloud Native Architecture
+## Cloud Native Architecture
 
 Cloud-native technologies are the way forward: microservice architecture, containerization, and orchestration have enabled cloud applications to escape the constraints of older, monolithic software workflows. A similar transformation is now coming to AI edge devices. The jump to microservice
 architecture results in the split of applications into collections of small services. Because development of a self-contained service can be done without necessarily having to update other application components, time to market can be accelerated with scalable software development, and updates throughout the product life cycle are made easier.
@@ -189,7 +189,7 @@ architecture results in the split of applications into collections of small serv
 The use of containerized applications brings cloud-native capability to edge devices. Packaging application components and their dependencies together in containers for deployment allows clear separation between an application and the underlying software environment. This enables OS updates for feature enhancements or bug/security fixes without impacting installed applications, and vice versa.
 Applications can be installed, updated, rolled back, or removed without impacting the OS.
 
-# Multicontainers
+## Multicontainers
 
 First test that I run is the multicontainer demo, this is built around the example use case of AI applications for service robots. Service robots are autonomous robots and interact with people usually in retail, hospitality, healthcare, or warehouse settings.
 Consider a service robot in a retail setting providing customer service, like interacting with customers and providing helpful answers to customer queries.
@@ -241,7 +241,7 @@ There are five containers in action on Jetson Xavier NX:
 * gaze-demo
 * deepstream-demo-pretrained
 
-## Jetson Xavier NX a AI platform
+### Jetson Xavier NX a AI platform
 
 The NVIDIA AI platform brings optimized AI tools, libraries, and SDKs such
 as CUDA, CuDNN, TensorRT, and DeepStream to the Jetson platform, enabling developers to seamlessly train AI applications on powerful cloud GPUs and deploy trained networks on Jetson-powered AI edge devices.
@@ -250,7 +250,7 @@ All libraries and SDK are simple to install directly from the SDK manager and wi
 
 {% include figure image_path="/assets/review/NVIDIA-jetson-xavier-nx/DeepLearningInferencePerformance.png" alt="Deep Learning Inference Performance" caption="Deep Learning Inference Performance" %}
 
-# Benchmark
+## Benchmark
 
 Last test is check the performance of the new NVIDIA Jetson Xavier NX, to test it, I use this really cool benchmark repository [jetson_benchmark](https://github.com/NVIDIA-AI-IOT/jetson_benchmarks) where is possible to test different models directly on board. the output is completely another story compare a Nano. In the same size another power!
 
@@ -265,7 +265,7 @@ Last test is check the performance of the new NVIDIA Jetson Xavier NX, to test i
 |6 ResNet50_224x224 | 25.933791 | 845.337518 | 830.919699 |
 |7 ssd-mobilenet-v1 | 29.884008 | 884.193146 | 894.364623 |
 
-# Price and shop
+## Price and shop
 
 The Jetson Xavier NX Developer Kit is now available for **$399** at [NVIDIA.com](https://nvda.ws/3bqcNEx) and from channel partners worldwide.
 {: .notice--success}

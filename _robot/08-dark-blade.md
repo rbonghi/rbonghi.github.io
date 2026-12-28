@@ -155,6 +155,6 @@ Il robot Dark Blade alle prese con un avversario, riuscirà il  robot a sconfigg
 
 {% include video id="AKx7fkG_s78" provider="youtube" %}
 
-# Premi
+## Premi
 
 {% include gallery id="dark-blade-premi" caption="Dark Blade premi" %}

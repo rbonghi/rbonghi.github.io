@@ -73,7 +73,9 @@ To run the same route checks after a local build: `python3 scripts/check_site.py
 
 The same command reports non-blocking warnings for missing, blank or duplicate
 titles and meta descriptions, missing or multiple H1s, skipped heading levels
-and images without an alt attribute. Redirects are skipped. Duplicate counts
+and images without an alt attribute. Heading jumps include the destination's
+first CSS class when present, to help distinguish theme components from article
+headings. Redirects are skipped. Duplicate counts
 refer to groups of pages; line numbers refer to generated HTML. An explicit
 `alt=""` is allowed for decorative images.
 

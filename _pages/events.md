@@ -1,5 +1,6 @@
 ---
 title: Events
+description: "Talks, demos and conference reports from Maker Faire, NVIDIA GTC and other robotics events."
 layout: category
 permalink: /events/
 redirect_from:

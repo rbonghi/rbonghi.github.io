@@ -62,7 +62,7 @@ unav is a fusion from three different project. This project started during the a
 
 {% include feature_row id="unav-history" type="left" %}
 
-# How it's works
+## How it's works
 
 inside the unav beats an "home made" kernel that control all peripherals and with these can control two DC brushed motors. All code as written in MPLABX.
 

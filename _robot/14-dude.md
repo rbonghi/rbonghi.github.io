@@ -123,13 +123,13 @@ old-pictures:
 
 Dude is a little robot for with two wheels (diameter 7cm and 14cm of wheelbase) and weight about 2 kg. It is equipped by a RGBD sensor, a NVIDIA Jetson TK1 board and the unav motor control board. This robot interact and perceives of obstacles around it. it can send real time all pictures from the environment that surrounds it. The applications for "Dude" are wandering and interaction with humans in unknown environments, you study of intelligent control techniques for human-computer interaction, the children's entertainment, etc etc.
 
-# Autonomous
+## Autonomous
 
 {% include video id="AwjWyYiNe6I" provider="youtube" %}
 
 With ROS, Dude can wandering autonomously and with a web remote control you can read all telemetry information and diagnostic the heat of  the robot. The sensors of the robot are RGBD camera and encoder for the wheels.
 
-# SLAM
+## SLAM
 
 {% include video id="9xmIucDrj4c" provider="youtube" %}
 
@@ -141,19 +141,19 @@ and an example of map building
 
 {% include gallery id="mapping" caption="Dude mapping" %}
 
-# Interaction
+## Interaction
 
 {% include video id="A2wEXfcD7Sg" provider="youtube" %}
 
 With the SLAM and an high level control dude can interact with the environment. A graphic interface for PC or an web remote control  system. You can set a goal inside a map, built in real time, and you can see the robot build a path and following it.
 
-# Simulation
+## Simulation
 
 Dude is on Gazebo as well. In this picture some screenshots in simulation
 
 {% include gallery id="simulation" caption="Dude in simulation" %}
 
-# Open source & open hardware
+## Open source & open hardware
 
 It's totally available the source code to configure my same robot.
 
@@ -161,7 +161,7 @@ On my github account you can download all code and the mechanical design of the 
 
 Follow the special feature available in this robot.
 
-## Bill of Materials (BOM)
+### Bill of Materials (BOM)
 
 You can find all components with seller reference and link to webpage.
 
@@ -199,7 +199,7 @@ You can find all components with seller reference and link to webpage.
 
 Average total price: **1050€**
 
-## Build
+### Build
 
 In this guide you can build your personal DUDE robot following the steps in this page. The first step is to buy all components and take near you all required equipment.
 
@@ -214,7 +214,7 @@ In this guide you can build your personal DUDE robot following the steps in this
 
 {% include download.html name="dude-frame-parts.pdf" url="https://drive.google.com/file/d/13IcnH2zREmQnL_mBui5WgUlxma-XPCbR/view?usp=sharing" %}
 
-### Preparation
+#### Preparation
 
 With the cutter, cut all frame. Usually I cut with a scissor the border of the parts and with a glue I paste on the PVC. I use this reference to cut all parts, but if you have a laser cutter machine It's  more easy.
 
@@ -247,7 +247,7 @@ When is done to cut all parts, you can start to assembly all part to complete th
 
 {% include gallery id="chassis-parts" caption="Dude Chassis parts" %}
 
-### Electrical connections
+#### Electrical connections
 
 * 2 meters cable, each one with different colors;
 * Fuse holder
@@ -258,7 +258,7 @@ Follow the electrical connection on the picture and build all electrical connect
 
 {% include figure image_path="/assets/robot/dude/electrical_parts.jpg" alt="Dude electrical schematic" caption="Dude electrical schematic" %}
 
-## Assembly
+### Assembly
 
 Bring all 12 threaded rod 6.5mm of length and assembly long of all holes in the border of the base frame;
 Block all threaded rod with a bolt and insert a carbon fiber long 4.5mm in all rods;
@@ -272,7 +272,7 @@ Use the DC/DC converter and fix with 4 screws near the passive wheel. Inside the
 
 {% include figure image_path="/assets/robot/dude/chassis-battery.jpg" alt="Dude DC/DC and battery" caption="Dude DC/DC and battery" %}
 
-### Second frame
+#### Second frame
 
 **Upper** the frame:
 
@@ -304,7 +304,7 @@ Plug last 4mm and 5mm carbon fiber pipes in all rods.
 
 {% include gallery id="second-frame" caption="Dude second frame assembly" %}
 
-### Camera and cover
+#### Camera and cover
 
 Assembly the cover and check if all walls cover enter easily inside the slots in the upper frame;
 Cover the unav and dc/dc 5v regulator with the little upper frame;
@@ -314,7 +314,7 @@ Block the upper frame with the 4 blue bolts.
 
 {% include gallery id="camera-cover" caption="Dude camera and cover" %}
 
-### IMU plane
+#### IMU plane
 
 With the same work to cut the frame of dude, cut the additional 
 
@@ -324,13 +324,13 @@ Final result
 
 {% include figure image_path="/assets/robot/dude/dude-imu-assembled.jpg" alt="Dude with IMU assembled" caption="Dude with IMU assembled" %}
 
-### Extension board
+#### Extension board
 
 From my friend Mauro Soligo (katodo store) I tested the Expansion board for the NVIDIA Jetson TK1
 
 {% include figure image_path="/assets/robot/dude/dude-extension-board.jpg" alt="Dude extension board" caption="Dude extension board" %}
 
-## Install
+### Install
 
 Following the Jetpack Instruction install the firmware and all libraries:
 * CUDA
@@ -360,7 +360,7 @@ htop
 nano
 ```
 
-### Change system hostname
+#### Change system hostname
 
 If you want change the default hostname from **tegra-ubuntu** to **dude** you must change the hostname information in the Jetson TK1 board.
 
@@ -374,7 +374,7 @@ sudo gedit /etc/hosts
 ```
 When complete run `sudo service hostname restart` or restart the Jetson TK1 board
 
-### Drivers
+#### Drivers
 
 If required by default USB3.0 port is not enabled and it is detected as a “simple” USB2.0 port. *(The xTion does not work with USB 3.0 port)*
 ```
@@ -400,7 +400,7 @@ and after
 ./removeSources.sh
 ```
 
-### Install ROS Jade
+#### Install ROS Jade
 
 Following the installation guide for ARMHF distribution on ROS wiki.
 
@@ -440,7 +440,7 @@ And rerun bashrc
 source ~/.bashrc
 ```
 
-# Old pictures
+## Old pictures
 
 Below a short gallery with all pictures
 

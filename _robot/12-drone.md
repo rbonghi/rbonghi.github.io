@@ -60,14 +60,14 @@ The Infineon Larix 5 use an open source IMU using standard interfaces/connectors
 
 All code is available also on [github](https://github.com/ManagementCenterInnsbruck/InfineonMulticopter_LARIX).
 
-# Concept
+## Concept
 
 {% include gallery id="concept" caption="Drone concept" %}
 
-# Drone control
+## Drone control
 
 {% include gallery id="controller" caption="Infineon XMC4500" %}
 
-# Components
+## Components
 
 {% include gallery id="components" caption="Drone components" layout="half" %}

@@ -51,6 +51,6 @@ Enigma è comunque riuscito a vincere vari premi nel corso della sua carriera, q
 
 {% include figure image_path="/assets/robot/enigma/enigma-Robofesta.jpg" alt="Enigma vs Dark Blade" caption="Enigma vs Dark Blade" %}
 
-# Premi
+## Premi
 
 {% include gallery id="premi" caption="Enigma premi" %}

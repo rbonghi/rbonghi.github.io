@@ -39,6 +39,6 @@ Il robot ha gareggiato a molti eventi ed è riuscito a portare a casa qualche co
 
 {% include figure image_path="assets/robot/blue-devil/bluedevil-gara.jpg" alt="Blue Devil robofesta" caption="Blue Devil robofesta" %}
 
-# Premi
+## Premi
 
 {% include gallery id="premi" caption="Blue Devil premi" %}
