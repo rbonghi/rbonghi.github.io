@@ -33,3 +33,47 @@ jobs:
         run: |
           bundle exec jekyll build --safe --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
           python3 scripts/check_site.py "$RUNNER_TEMP/preview"
+      - name: Compare Jampack with the untouched production build (no deploy)
+        run: |
+          set -euo pipefail
+          probe="$RUNNER_TEMP/probe"
+          npm install --prefix "$probe" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1 @divriots/jampack@0.35.0
+          export NODE_PATH="$probe/node_modules"
+          script="$PWD/scripts/image_baseline.cjs"
+          measure() (
+            cd "$1"
+            python3 -m http.server 4000 --bind 127.0.0.1 --directory _site 2>"$2.http" &
+            server=$!
+            trap 'kill "$server"' EXIT
+            node "$script" >"$2.results"
+            echo "MEASURE $2"
+            cat "$2.results"
+            grep ' 404 ' "$2.http" | head -10 || true
+          )
+          measure "$PWD" original
+          trial="$RUNNER_TEMP/trial"
+          mkdir "$trial"
+          cp -a _site "$trial/"
+          start=$SECONDS
+          (cd "$trial" && "$NODE_PATH/.bin/jampack" _site) >"$probe/pack.log" 2>&1 || { tail -c 1400 "$probe/pack.log"; exit 1; }
+          echo "PACK_SECONDS $((SECONDS-start))"
+          du -sb _site "$trial/_site"
+          tail -c 450 "$probe/pack.log"
+          echo
+          python3 - "$trial/_site" <<'PY'
+          from pathlib import Path
+          import sys
+          a,b = Path('_site'), Path(sys.argv[1])
+          for ext in ['html','css','js','gif','svg','webp']:
+              src = list(a.rglob('*.'+ext))
+              changed = sum((b/f.relative_to(a)).is_file() and f.read_bytes() != (b/f.relative_to(a)).read_bytes() for f in src)
+              print('FILES',ext,len(src),len(list(b.rglob('*.'+ext))),changed)
+          for name in ['assets/sport/intro.jpg','assets/project/AGXxavierAdapters/XavierComplete.gif','sitemap.xml']:
+              print('ASSET',name,(a/name).stat().st_size,(b/name).stat().st_size,(a/name).read_bytes()==(b/name).read_bytes())
+          for root in [a,b]:
+              data = [f.read_text() for f in root.rglob('*.html')]
+              print('HTML', {k:sum(d.count(k) for d in data) for k in ['srcset=', 'background-image:', 'adsbygoogle.js', 'gtm.js', '<iframe']})
+          PY
+          measure "$trial" optimized
+          python3 scripts/check_site.py "$trial/_site" >"$probe/check.log" 2>&1 || { head -c 1800 "$probe/check.log"; tail -c 1000 "$probe/check.log"; exit 1; }
+          tail -c 450 "$probe/check.log"
