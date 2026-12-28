@@ -71,6 +71,12 @@ The PR workflow builds both configurations without deploying. It checks generate
 files, not a running Codespace. The theme follows upstream as on the original site.
 To run the same route checks after a local build: `python3 scripts/check_site.py _site`.
 
+The same command reports non-blocking warnings for missing, blank or duplicate
+titles and meta descriptions, missing or multiple H1s, skipped heading levels
+and images without an alt attribute. Redirects are skipped. Duplicate counts
+refer to groups of pages; line numbers refer to generated HTML. An explicit
+`alt=""` is allowed for decorative images.
+
 # Theme reference
 
 Allowed plugins https://pages.github.com/versions/

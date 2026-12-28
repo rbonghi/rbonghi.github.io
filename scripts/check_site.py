@@ -3,6 +3,7 @@
 import os
 import re
 import sys
+from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -32,9 +33,24 @@ class Page(HTMLParser):
         self.invalid_loader = False
         self.ad_loaders = 0
         self.redirect = False
+        self.in_head = self.in_title = False
+        self.metadata = {"title": [], "description": []}
+        self.headings = []
+        self.missing_alt = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "head":
+            self.in_head = True
+        elif self.in_head and tag == "title":
+            self.in_title = True
+            self.metadata["title"].append("")
+        elif self.in_head and tag == "meta" and (attrs.get("name") or "").lower() == "description":
+            self.metadata["description"].append(attrs.get("content") or "")
+        elif re.fullmatch("h[1-6]", tag):
+            self.headings.append((int(tag[1]), self.getpos()[0]))
+        elif tag == "img" and "alt" not in attrs:
+            self.missing_alt.append(self.getpos()[0])
         if tag == "ins" and "adsbygoogle" in attrs.get("class", "").split():
             self.ad_slots += 1
         if tag == "html":
@@ -77,7 +93,15 @@ class Page(HTMLParser):
         if "permalink" in attrs.get("rel", "").split():
             self.posts.append(path)
 
+    def handle_data(self, data):
+        if self.in_title:
+            self.metadata["title"][-1] += data
+
     def handle_endtag(self, tag):
+        if tag == "head":
+            self.in_head = False
+        if tag in ("head", "title"):
+            self.in_title = False
         if tag == "nav":
             self.in_menu = False
 
@@ -85,6 +109,39 @@ class Page(HTMLParser):
         target = urlsplit(urljoin(ORIGIN + self.route, value))
         if target.hostname in {"rnext.it", "www.rnext.it"}:
             self.references.add((unquote(target.path), unquote(target.fragment)))
+
+
+def audit(pages):
+    """Report editorial issues without blocking builds on legacy content."""
+    warnings = defaultdict(list)
+    owners = defaultdict(list)
+    for page in pages.values():
+        if page.redirect:
+            continue
+        for field, values in page.metadata.items():
+            if len(values) > 1:
+                warnings[f"multiple {field} tags"].append(page.route)
+            if not values or not all(value.strip() for value in values):
+                warnings[f"missing or blank {field}"].append(page.route)
+            for value in {" ".join(v.split()).casefold() for v in values if v.strip()}:
+                owners[field, value].append(page.route)
+
+        h1_count = sum(level == 1 for level, _ in page.headings)
+        if h1_count != 1:
+            warnings["missing H1" if not h1_count else "multiple H1"].append(page.route)
+        previous = 0
+        for level, line in page.headings:
+            if level > previous + 1:
+                start = f"H{previous}" if previous else "start"
+                warnings[f"{start} -> H{level}"].append(f"{page.route}:{line}")
+            previous = level
+        for line in page.missing_alt:
+            warnings["img without alt"].append(f"{page.route}:{line}")
+
+    for (field, _), routes in owners.items():
+        if len(routes) > 1:
+            warnings[f"duplicate {field}"].append(", ".join(routes))
+    return warnings
 
 
 def check(root):
@@ -208,6 +265,8 @@ def check(root):
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
     print(f"Checked {len(pages)} HTML files in {environment}.")
+    for issue, findings in sorted(audit(pages).items()):
+        print(f"Warning: {issue} ({len(findings)}): " + "; ".join(findings))
     return errors
 
 
