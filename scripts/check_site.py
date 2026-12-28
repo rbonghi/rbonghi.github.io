@@ -3,6 +3,7 @@
 import os
 import re
 import sys
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
@@ -37,9 +38,15 @@ class Page(HTMLParser):
         self.metadata = {"title": [], "description": []}
         self.headings = []
         self.missing_alt = []
+        self.publication_dates = set()
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "meta" and (attrs.get("property") == "article:published_time"
+                              or attrs.get("itemprop") == "datePublished"):
+            self.publication_dates.add(attrs.get("content"))
+        if tag == "time" and "dt-published" in attrs.get("class", "").split():
+            self.publication_dates.add(attrs.get("datetime"))
         if tag == "head":
             self.in_head = True
         elif self.in_head and tag == "title":
@@ -169,6 +176,35 @@ def audit(pages, pagination):
     return errors, warnings, info
 
 
+def check_collection_dates(root, pages, errors):
+    """Undated portfolio entries must not inherit the build timestamp."""
+    rendered = {p.route.rstrip("/"): p for p in pages.values() if not p.redirect}
+    sitemap = ET.parse(root / "sitemap.xml")
+    modified = {urlsplit(entry.findtext("{*}loc")).path.rstrip("/")
+                for entry in sitemap.getroot() if entry.find("{*}lastmod") is not None}
+    count = 0
+    for collection in ("_robot", "_project", "_sport"):
+        for source in Path(collection).glob("*.md"):
+            header = source.read_text(encoding="utf-8").split("\n---", 1)[0]
+            link = re.search(r"^permalink:[ \t]+(\S+)", header, re.M)
+            if not link:
+                errors.append(f"{source}: missing permalink")
+                continue
+            route = link[1].strip("'\"").rstrip("/")
+            page = rendered.get(route)
+            if not page:
+                errors.append(f"{source}: missing page at {route}")
+                continue
+            if re.search(r"^date:[ \t]+\S", header, re.M):
+                continue
+            count += 1
+            if page.publication_dates:
+                errors.append(f"{route}: unexpected publication date {page.publication_dates}")
+            if route in modified and not re.search(r"^last_modified_at:[ \t]+\S", header, re.M):
+                errors.append(f"{route}: unexpected sitemap lastmod")
+    print(f"Checked {count} undated collection pages.")
+
+
 def check(root):
     errors = []
     files = {f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file()}
@@ -291,6 +327,7 @@ def check(root):
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
     print(f"Checked {len(pages)} HTML files in {environment}.")
+    check_collection_dates(root, pages, errors)
     failures, warnings, info = audit(pages, set(routes[1:]))
     errors.extend(failures)
     for issue, findings in sorted(info.items()):
