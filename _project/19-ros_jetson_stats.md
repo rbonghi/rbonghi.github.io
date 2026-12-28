@@ -17,7 +17,7 @@ header:
 
 A ROS wrapper [jetson-stats](https://github.com/rbonghi/jetson_stats) to ROS where you can read the status of your board via diagnostic messages.
 
-# Installation
+## Installation
 
 1. Check your NVIDIA board have installed jetson-stats otherwise install it
 ```elm
@@ -26,7 +26,7 @@ sudo -H pip install -U jetson-stats
 2. Clone this repository in your workspace
 3. Run catkin_make to locate `ros_jetson_stats` in your workspace
 
-## Setup your launch file
+### Setup your launch file
 
 Add in your launch file the `ros_jetson_stats` package following
 ```xml

@@ -51,6 +51,6 @@ Yes, I've studied in my high school greek and latin! This robot have two wheel a
 
 {% include gallery id="zippy-school" caption="zippy school" %}
 
-# Match
+## Match
 
 {% include gallery id="zippy-match" caption="zippy school" layout="half" %}

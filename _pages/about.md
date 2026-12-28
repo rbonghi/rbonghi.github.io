@@ -52,16 +52,16 @@ During my last years I made [**open-source projects**](/project/), below the mos
 
 Below my professional 💼 [Experience](#experience), 👨‍🎓 [Education](#education), 🏆 [Awards](#awards) and my [Volunteering](#volunteering).
 
-# Experience
+## Experience
 
 For my full resume watch my profile on [LinkedIn](https://www.linkedin.com/in/raffaello-bonghi/){: .btn .btn--info .btn--large}
 
-## 2021 Mar - NOW - NVIDIA
+### 2021 Mar - NOW - NVIDIA
 
 **Website:** [NVIDIA](https://www.nvidia.com/)<br/>
 **Location:** Remote
 
-### 2022 Apr - NOW - Technical Marketing Engineer - AI & Robotics
+#### 2022 Apr - NOW - Technical Marketing Engineer - AI & Robotics
 
 Technical support for companies, marketing and new NVIDIA products on robotics & AI
 
@@ -79,12 +79,12 @@ Technical support for companies, marketing and new NVIDIA products on robotics &
   * The NVIDIA Isaac Platform for the Robotics Industry
   * Migrating ROS-Based robot simulations from Ignition Gazebo to NVIDIA Isaac SIM
 
-### 2021 Mar - 2022 Apr - Developer Relations Manager - AI & Robotics
+#### 2021 Mar - 2022 Apr - Developer Relations Manager - AI & Robotics
 
 * I worked with many start-ups in EMEA and USA, supporting from technical and business aspects
 * Testing new capabilities on Isaac ROS
 
-## 2019 Sep - 2021 Mar - ARM - AI Technology Engineer
+### 2019 Sep - 2021 Mar - ARM - AI Technology Engineer
 
 **Website:** [ARM](https://www.arm.com/)<br/>
 **Location:** Manchester, UK
@@ -92,11 +92,11 @@ Technical support for companies, marketing and new NVIDIA products on robotics &
 * Use and make new models for Monocular Depth Estimation (MDE)
 * 3D localization using different technologies (Active and Passive Stereocameras, cams, lidars)
 
-## 2017 Mar -2019 Sep - NTT Data Italia
+### 2017 Mar -2019 Sep - NTT Data Italia
 
 **Website:** [NTT Data Italia](https://it.nttdata.com/)
 
-### 2018 Oct - 2019 Sep - AI Engineer
+#### 2018 Oct - 2019 Sep - AI Engineer
 
 **Location:** Milan, Italy
 
@@ -105,7 +105,7 @@ Design a crawler to autonomous recognize technologies from text in Social media 
 * Use and Train NLP or NER to recognize sentences from text
 * Develop on Docker a service environment
 
-### 2017 Sep - 2018 Sep - Robotics engineer
+#### 2017 Sep - 2018 Sep - Robotics engineer
 
 **Location:** Tokyo, Japan
 
@@ -116,7 +116,7 @@ Highlights:
 * ROS integration and application with Autoware
 * Develop robotic services in automotive environments
 
-### 2017 Mar - 2017 Sep - IoT and Robotics Engineer
+#### 2017 Mar - 2017 Sep - IoT and Robotics Engineer
 
 **Location:** Rome, Italy *for* DICT laboratory for ENEL SpA
 
@@ -124,9 +124,9 @@ Highlights:
 * IoT analysis and design for new products
 * Control theory and cost optimization
 
-# Education
+## Education
 
-## 2012-2016 - PhD in Automation
+### 2012-2016 - PhD in Automation
 
 University of Rome "La Sapienza" - Italy **&** L2S, Supélec, Université Paris Sud XI - France
 
@@ -136,7 +136,7 @@ University of Rome "La Sapienza" - Italy **&** L2S, Supélec, Université Pari
 
 {% include download.html name="RaffaelloBonghi-PhDThesis.pdf" url="https://drive.google.com/file/d/1TNp8s2uOxqsOj7bFWZpiokMjhZxKKTDL/view?usp=sharing" %}
 
-## 2009-2012 - MSc in System and Control Engineering
+### 2009-2012 - MSc in System and Control Engineering
 
 University of Rome "La Sapienza"
 
@@ -146,7 +146,7 @@ University of Rome "La Sapienza"
 
 {% include download.html name="RaffaelloBonghi-MasterThesis.pdf" url="https://drive.google.com/file/d/1H0ccsGpOpcry1UA5jGtlmFmLlzJjmiXd/view?usp=sharing" %}
 
-## 2006-2009 - BSc in Automation and System Engineering
+### 2006-2009 - BSc in Automation and System Engineering
 
 University of Rome, "La Sapienza"
 
@@ -156,13 +156,13 @@ University of Rome, "La Sapienza"
 
 {% include download.html name="RaffaelloBonghi-BachelorThesis.pdf" url="https://drive.google.com/file/d/1QgnzAhhU5dSZTWwJZ41hChs65VMQpl_j/view?usp=sharing" %}
 
-# Awards
+## Awards
 
 In this section the latest awards I received, for a full list open the 🏆 [award](/awards) page.
 
 {% include latest_posts_page limit=5 page="awards" %}
 
-# Volunteering
+## Volunteering
 
 ### Co-Founder - :pizza: Pizzarobotics
 

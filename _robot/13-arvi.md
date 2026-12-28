@@ -133,7 +133,7 @@ The platform has also been equipped with a recovery system for tile found inside
 
 {% include video id="ByZtmYYAUH0" provider="youtube" %}
 
-# Robot conception
+## Robot conception
 
 The FTU section and profile measures have been the base for the design of a mechanical frame and type of “wheel” to sliding in the toroidal pipe.
 
@@ -160,7 +160,7 @@ Usually, the FTU vacuum vessel is fully dark, and it is required to see in the c
 
 {% include video id="A0O4ZbM9adM" provider="youtube" %}
 
-## Limiter tiles
+### Limiter tiles
 
 In the vacuum vessel, the FTU uses a block of tiles to confine plasma during a reaction. A Block with 30 tiles arranged with 5 x 6 with a weight of 18Kg. Usually are removed and substitute with an IVROS robot, but this robot must remove only in the block.
 
@@ -176,7 +176,7 @@ height | 40 | mm |
 box length | 10 | mm |
 hole thread | 4 | mm |
 
-## ARVI History
+### ARVI History
 
 The ARVI project is an activity during three years. The first release of the robot started with only a short track (with a length of 25cm) from a first release with only two tracks and a first release of hardware works only with a remote control and have different problems to cable routing inside the chassis, this version was used only to test the angle of attack about the tracks and the dumper system to absorb the vibration when ARVI sliding inside the chamber.
 
@@ -188,7 +188,7 @@ Last release of ARVI was totally redefined to include a tile pick up and a new i
 
 The last release of the mobile platform has a new length of 28cm and a cover to protect all electronics components inside the robot.
 
-# Specification
+## Specification
 
 ARVI is a new approach for remote handling in Tokamak maintenance. In the next section we speak about three different version about di mechanical platform. This robot with a low height from ground.
 
@@ -198,14 +198,14 @@ Finally the new robot specification compliant with all FTU constraint are:
 * **Fault** The mobile platform must have a system to rescue system when the robot does not working or it is in fault. This system can move the robot to the starting gate when it have the wheel in stall. A supervisor controller must send diagnostic information about mobile platform;
 * **Tile recover** (Optional in first prototype) The robot must have a system to pick up a tile and move inside the robot in a particular box to store one or more tile broken. A tile have dimension and size written in [table](#limiter-tiles).
 
-# Subsystems
+## Subsystems
 The work presented has divided in different subsystem from Mechanics to communication and power. More focus about all mechanical system, in particular the dumper to absorb the vibration when the robot sliding inside the chamber and the mechanical system to pick up a tile. A detailed list of all subsystem are collected below:
 * **Mechanics and hardware** all characteristics and specification about the robot chassis and all particular mechanical components designed on the ARVI robot.
 * **Sensors** The problem of measuring motor parameters, such as rotor speed and absorption current from the motors and a global description for the vision system.
 * **Power and actuation** This subsystem constituted by the power management system of the mobile platform, and the system of locomotion constituted by two DC motors.
 * **Communication and software** In the last subsystem are discussed the communication between robots and an external computer or tablet. An overview of all protocol in function inside the robot and all software to control or remote control the robot.
 
-# Mechanic and hardware
+## Mechanic and hardware
 
 The chassis in order to ensure proper adhesion to the inner surfaces of the toroid, is divided between the two tracks and a central frame with all electronics components and a system to pick up a tile. The overall structure mechanics is designed and verified through the design software SolidWorks mechanics, developed by Dassault Systèmes, the rendering of ARVI robot is in figure below.
 
@@ -233,7 +233,7 @@ tracked thickness | 4 | cm |
 base frame width | 14.40-15.75 | cm |
 base frame depth | 21 | cm |
 
-## Spring subsystem
+### Spring subsystem
 
 The ARVI platform use to damping all vibrations when the robot move inside the chamber a spring subsystem. This subsystem is in figure below is assembled between the central part of the robot and the track system.
 
@@ -257,7 +257,7 @@ $$ k = \frac{W}{2} \frac{L_{1}}{L_{4a}\delta} $$
 
 With this information is be possible to find a good spring damper for the robot.
 
-## Tiles pick-up
+### Tiles pick-up
 
 ARVI have a mechanical subsystem to pick-up a broken tile, with two blades and a piston moved by cam. The blades are actuated by two servo commands. These blades have a particular shape to bottleneck, when the robot approach a tile, passive align the sides tile’s. An overview of this subsystem is in figures 5.9.
 
@@ -273,7 +273,7 @@ The piston move up and down with a four white brackets. This system with a cam m
 
 {% include video id="EqSFoqaRO4Q" provider="youtube" %}
 
-# Sensors
+## Sensors
 
 It was chosen a high definition camera USB, it is produced by Logitech HD camera marketed by Microsoft LifeCam the 3000HD. To reduce the space on the platform is
 mounted without the protective.
@@ -282,7 +282,7 @@ mounted without the protective.
 
 Another camera is used for show the tile behind the piston. This camera is required to the technician and for the controller to complete a good placement the robot over the tile.
 
-# Power
+## Power
 
 The subsystem “Power management” consists of a system of a AD-DC power regulator, derivation of PC power supply.
 A switching regulator mounted on the “Reg Board”, the category of DC / DC converters, in figure 5.13 ensures the correct supply of energy to all the various tics electronic component, except for motors that are powered by the “H-Bridge” discussed later. This choice is better in comparison to the use of a linear regulator, which dissipate a higher power than that required by the platform.
@@ -293,7 +293,7 @@ The advantage of this technique is to reduce drastically the power dissipated by
 In such a regulator output, requires a passive filter-type LC (such a filter is actually LRC with the resistance constituted by the conductor of the inductance of a few ohms) in order to obtain a signal the linear as possible to the heads of the other devices on the mobile platform. References in the literature on the design of power supplies.
 It is used for the switching regulator integrated produced by the National LM2576, which has the small size and the features necessary to meet the specifications of the project. The low pass filter has been realized with an inductance of $L = 20\mu H$ and a capacitor $C = 100\mu F$.
 
-## Actuation
+### Actuation
 
 The tracks have moved through the motors which allow a good relationship velocity-torque output. Consumption is particularly low for the usual schemes work the robot, of the order of 400 mA - 600 mA at maximum voltage of 12V. The velocity that the engine may reach is about 170 RPM with a load of about one pound, then equivalent to about 17 rad / s.
 
@@ -315,7 +315,7 @@ The channels can be configured as servo outputs for use with standard RC servo b
 
 The integrated control of velocity and acceleration of each channel makes it simple to get movimentaciones "soft". In this prototype is used for the movement of the pan-tilt of the camera and for controlling the attitude on the tracks.
 
-# Communication and software
+## Communication and software
 
 The mobile platform ARVI implements various software running directly on-board computer and an application interface of the drive commands from keyboard and joystick is finally been also developed a version for the help with the tablet.
 The program present on the robot redirects commands from the external PC and sends commands respectively to the motion control as regards the handling of tracks or to the Mini Maestro as regards commands to be sent to servo controls. Inside each is implemented feedback control that ensures the achievement of the desired locations or speeds.

@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Italian Embedded - Non si fanno Robot senza Embedded"
 excerpt: "Interview (in Italian) on my personal experience in robotics."
 classes: wide

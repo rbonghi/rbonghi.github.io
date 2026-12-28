@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Roboduck"
 excerpt: "(:it: in Italian) This robot controlled by a 18F4500 microchip could be obstacle avoidance little obstacle and walk autonomously."
 permalink: /robot/roboduck
@@ -58,7 +59,7 @@ Una volta ultimato il telaio e verificato il corretto funzionamento si è reso n
 
 Il robot grazie all’elettronica di controllo assicura di potersi muovere evitando gli ostacoli presenti in traiettoria, grazie infatti a due piccoli sensori infrarossi posti proprio sulla “testa” del robot.
 
-# Scheda di controllo
+## Scheda di controllo
 
 La scheda di controllo è costituita da un microcontrollore della serie 18F prodotta dalla microchip. Sulla scheda è stato predisposto un sistema di connettori tali da garantire il corretto montaggio dei servocomandi ed è stato inserito anche un potenziometro analogico ed un pulsante in modo tale da poter essere configurato il robot in modo tale da poter essere calibrato o per testare altre strategie di movimento.
 
@@ -79,7 +80,7 @@ Le specifiche complessive della scheda elettronica e dei vari componenti del rob
 
 Un dettaglio del robot Roboduck in funzione, si può notare la posizione non in asse delle due zampe del robot.
 
-# Video
+## Video
 
 Il video del robot roboduck in funzione, mostra come la camminata è regolare e riesce comunque a muoversi dritto su una superficie liscia.
 

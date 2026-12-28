@@ -1,5 +1,6 @@
 ---
 title: Sport
+description: "Kitesurfing and CrossFit accessories I design and 3D print, from kiteboard camera mounts to a barbell water bottle holder."
 excerpt: "Kitesurfing, CrossFit, and other sports are my favorite activities after robotics."
 layout: collection
 permalink: /sport/
@@ -24,6 +25,6 @@ header:
 
 I enjoy sports, with Kite surfing and CrossFit being my favorites. I'm relatively new to this world, having only two years of experience. Yes, I'm a bit of a nerd, and I didn't participate in many sports before. 😄
 
-Explore my experiences on my personal Instagram account [📸 raffaello86](https://instagram.com/raffaello86).
+I'm on Instagram at [📸 whereisraffo](https://instagram.com/whereisraffo).
 
 Why not leverage my experience in robotics to enhance the equipment I have! Below is a list of the tools and designs I've created for sports.

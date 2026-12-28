@@ -1,5 +1,6 @@
 ---
 title: Publications
+description: "My research papers and conference posters on robotics and automation."
 layout: category
 permalink: /publications/
 redirect_from:

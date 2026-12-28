@@ -17,7 +17,7 @@ I copied and past this post, unfortunately the link is broken :sad:
 
 -------------------
 
-# Continents Apart, Two Students Share a Common Language: They Speak Robot
+## Continents Apart, Two Students Share a Common Language: They Speak Robot
 Posted on OCTOBER 28, 2015 by Samantha Zee
 
 Two students, separated by different cultures and thousands of miles, share a common language. They speak robot.

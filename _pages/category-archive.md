@@ -1,5 +1,6 @@
 ---
 title: "Posts by Category"
+description: "Technical articles, reviews, interviews and events grouped by category."
 layout: categories
 permalink: /categories/
 author_profile: true

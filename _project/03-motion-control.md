@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Motion Control"
 excerpt: "(:it: in Italian) This board was designed in 2008 which a dsPIC Microchip controller can control 2 DC brushed motor with a velocity control. In addiction this board can communicate with the Navigation Board and with a home made communication system send telemetry information to a remoted PC. The evolution of this board is μNAV!"
 permalink: /project/motion-control/
@@ -35,7 +36,7 @@ Le funzioni sono schedulate in ordine di priorità in modo tale da permettere di
 
 La Motion Control è costituita dal dsPIC33FJ128MC802, (nella figura, il particolare del microcontrollore saldato sulla scheda). Esso è un microcontrollore dalle elevate prestazioni (per una rapida consultazione se ne riportano le caratteristiche principali in tabella a fine pagina)
 
-# Architettura interna
+## Architettura interna
 
 Il dsPIC33FJ128MC802 presenta un modulo CPU a 16-bit (data), con un set di istruzioni a 24-bit orientate al digital signal processing. Il Program Counter (PC) a 24-bit consente un indirizzamento fino a 4M x 24bit all’interno della memoria utente. La Program-Memory è di tipo Flash ed ha una capacità di 128KB. La Data-Memory è invece costituita da una RAM da 16KB.
 
@@ -53,7 +54,7 @@ Rispetto alle serie precedenti, la famiglia di microcontrollori dsPIC33 utilizza
 
 Essenzialmente, in un trasferimento DMA, un blocco di memoria viene copiato da una periferica a un’altra. La CPU si limita a dare avvio al trasferimento, mentre il trasferimento vero e proprio è svolto dal controller DMA. Un caso tipico è lo spostamento di un blocco di memoria da unità di memoria esterna alla memoria principale. Se questa operazione, come avviene grazie al DMA, non blocca il processore, esso può continuare a svolgere altre operazioni.
 
-# Caratteristiche
+## Caratteristiche
 
 | Caratteristiche | Descrizione |
 |-----------------|-------------|

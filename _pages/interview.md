@@ -1,5 +1,6 @@
 ---
 title: Interviews
+description: "Watch Raffaello Bonghi discuss robotics, open-source projects and NVIDIA Jetson in interviews and live conversations."
 layout: category
 permalink: /interview/
 classes: wide

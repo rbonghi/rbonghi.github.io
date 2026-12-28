@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Ottobot"
 excerpt: "(:it: in Italian) Exploration robot, base with Microchip dsPIC"
 permalink: /robot/ottobot
@@ -84,7 +85,7 @@ Questa prima versione non aveva sensori che permettessero di individuare ostacol
 
 {% include video id="8aKRTKCEIE4" provider="youtube" %}
 
-# Versione dotata di sensori
+## Versione dotata di sensori
 
 La nuova versione della piattaforma mobile è stata realizzata nel 2009 con la progettazione della scheda per l’acquisizione dei segnali provenienti dai sensori ambientali. Tale scheda era basata anch’essa su un microcontrollore che poteva processare i segnali, generare strategie di controllo avanzate, inviare i dati telemetrici e comandare la scheda “Motion Control”. Con questa nuova piattaforma il robot poteva navigare in ambienti strutturati.
 
@@ -96,7 +97,7 @@ Per provare la nuova scheda venne costruito un primo telaio prototipo per verifi
 
 Una volta scelta la disposizione dei sensori, fu deciso di montare i sensori nel telaio definitivo e poter quindi usare il sistema di visione per poter testare le prime leggi di controllo. In figura è presente un confronto tra la prima versione del telaio e la sua evoluzione sensorizzata.
 
-# Seconda versione
+## Seconda versione
 
 La versione definitiva del telaio includeva anche un sistema di sensori di contatto per la rilevazione di ostacoli al contatto. Questo sistema era costituito da un pannello di alluminio serrato su di una cerniera, che, tramite un sistema di molle, assicurava la cedevolezza del sistema all’urto con un ostacolo e allo stesso tempo, tramite un interruttore, permetteva di inviare un segnale alla scheda di controllo per poter fermare il robot e attuare altre strategie di controllo per evitare che la piattaforma mobile urtasse oggetti incontrati nel suo percorso.
 
@@ -106,7 +107,7 @@ Durante i test fu notato l’assemblaggio dei sensori di contatto e di tutti i d
 
 Inoltre l’altezza dei sensori, risultava di 10cm dal suolo, non permetteva al robot di vedere ostacoli più bassi e le vibrazioni provenienti dai motori e dal suolo causavano lo svitamento spontaneo delle viti di sostegno dei sensori, creando difficoltà nella percezione degli ostacoli.
 
-# Architettura
+## Architettura
 
 Affinché il robot Ottobot possa ricevere le coordinate di destinazione, in modo tale da giungere alla destinazione desiderata. Queste operazioni sono gestite dalla comunicazione della scheda [Navigation Board](/project/navigation-board) e la [Motion control](/project/motion-control).
 
@@ -117,7 +118,7 @@ La comunicazione tra le due schede avviene tramite protocollo SPI, che permette 
 L'alimentazione giunge dalle batterie e viene distribuita, una volta regolata dalla Reg-Board alle varie schede, mentre giunge direttamente ai motori attraverso l'H-bridge.
 La figura precedente rimane esplicativa sull'architettura generale del robot.
 
-## Task manager
+### Task manager
 
 Affinché tutte le operazioni di controllo e pianificazione del robot possano funzionare al meglio, è stato implementato uno scheduler sul microcontrollore che permette di pianificare le varie operazioni da eseguire nell'intervallo disponibile dalla CPU del microcontrollore.
 
@@ -142,7 +143,7 @@ In contemporanea a queste operazioni schedulate, il microcontrollore deve gestir
 * Timer 2 - Timer PWM - **sincrona** ogni Xms
 * Acquisizione seriale - **asincrona**
 
-## Comunicazione
+### Comunicazione
 
 Il sistema principale che il robot utilizza per trasmettere la telemetria e ricevere i comandi di controllo e di gestione è composto da due sotto-sistemi: una macchina a stati finiti (nella figura successiva) che gestisce il pacchetto ricevuto ed un interprete che esegue l’operazione richiesta.
 
@@ -165,7 +166,7 @@ Una volta verificata la corretta ricezione del pacchetto per mezzo del checksum 
 
 {% include video id="fqLXAgC_AmU" provider="youtube" %}
 
-# I livelli
+## I livelli
 
 Il robot Ottobot è di tipologia uniciclo, il telaio dalla forma ottagonale, su cui sono stati montati i motori, batterie e tutta l'elettronica di controllo. Questo è dotato di 2 motori DC pilotati da un ponte H di potenza. Per l'alimentazione è presente una scheda dedicata, dotata di regolatore DC-DC switching. L'intera logica di controllo è gestita dall'unità centrale chiamata “Motion control”.
 
@@ -173,13 +174,13 @@ Il robot Ottobot è di tipologia uniciclo, il telaio dalla forma ottagonale, su 
 
 La struttura del robot è possibile distinguere due livelli, uno di potenza, ed un secondo di controllo. La struttura compatta, dimensione massima di (20cm) garantisce al robot di poter passare in piccoli pertugi.
 
-## Livello 0
+### Livello 0
 
 Dedicato all'allogiamento motori e delle schede di potenza del robot, si possono distinguere chiaramente i due motori su cui sono montati direttamente sull'asse della riduzione le due ruote, in basso il ruotino (terzo punto di appoggio del robot) e due piccoli supporti per tenere le batterie del robot.
 
 {% include figure image_path="/assets/robot/ottobot/ottobot-firstChassisBottom.jpg" alt="Ottobot livello 0" caption="Ottobot livello 0" %}
 
-## Livello 1
+### Livello 1
 
 Su questo piano, dedicato alla logica di controllo è presente la scheda che pilota i motori, comunica la telemetria (posizione, stato motori, velocità, etc etc) al pc. La comunicazione è garantita dal modulo radio XBee.
 
@@ -187,7 +188,7 @@ Su questo piano, dedicato alla logica di controllo è presente la scheda che pil
 
 Il livello 1 è stato aggiornato, al fine di dare la possibilità al robot di superare ostacoli, cosa che precedentemente non era possibile. Sono stati quindi aggiunti sei sensori infrarossi per coprire i 180° gradi frontali del robot e due sensori infrarossi posti posteriormente al robot, infine sono stati aggiunti tre bumper frontali, per rilevare contatti frontali con ostacoli.
 
-# Telemetria
+## Telemetria
 
 La gestione e l’analisi del comportamento del robot viene eseguito dal software MiniPlotter, un programma che permette di visionare in real time l’andamento del robot, di gestirne il movimento e di inviare le coordinate per la regolazione cartesiana. Il sistema è stato sviluppato in Java, per consentire una facile portabilitá da un sistema operativo ad un altro.
 

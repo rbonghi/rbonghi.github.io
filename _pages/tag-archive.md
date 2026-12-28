@@ -1,5 +1,6 @@
 ---
 title: "Posts by Tag"
+description: "Find posts by topic, from NVIDIA Jetson and ROS to individual robots and events."
 permalink: /tags/
 layout: tags
 author_profile: true

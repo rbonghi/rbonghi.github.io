@@ -3,6 +3,7 @@
 import os
 import re
 import sys
+from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -21,6 +22,8 @@ class Page(HTMLParser):
         self.menu = []
         self.buttons = set()
         self.posts = []
+        self.lang = None
+        self.og_locale = None
         self.splash = False
         self.ids = set()
         self.references = set()
@@ -30,13 +33,32 @@ class Page(HTMLParser):
         self.invalid_loader = False
         self.ad_loaders = 0
         self.redirect = False
+        self.in_head = self.in_title = False
+        self.metadata = {"title": [], "description": []}
+        self.headings = []
+        self.missing_alt = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "head":
+            self.in_head = True
+        elif self.in_head and tag == "title":
+            self.in_title = True
+            self.metadata["title"].append("")
+        elif self.in_head and tag == "meta" and (attrs.get("name") or "").lower() == "description":
+            self.metadata["description"].append(attrs.get("content") or "")
+        elif re.fullmatch("h[1-6]", tag):
+            classes = (attrs.get("class") or "").split()
+            self.headings.append((int(tag[1]), self.getpos()[0], classes))
+        elif tag == "img" and "alt" not in attrs:
+            self.missing_alt.append(self.getpos()[0])
         if tag == "ins" and "adsbygoogle" in attrs.get("class", "").split():
             self.ad_slots += 1
         if tag == "html":
             self.environment = attrs.get("data-build")
+            self.lang = attrs.get("lang")
+        if tag == "meta" and attrs.get("property") == "og:locale":
+            self.og_locale = attrs.get("content")
         if tag == "script" and attrs.get("src"):
             src = urlsplit(attrs["src"])
             if src.path.endswith("/adsbygoogle.js"):
@@ -72,7 +94,15 @@ class Page(HTMLParser):
         if "permalink" in attrs.get("rel", "").split():
             self.posts.append(path)
 
+    def handle_data(self, data):
+        if self.in_title:
+            self.metadata["title"][-1] += data
+
     def handle_endtag(self, tag):
+        if tag == "head":
+            self.in_head = False
+        if tag in ("head", "title"):
+            self.in_title = False
         if tag == "nav":
             self.in_menu = False
 
@@ -80,6 +110,63 @@ class Page(HTMLParser):
         target = urlsplit(urljoin(ORIGIN + self.route, value))
         if target.hostname in {"rnext.it", "www.rnext.it"}:
             self.references.add((unquote(target.path), unquote(target.fragment)))
+
+
+# Only these observed Minimal Mistakes transitions are informational.
+THEME_JUMPS = {
+    "author__name": {(0, 3), (1, 3)},
+    "archive__subtitle": {(1, 3)},
+    "nav__title": {(1, 4)},
+    "page__share-title": {(1, 4), (2, 4)},
+}
+
+
+def audit(pages, pagination):
+    errors = []
+    info = defaultdict(list)
+    warnings = defaultdict(list)
+    owners = defaultdict(list)
+    for page in pages.values():
+        if page.redirect:
+            continue
+        for field, values in page.metadata.items():
+            if field == "title" and (len(values) != 1 or not values[0].strip()):
+                errors.append(f"{page.route}: expected one non-empty title")
+            elif len(values) > 1:
+                warnings[f"multiple {field} tags"].append(page.route)
+            elif not values or not all(value.strip() for value in values):
+                warnings[f"missing or blank {field}"].append(page.route)
+            for value in {" ".join(v.split()).casefold() for v in values if v.strip()}:
+                owners[field, value].append(page.route)
+
+        h1_count = sum(level == 1 for level, _, _ in page.headings)
+        if h1_count != 1:
+            errors.append(f"{page.route}: expected one H1, found {h1_count}")
+        previous = editorial = 0
+        for level, line, classes in page.headings:
+            component = next((name for name in classes if name in THEME_JUMPS), None)
+            location = f"{page.route}:{line}"
+            # A sidebar or TOC must not hide a skipped level in the article.
+            parent = previous if component else editorial
+            if component and (previous, level) in THEME_JUMPS[component]:
+                info[f"theme .{component}"].append(location)
+            elif level > parent + 1:
+                start = f"H{parent}" if parent else "start"
+                warnings[f"{start} -> H{level}"].append(location)
+            if not component:
+                editorial = level
+            previous = level
+        for line in page.missing_alt:
+            warnings["img without alt"].append(f"{page.route}:{line}")
+
+    for (field, _), routes in owners.items():
+        if len(routes) < 2:
+            continue
+        if field == "description" and set(routes) <= pagination:
+            info["shared pagination description"].extend(routes)
+        else:
+            warnings[f"duplicate {field}"].append(", ".join(routes))
+    return errors, warnings, info
 
 
 def check(root):
@@ -110,6 +197,9 @@ def check(root):
     for name, page in pages.items():
         for path, fragment in sorted(page.references):
             validate(name, path, fragment)
+        if page.environment and not page.redirect:
+            if not page.lang or not page.og_locale or page.og_locale.split("_")[0] != page.lang:
+                errors.append(f"{name}: inconsistent lang={page.lang!r}, og:locale={page.og_locale!r}")
         if environment == "preview" and page.absolute:
             errors.append(f"{name}: production navigation in preview: {sorted(page.absolute)}")
 
@@ -132,6 +222,12 @@ def check(root):
             errors.append(f"Development file published: {name}")
 
     home = read("/")
+    if home.lang != "en":
+        errors.append("Expected English as the default homepage language")
+    for route in ("/tech/che-nome-dare-robot/", "/interview/Interview-ItalianEmbedded/"):
+        italian = read(route)
+        if (italian.lang, italian.og_locale) != ("it", "it_IT"):
+            errors.append(f"{route}: expected Italian HTML and Open Graph language")
     if not home.splash:
         errors.append("Expected splash homepage at /")
     if "/posts/" not in home.menu or len(home.menu) != len(set(home.menu)):
@@ -194,6 +290,13 @@ def check(root):
             errors.append("Lunr includes redirect or pagination pages")
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
+    print(f"Checked {len(pages)} HTML files in {environment}.")
+    failures, warnings, info = audit(pages, set(routes[1:]))
+    errors.extend(failures)
+    for issue, findings in sorted(info.items()):
+        print(f"Info: {issue} ({len(findings)}), e.g. {findings[0]}")
+    for issue, findings in sorted(warnings.items()):
+        print(f"Warning: {issue} ({len(findings)}): " + "; ".join(findings))
     return errors
 
 

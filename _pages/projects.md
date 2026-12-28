@@ -1,5 +1,6 @@
 ---
 title: Projects
+description: "My hardware and software projects include motor control boards, jetson-stats and ROS tools."
 excerpt: "Not only robotics! My project collection in this page."
 layout: collection
 permalink: /project/

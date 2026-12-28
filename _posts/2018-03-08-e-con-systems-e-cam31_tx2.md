@@ -34,7 +34,7 @@ The company has a variety of products such as [USB 3.0 cameras](https://www.e-co
 
 This review is basically divided into three different steps: e-CAM31_TX2 hardware analysis, camera set up and then results obtained.
 
-# Unboxing
+## Unboxing
 
 The product comes in a little cartoned box cushioned by foam. There is a sticker sign with an instruction of how to find updated documentations, tools and further information on the e-con System developer’s website.
 
@@ -49,7 +49,7 @@ List of components:
   * e-CAM31_TX2 adapter for NVIDIA Jetson TX1/TX2 development kit
 * MicroSD card (Includes drivers for NVIDIA Jetson TX1 and Jetson TX2)
 
-# Hardware
+## Hardware
 
 You can connect the camera [e-CAM31_TX2](https://www.e-consystems.com/autofocus-liquid-lens-nvidia-jetson-tx2-camera.asp) via [Jetson TX1/TX2](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems-dev-kits-modules/) adaptor, its plug and play. It’s possible to use the camera individually (without Jetson TX1/TX2 adaptor). However, it may require some extra setup.
 
@@ -91,7 +91,7 @@ The following table shows different power consumption with a different type **YU
 | 4 | 2304 x 1296 at 60 fps | 5 | 265 | 1.325 |
 | 5 | 2304 x 1536 at 50 fps | 5 | 270 | 1.350 |
 
-# Software
+## Software
 
 Camera drivers, documentation and installation scripts are available inside the MicroSD which comes with the package. Zipped files listed below:
 * e-CAM31_TX2_JETSON_TX1_RELEASE_PACKAGE_V1.01-14-07-2017.tar
@@ -101,7 +101,7 @@ In addition to that, there is a Getting Started Manual to guide you with first s
 
 * e-CAM31_TX2_Getting_Started_Manual_Rev_<version>.pdf
 
-# Installation
+## Installation
 
 To install the driver of the [e-CAM31_TX2](https://www.e-consystems.com/autofocus-liquid-lens-nvidia-jetson-tx2-camera.asp) are available two different ways, where the first one is a launch shell script to download the camera driver and the application script to check if the camera work. The second install from scratch the NVIDIA Jetson kernel and OS in the embedded board.
 
@@ -111,7 +111,7 @@ The driver is a patch for the different version of the kernel, in detail:
 
 The following paragraphs show the installation procedure for the Jetson TX1 and after for the Jetson TX2 and the last paragraph explain how to run the camera from the NVIDIA Jetson TX1 or TX2
 
-## Install only drivers (NVIDIA Jetson TX1)
+### Install only drivers (NVIDIA Jetson TX1)
 
 To launch the script is required to execute **install_tx1_bins.sh** from the NVIDIA Jetson TX1 board. The comment of the script report:
 
@@ -125,7 +125,7 @@ The script install the kernel patch, update the rootfs and add the application t
 
 It’s kindly recommended to use the **L4T_R24.2 (aarch64)** otherwise the Jetson TX1 will be blocked after relaunch.
 
-### Install from scratch (NVIDIA Jetson TX1)
+#### Install from scratch (NVIDIA Jetson TX1)
 
 In this case the installation is completely different and require an erase of the board. Following the “Recovery mode procedure” in the host PC is required to go in the **Quick_Start** folder and proceed with the following command:
 ```
@@ -141,7 +141,7 @@ After it is complete, reboot the Jetson TX1.
 
 **This version install an Ubuntu 16.04 LTS with the Kernel Release R24.2**
 
-## Install only drivers (NVIDIA Jetson TX2)
+### Install only drivers (NVIDIA Jetson TX2)
 
 In this case you can run the script **install_tx2_bins.sh** from the NVIDIA Jetson TX2 board, but is require to work with the release of kernel **L4T_R27.1 (aarch64)** 
 
@@ -153,7 +153,7 @@ In this case you can run the script **install_tx2_bins.sh** from the NVIDIA Jets
 
 The periods in quote above are written inside the script and is mandatory to check if you are working with the same version of the kernel otherwise your Jetson will be compromise.
 
-### Install from scratch (NVIDIA Jetson TX2)
+#### Install from scratch (NVIDIA Jetson TX2)
 
 Following the instruction in the quick start guide, the NVIDIA Jetson TX2 will be ereased. Following the “Recovery mode procedure” in the host PC execute the commands:
 ```
@@ -169,7 +169,7 @@ After it is complete, reboot the Jetson TX2.
 
 **This version install an Ubuntu 16.04 LTS with the Kernel Release R27.1**
 
-# Startup and run
+## Startup and run
 
 *(This section is in common for both NVIDIA Jetson TX1 and NVIDIA JetsonTX2)*
 
@@ -189,7 +189,7 @@ They will be shown the windows to control the setup of the camera and the camera
 
 {% include figure image_path="/assets/review/ecam31_TX2/screenshot_JetsonTX2_camera.png" alt="e-CAM_TK1 GUVCView windows" caption="e-CAM_TK1 GUVCView windows" %}
 
-# Video Test
+## Video Test
 
 In the following video is tested the quality of the camera to evaluate the quality of the auto focus.
 
@@ -197,7 +197,7 @@ In the following video is tested the quality of the camera to evaluate the quali
 
 The camera responds fast when the scene change, but sometimes at short distance the object is not quickly on focus.
 
-# Conclusion
+## Conclusion
 
 This camera is ideal for surveillance, Business monitoring system, medical and much more. With support for 3A (AE,AWB,AF), the e-CAM31_TX2 camera can be used for high quality imaging applications. It can also be used for NIR imaging and day-night imaging application with an IR pass through lens (available via customization).
 
@@ -211,7 +211,7 @@ The following table show the pro versus con of the camera.
 | Short size:<br/>2cm x 2cm| Sometimes the auto focus is slowly to focus the object |
 | Standard connector| |
 
-## Technical informations
+### Technical informations
 
 * Houses e-CAM31_MI0330_MOD – 3.4 MP Camera Module with S-mount lens holder
 * High-speed 4-lane MIPI CSI-2 interface to connect with the CPU

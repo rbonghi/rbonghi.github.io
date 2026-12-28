@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Navigation Board"
 excerpt: "(:it: in Italian) With a Microchip dsPIC33 this board can receive different analog values simultaneously. With different filter and other information from the Motion control this board can control the robot with an obstacle avoidance."
 permalink: /project/navigation-board/

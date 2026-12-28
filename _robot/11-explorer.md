@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Explorer"
 excerpt: "(:it: in Italian) A simple exploration robot, evolution from Ottobot"
 permalink: /robot/explorer
@@ -70,7 +71,7 @@ quei difetti che erano man mano apparsi, come il peso complessivo del robot e il
 
 Prima di tutto sono state cambiate le ruote e il ruotino. Le nuove ruote non avevano una camera d'aria ma una gomma rigida tale da assicurare un buona tenuta sul terreno, eliminando allo stesso tempo, possibili deformazioni dovute al peso. Il ruotino è stato sostituito con una "omniwheel" dando al robot la possibilità di poter, comunque, ruotare sul piano senza che la ruota si allineasse con le ruote motrici.
 
-# Telaio
+## Telaio
 
 Il telaio è stato totalmente riprogettato definendo un sistema di piani modulari, su ciascuno di dei quali erano montati i vari componenti meccanici ed elettronici, i vari sensori erano incastrati e avvitati sulle pareti, aumentando così la solidità della struttura.
 
@@ -94,32 +95,32 @@ La scelta della "omniwheel" al posto della "caster wheel" assicura alla piattafo
 
 Il nome scelto per questo robot è "Explorer", ed è concepito per l'esplorazione in ambienti strutturati, quali ad esempio labirinti o simulazioni di ambienti complessi. Grazie alla costruzione del nuovo telaio e alla sua progettazione mediante CAD è stato possibile progettare il telaio affinché sia possibile produrlo in serie, senza che questo influisca sui costi.
 
-## Livello motori
+### Livello motori
 
 {% include figure image_path="/assets/robot/explorer/explorer-groundFrame.jpg" alt="Explorer Livello motori" caption="Explorer Livello motori" %}
 
 Nel primo livello sono disposti i due motori con encoder. In questa sezione è stato ricavato lo spazio per poter mettere le batterie (non presenti nella foto) il ruotino omnidirezionale posto posteriormente, ed infine tutta l’elettronica di potenza che gestisce l’alimentazione del robot sia per quanto riguarda i motori con il [ponte-H](/project/h-bridge) e per quanto riguarda la distribuzione dell’energia alle schede di controllo e sensori, la [Reg-Board](/project/regboard). Sulle pareti del primo piano sono disposti i sette sensori infrarossi per poter riconoscere ostacoli nelle brevi distanze.
 
-## Livello sensori
+### Livello sensori
 
 {% include figure image_path="/assets/robot/explorer/explorerLivello1.jpg" alt="Explorer Livello sensori" caption="Explorer Livello sensori" %}
 
 Nel secondo livello sono disposti le schede di controllo dei motori quale la [Motion Control](/project/motion-control), la scheda di controllo e acquisizione dati, la [Navigation Board](/project/navigation-board), proveniente da tutti i sensori quali quelli infrarossi e quelli ultrasuoni posti sulle pareti del robot.
 Infine sono montati sui pannelli laterali anche i pannelli di supporto per poter collegare l’ICD3 (Microchip In Circuit Debugger) e riprogrammare i controllori presenti sulle schede logiche. Le schede di comunicazione sono collegati alla scheda di controllo di alto livello tramite un convertitore seriale-USB.
 
-## Livello controllo
+### Livello controllo
 
 {% include figure image_path="/assets/robot/explorer/explorer-Livello2.jpg" alt="Explorer Livello controllo" caption="Explorer Livello controllo" %}
 
 Nell’ultimo livello è presente la Beaglebone Black una scheda con linux a bordo, tale scheda permette di comunicare e gestire le schede di basso livello e governare il robot. Il sistema di sviluppo posto sul robot è ROS. Affinché la scheda sia alimentata è presente anche un piccolo regolatore di tensione che porta la tensione proveniente dalla Reg-Board alla tensione richiesta.
 
-## Jetson TK1
+### Jetson TK1
 
 {% include figure image_path="/assets/robot/explorer/explorer-Jetson-LOW.png" alt="Explorer con NVIDIA Jetson TK1" caption="Explorer con NVIDIA Jetson TK1" %}
 
 Questa versione è stato un test di utilizzo del robot Explorer usando una NVIDIA Jetson TK1, sulla base di questo test si è passati a [Dude](/robot/dude)
 
-# Box
+## Box
 
 Dopo aver progettato il robot Explorer si è reso necessario costruire un box capace a portare il robot con comodità al di fuori dell’ambiente domestico evitando che urti,  intemperie o polvere potessero rovinare il robot al suo interno.
 
@@ -135,7 +136,7 @@ Nelle immagini seguenti si possono osservare i vani della scatola ed i pannelli 
 
 {% include gallery id="box" caption="Costruzione del box di trasporto" %}
 
-# Telemetria
+## Telemetria
 
 {% include figure image_path="/assets/robot/explorer/explorer-plotter.jpg" alt="Explorer plotter" caption="Explorer plotter" %}
 
@@ -155,7 +156,7 @@ Nella IDE si possono simulare in contemporanea più robot mobili ed è possibile
 
 La IDE di sviluppo è sviluppata anche in maniera tale da garantire uno sviluppo graduale delle sue parti, senza intaccare il resto del codice presente. Questa scelta è divenuta di grande utilità, vista la facilità di sviluppare nuovi sistemi di controllo o nuove componenti per la piattaforma mobile. Si è tenuto conto anche della possibilità di pilotare più robot con diversi protocolli di comunicazione oltre quello ZigBee trattato precedentemente. Infatti è possibile poter comunicare con altri robot anche con protocolli di rete WI-FI o direttamente andando ad usare la porta seriale.
 
-## Robot builder
+### Robot builder
 
 É stato sviluppato in dettaglio un sistema di costruzione del robot, all’interno del programma di sviluppo dando quindi la possibilità all’utilizzatore di poter configurare in poco tempo i parametri necessari per farlo funzionare. Nella schermata, nella figura successiva, si possono vedere le varie componenti disponibili nella “palette” ed i componenti che un robot nell’esempio è dotato.
 
@@ -180,7 +181,7 @@ Una volta ultimata la “costruzione” del progetto, questo viene automaticamen
 
 {% include video id="ngGehaS9QzM" provider="youtube" %}
 
-## Simulatore
+### Simulatore
 
 La IDE ha al suo interno un sistema di simulazione che garantisce una simulazione dei vari componenti presenti e simula il comportamento dei sensori in presenza di ostacoli, una libreria di gestione di poligoni restituisce il valore generato dai sensori virtuali ed invia il valore letto al robot relativo, quale che sia virtuale o reale.
 
@@ -188,12 +189,12 @@ La IDE ha al suo interno un sistema di simulazione che garantisce una simulazion
 
 Com’è possibile vedere dall’ultima schermata sono stati simulati più di un robot ed alcuni di essi hanno riconosciuto l’ostacolo (il cubo nero) presente in traiettoria, garantendo quindi la possibilità di far adottare strategie di controllo tali da evitare l’ostacolo e come verranno trattate nel capitolo successivo.
 
-## Codici
+### Codici
 
 Il codice del framework di controllo del robot è disponibile su Github al seguente indirizzo:
 
 [RBFramework](https://github.com/rbonghi/RBFramework.git) ed i file di esempio: [World-RBFramework](https://github.com/rbonghi/World-RBFramework.git)
 
-# Controllo su ROS
+## Controllo su ROS
 
 {% include video id="gGOCGs0BvcA" provider="youtube" %}

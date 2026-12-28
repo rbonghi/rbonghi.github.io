@@ -29,7 +29,7 @@ From the experience with the [NVIDIA Jetson TX1](/review/nvidia-jetson-tx1/) the
 
 With the Jetson TX2 we can start to work with the ubuntu kernel 4.4 and now the CUDA 8.0 has working with the Jetson TX2, and with four CPUs and other two Denver CPUs the new Jetson TX2 can start to improve your experience in robotics and automotive.
 
-# Hardware design
+## Hardware design
 
 The hardware of the Jetson TX2 working with 256 CUDA core at 1.3Ghz, a bit speed up compare the Jetson TX1 (256 CUDA core at 72Mhz). The new architecture with codename Pascal, successor of Maxwell family working with a doubled L2 cache size 524288 bytes.
 
@@ -69,7 +69,7 @@ About the electronics interface the NVIDIA have increased the number of I2C inte
 | SPI | 3x |
 | CAN | Not available | 2x |
 
-# Unboxing
+## Unboxing
 
 Inside the box Jetson box, have:
 * NVIDIA Jetson TX2
@@ -115,7 +115,7 @@ Other for test:
 
 {% include gallery caption="GPIO Expansion Header" %}
 
-# Software
+## Software
 
 With the new release of Jetson the NVIDIA team released the new linux kernel 4.4 and use all last released code to work with the GPU.
 
@@ -135,7 +135,7 @@ With the new release of Jetson the NVIDIA team released the new linux kernel 4.4
 
 Now the NVIDIA Jetson TX2 is integrated on the new Jetpack 3.0. This SDK have integrated all library for Artificial Intelligence and robotics, with the new release you can download in your Jetson [ROS](http://wiki.ros.org/) and other famous library for vision.
 
-# Test with the Jetson TX2
+## Test with the Jetson TX2
 
 The Jetson TX2 start with Ubuntu 16.04 LTS with the registered user “nvidia” pass: “nvidia” and the default system user in “ubuntu” pass: “ubuntu”. In the second user are available all demo folders to try the performance of the CUDA core Pascal architecture and other demos about the camera. In the ubuntu home folder there are all CUDA libraries, visionworks CuDNN and other.
 
@@ -220,7 +220,7 @@ CPU revision : 3
 ```
 The processors 0, 3, 4 and 5 have the same informations.
 
-# Temperature test
+## Temperature test
 
 With this test has checked the performance of the NVIDIA Jetson TX2 to launch the example particles with and without the jetson-clock script. On top we can see the temperature inside the Jetson TX2
 

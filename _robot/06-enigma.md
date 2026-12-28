@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Enigma"
 excerpt: "(:it: in Italian) Enigma was my first minisumo project for didactics. The core of this robot was two different controller. The first one with BEAM technology (only two transistor control the robot movement inside the ring and find the enemy. The last one with an little micro 16F628A for expriment in Basic and C."
 permalink: /robot/enigma
@@ -50,6 +51,6 @@ Enigma è comunque riuscito a vincere vari premi nel corso della sua carriera, q
 
 {% include figure image_path="/assets/robot/enigma/enigma-Robofesta.jpg" alt="Enigma vs Dark Blade" caption="Enigma vs Dark Blade" %}
 
-# Premi
+## Premi
 
 {% include gallery id="premi" caption="Enigma premi" %}

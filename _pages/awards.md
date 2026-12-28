@@ -1,5 +1,6 @@
 ---
 title: Awards
+description: "Awards for my robotics projects, research and work with the NVIDIA Jetson community."
 layout: category
 permalink: /awards/
 classes: wide

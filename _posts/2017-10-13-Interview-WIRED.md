@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "La carica delle macchine autonome"
 excerpt: "A Monaco di Baviera, durante la tappa europea della GPU Technology Conference organizzata da NVIDIA, vanno in scena robot e autonomous machine"
 classes: wide

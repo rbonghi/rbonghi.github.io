@@ -28,6 +28,6 @@ Hello ROS Developers. This is the Morning Sessions of ROSDevDay.
 
 {% include gallery id="ros-dev-day" caption="Event record" %}
 
-# Trailer
+## Trailer
 
 {% include video id="vZnxzbapByM" provider="youtube" %}

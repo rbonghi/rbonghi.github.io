@@ -17,14 +17,14 @@ header:
       url: "/raffaello-bonghi"
 ---
 
-# Personal collaborations
+## Personal collaborations
 
 For personal collaborations, my email is:
 
 📧 [**raffaello@rnext.it**](mailto:raffaello@rnext.it)
 {: .text-center}
 
-# Social
+## Social
 
 Follow my channels:
 
@@ -32,7 +32,7 @@ Follow my channels:
 * Github: [@rbonghi](https://github.com/rbonghi)
 * YouTube: [RaffaelloBonghi](https://www.youtube.com/RaffaelloBonghi)
 * Instagram technology:[robo.panther](https://instagram.com/robo.panther)
-* Instagram personal: [raffaello86](https://instagram.com/raffaello86)
+* Instagram personal: [whereisraffo](https://instagram.com/whereisraffo)
 
-# Send me Gadgets!
+## Send me Gadgets!
 {: .text-center}
