@@ -24,7 +24,7 @@ feature_row:
     url: "https://nanosaur.ai/"
     btn_label: "Make it"
     btn_class: "btn--success"
-  - image_path: /assets/images/panther.jpg
+  - image_path: /assets/images/panther-card.jpg
     alt: "Panther"
     title: "🐆 Panther"
     excerpt: "Panther an autonomous tracked robot, with a ZED2 stereocamera and an NVIDIA Jetson AGX Xavier."

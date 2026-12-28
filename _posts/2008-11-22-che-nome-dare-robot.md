@@ -23,7 +23,7 @@ feature_row:
     url: "https://nanosaur.ai/"
     btn_label: "Leggi di più"
     btn_class: "btn--primary"
-  - image_path: /assets/images/panther.jpg
+  - image_path: /assets/images/panther-card.jpg
     alt: "Panther"
     title: "🐆 Panther"
     excerpt: "Panther an autonomous tracked robot"

@@ -5,7 +5,7 @@
         <div class="grid__item">
             <div class="archive__item">
                 <div class="container">
-                    <iframe class="responsive-iframe"
+                    <iframe class="responsive-iframe" title="Discord community" loading="lazy"
                         src="https://discordapp.com/widget?id={{ site.discord.id }}&theme=dark" allowtransparency="true"
                         frameborder="0"
                         sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

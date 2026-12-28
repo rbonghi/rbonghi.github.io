@@ -17,6 +17,7 @@ These instructions apply throughout the repository.
 
 ## Site conventions
 
+- Prefer existing theme includes and Liquid macros over raw HTML. Never bypass an existing template abstraction for a local optimization without evaluating a reusable, theme-compatible solution first.
 - Keep GitHub Pages' native Jekyll publishing model and Minimal Mistakes. PR checks must not deploy. Keep development files, including AGENTS.md, out of the generated site.
 - Preserve the splash as the only homepage at `/`. Keep **Posts** pointing to `/posts/` with the existing year, category and tag navigation. Do not add a competing menu item or duplicate archive buttons.
 - Treat pagination as a separate decision from menu visibility. Before changing it, check the template, generated routes, inbound links, redirects, Lunr results and tests. Keep published pagination URLs in place by default. Do not move them and add per-page redirects to compensate.
