@@ -33,10 +33,3 @@ jobs:
         run: |
           bundle exec jekyll build --safe --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
           python3 scripts/check_site.py "$RUNNER_TEMP/preview"
-      - name: Measure local image payloads (temporary baseline for issue 8)
-        run: |
-          npm install --prefix "$RUNNER_TEMP/probe" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
-          python3 -m http.server 4000 --bind 127.0.0.1 --directory _site &
-          server=$!
-          trap 'kill "$server"' EXIT
-          NODE_PATH="$RUNNER_TEMP/probe/node_modules" node scripts/image_baseline.cjs
