@@ -9,7 +9,7 @@ title: "rnext - Raffaello Bonghi"
 masthead_title: "rnext"
 subtitle: "Raffaello Bonghi"
 name: &name "Raffaello Bonghi"
-description: &description "Raffaello Bonghi’s engineering portfolio: robotics, open-source software, electronics and 3D-printed sports equipment."
+description: &description "Raffaello Bonghi's engineering portfolio: robotics, open-source software, electronics and 3D-printed sports equipment."
 url: https://rnext.it
 repository: "rbonghi/rbonghi.github.io"
 teaser: /assets/images/intro.jpg

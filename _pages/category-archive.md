@@ -1,6 +1,6 @@
 ---
 title: "Posts by Category"
-description: "Explore the archive by category, including technical articles, reviews, interviews and events."
+description: "Technical articles, reviews, interviews and events grouped by category."
 layout: categories
 permalink: /categories/
 author_profile: true

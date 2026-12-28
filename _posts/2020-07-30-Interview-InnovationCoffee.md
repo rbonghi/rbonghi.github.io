@@ -1,6 +1,6 @@
 ---
 title: "ARM Innovation Coffee - Robots on Air"
-excerpt: "Robots on Air: join Raffaello Bonghi for the July 2020 Arm Innovation Coffee robotics roundtable."
+excerpt: "Robots on Air: my conversation about robotics on Arm Innovation Coffee in July 2020."
 classes: wide
 header:
   video:

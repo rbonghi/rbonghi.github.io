@@ -1,6 +1,6 @@
 ---
 title: Awards
-description: "Awards and recognition for Raffaello Bonghi’s robotics projects, research and work with the NVIDIA Jetson community."
+description: "Awards for my robotics projects, research and work with the NVIDIA Jetson community."
 layout: category
 permalink: /awards/
 classes: wide

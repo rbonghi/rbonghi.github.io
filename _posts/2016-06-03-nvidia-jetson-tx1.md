@@ -48,7 +48,7 @@ The new development board has the Jetson TX1 core mounted in a discovery board w
 
 NVIDIA Jetson TX1 has a continuous voltage supply converter and it works from 5.5V to 19V. In the NVIDIA box contains an AC-DC converter with an output of 19V.
 
-## On board – detail
+## On board - detail
 
 The Jetson development board has many different connectors. The first one, in the center of this figure, it is mounted with four screws the Jetson TX1 core. Around the TX1 there are many connectors, PCI express for differents expansion boards (example a NVIDIA GTX or audio interface, etc etc). In the corner are mounted four buttons to re-flash the board, control the volume or power on.
 

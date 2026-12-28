@@ -1,6 +1,6 @@
 ---
 title: "NVIDIA Jetson Nano - First boot"
-excerpt: "Watch the NVIDIA Jetson Nano boot for the first time and compare its power consumption with the Raspberry Pi 3."
+excerpt: "My first boot of the NVIDIA Jetson Nano and a look at how much power it draws compared with the Raspberry Pi 3."
 classes: wide
 header:
   teaser: /assets/review/jetson-nano-first-boot.png

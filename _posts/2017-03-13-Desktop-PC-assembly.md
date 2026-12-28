@@ -1,6 +1,6 @@
 ---
 title: "Desktop PC Assembly"
-excerpt: "Watch a desktop PC build from the Cooler Master case to the finished assembly, with photos of the parts and each stage."
+excerpt: "How I built my desktop PC, with photos of the Cooler Master case, the parts I used and the assembly."
 classes: wide
 redirect_from:
   - /2017/03/pc-building/
