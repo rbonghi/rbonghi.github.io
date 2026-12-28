@@ -178,13 +178,17 @@ def audit(pages, pagination):
 
 def check_collection_dates(root, pages, errors):
     """Undated portfolio entries must not inherit the build timestamp."""
-    rendered = {p.route.removesuffix(".html").rstrip("/"): p for p in pages.values() if not p.redirect}
+    rendered = {p.route.removesuffix(".html").rstrip("/"): p
+                for p in pages.values() if not p.redirect}
     sitemap = ET.parse(root / "sitemap.xml")
     modified = {urlsplit(entry.findtext("{*}loc")).path.rstrip("/")
                 for entry in sitemap.getroot() if entry.find("{*}lastmod") is not None}
     count = 0
     for collection in ("_robot", "_project", "_sport"):
-        for source in Path(collection).glob("*.md"):
+        sources = sorted(Path(collection).rglob("*.md"))
+        if not sources:
+            errors.append(f"No source documents found in {collection}")
+        for source in sources:
             header = source.read_text(encoding="utf-8").split("\n---", 1)[0]
             link = re.search(r"^permalink:[ \t]+(\S+)", header, re.M)
             if not link:
