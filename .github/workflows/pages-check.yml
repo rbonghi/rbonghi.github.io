@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   build:
-    timeout-minutes: 10
+    timeout-minutes: 15
     runs-on: ubuntu-24.04
     env:
       JEKYLL_ENV: production
@@ -40,12 +40,49 @@ jobs:
           npm install --prefix "$probe" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1 @divriots/jampack@0.35.0
           export NODE_PATH="$probe/node_modules"
           script="$PWD/scripts/image_baseline.cjs"
+          cat >"$probe/search.cjs" <<'JS'
+          const { chromium } = require('playwright-core');
+          const sharp = require('sharp');
+          (async () => {
+            const browser = await chromium.launch({channel:'chrome'});
+            try {
+              const origin = 'http://127.0.0.1:4000';
+              const name = process.argv[2];
+              for (const width of [390,1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                await page.route('**/*', r => r.request().url().startsWith(origin+'/') ? r.continue() : r.abort());
+                await page.goto(origin+'/', {waitUntil:'networkidle'});
+                await page.locator('#search').evaluate(el => {
+                  el.value = 'posts';
+                  el.dispatchEvent(new KeyboardEvent('keyup',{key:'s',bubbles:true}));
+                });
+                await page.waitForTimeout(600);
+                const found = await page.locator('#results a').evaluateAll(links => links.some(a => new URL(a.href).pathname === '/posts/'));
+                console.log('SEARCH',name,width,found);
+                if (!found) process.exitCode = 1;
+                for (const path of ['sport','project','robot']) {
+                  await page.goto(origin+'/'+path+'/', {waitUntil:'networkidle'});
+                  const img = await page.screenshot({animations:'disabled'});
+                  const file = __dirname+'/'+width+path+'.png';
+                  if(name==='original') require('fs').writeFileSync(file,img);
+                  else {
+                    const pixels = x => sharp(x).removeAlpha().raw().toBuffer();
+                    const a=await pixels(file), b=await pixels(img);
+                    console.log('PIXEL_MAE',width,path,a.reduce((n,v,i)=>n+Math.abs(v-b[i]),0)/a.length);
+                  }
+                }
+                await page.close();
+              }
+            } finally { await browser.close(); }
+          })();
+          JS
           measure() (
             cd "$1"
             python3 -m http.server 4000 --bind 127.0.0.1 --directory _site 2>"$2.http" &
             server=$!
             trap 'kill "$server"' EXIT
             node "$script" >"$2.results"
+            node "$probe/search.cjs" "$2"
             echo "MEASURE $2"
             cat "$2.results"
             grep ' 404 ' "$2.http" | head -10 || true
@@ -54,8 +91,26 @@ jobs:
           trial="$RUNNER_TEMP/trial"
           mkdir "$trial"
           cp -a _site "$trial/"
+          (cd "$trial" && node <<'JS'
+          const fs = require('fs'), sharp = require('sharp');
+          (async () => {
+            for(const path of fs.readdirSync('_site',{recursive:true}).filter(p=>p.endsWith('.html'))){
+              const file='_site/'+path, html=fs.readFileSync(file,'utf8');
+              let updated=html;
+              for(const [tag,src] of html.matchAll(/<div class="archive__item-teaser">\s*<img src="(\/assets\/[^"]+\.gif)"/gi)){
+                if (src.includes('..')) throw Error(src);
+                const dest=src+'.poster.webp';
+                await sharp('_site'+src,{pages:1}).resize({width:800,withoutEnlargement:true}).webp().toFile('_site'+dest);
+                updated=updated.replace(tag,tag.replace(src,dest));
+                console.log('POSTER',path,src);
+              }
+              if(updated!==html) fs.writeFileSync(file,updated);
+            }
+          })();
+          JS
+          )
           start=$SECONDS
-          (cd "$trial" && "$NODE_PATH/.bin/jampack" _site) >"$probe/pack.log" 2>&1 || { tail -c 1400 "$probe/pack.log"; exit 1; }
+          (cd "$trial" && "$NODE_PATH/.bin/jampack" _site --exclude '**/*.{js,css,svg}') >"$probe/pack.log" 2>&1 || { tail -c 1400 "$probe/pack.log"; exit 1; }
           echo "PACK_SECONDS $((SECONDS-start))"
           du -sb _site "$trial/_site"
           tail -c 450 "$probe/pack.log"
@@ -68,6 +123,8 @@ jobs:
               src = list(a.rglob('*.'+ext))
               changed = sum((b/f.relative_to(a)).is_file() and f.read_bytes() != (b/f.relative_to(a)).read_bytes() for f in src)
               print('FILES',ext,len(src),len(list(b.rglob('*.'+ext))),changed)
+              if ext in ('js','css','gif','svg'):
+                  assert not changed and all((b/f.relative_to(a)).is_file() for f in src)
           for name in ['assets/sport/intro.jpg','assets/project/AGXxavierAdapters/XavierComplete.gif','sitemap.xml']:
               print('ASSET',name,(a/name).stat().st_size,(b/name).stat().st_size,(a/name).read_bytes()==(b/name).read_bytes())
           for root in [a,b]:
