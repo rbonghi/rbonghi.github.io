@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Maker Learn - Hands-on nanosaur"
 excerpt: "(:it: in Italian) Come costruire un #nanosaur? Approfondimento su questo semplice robot"
 header:

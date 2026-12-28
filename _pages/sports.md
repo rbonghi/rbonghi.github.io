@@ -1,5 +1,6 @@
 ---
 title: Sport
+description: "Kitesurfing and CrossFit accessories I design and 3D print, from kiteboard camera mounts to a barbell water bottle holder."
 excerpt: "Kitesurfing, CrossFit, and other sports are my favorite activities after robotics."
 layout: collection
 permalink: /sport/

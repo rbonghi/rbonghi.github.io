@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "IIBA - Digital Automation - Work in progress"
 excerpt: "L’IIBA Italy Chapter, l'associazione leader in Italia per la diffusione della Business Analysis"
 classes: wide

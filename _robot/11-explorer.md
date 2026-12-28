@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Explorer"
 excerpt: "(:it: in Italian) A simple exploration robot, evolution from Ottobot"
 permalink: /robot/explorer

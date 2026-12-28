@@ -1,5 +1,6 @@
 ---
 title: "Posts by Year"
+description: "Browse robotics articles, interviews, reviews and event reports by year."
 permalink: /posts/
 redirect_from:
   - /blog/

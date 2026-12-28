@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Ottobot"
 excerpt: "(:it: in Italian) Exploration robot, base with Microchip dsPIC"
 permalink: /robot/ottobot

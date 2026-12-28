@@ -21,6 +21,8 @@ class Page(HTMLParser):
         self.menu = []
         self.buttons = set()
         self.posts = []
+        self.lang = None
+        self.og_locale = None
         self.splash = False
         self.ids = set()
         self.references = set()
@@ -37,6 +39,9 @@ class Page(HTMLParser):
             self.ad_slots += 1
         if tag == "html":
             self.environment = attrs.get("data-build")
+            self.lang = attrs.get("lang")
+        if tag == "meta" and attrs.get("property") == "og:locale":
+            self.og_locale = attrs.get("content")
         if tag == "script" and attrs.get("src"):
             src = urlsplit(attrs["src"])
             if src.path.endswith("/adsbygoogle.js"):
@@ -132,6 +137,11 @@ def check(root):
             errors.append(f"Development file published: {name}")
 
     home = read("/")
+    if home.lang != "en":
+        errors.append("Expected English as the default homepage language")
+    italian = read("/tech/che-nome-dare-robot/")
+    if (italian.lang, italian.og_locale) != ("it", "it_IT"):
+        errors.append("Expected Italian HTML and Open Graph language on the robot naming article")
     if not home.splash:
         errors.append("Expected splash homepage at /")
     if "/posts/" not in home.menu or len(home.menu) != len(set(home.menu)):

@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Al GTC un robot capace di esplorare ambienti sconosciuti"
 excerpt: "Raffaello Bonghi e Walter Lucetti ci hanno mostrato sullo showfloor del GTC la loro nuova tecnologia che ricostruisce una mappa"
 classes: wide

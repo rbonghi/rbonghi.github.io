@@ -1,5 +1,6 @@
 ---
 title: Robots
+description: "Meet the robots I built, from my first minisumo machines to Panther and nanosaur."
 excerpt: "Robotics is a part of my life! My collection of in active robots."
 layout: collection
 permalink: /robot/

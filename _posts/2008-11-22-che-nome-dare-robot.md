@@ -1,4 +1,5 @@
 ---
+locale: it-IT
 title: "Che nome dare al robot?"
 excerpt: "🤖 Un nome per il tuo Aspirapolvere, per il tuo robot da competizione che sia maschile, femminile o goliardico."
 header:

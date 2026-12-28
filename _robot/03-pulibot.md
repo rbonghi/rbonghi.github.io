@@ -1,6 +1,6 @@
 ---
 title: "Pulibot"
-excerpt: "(:it: in Italian) A cleaning robot with a swiffer and a Parallax board. (2004)"
+excerpt: "A cleaning robot with a swiffer and a Parallax board. (2004)"
 permalink: /robot/pulibot
 classes: wide
 header:

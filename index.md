@@ -1,8 +1,8 @@
 ---
 layout: splash
-title: "rnext"
-excerpt: "I'm Raffaello Bonghi an Italian enthusiastic robotics engineer, born in the eternal city of 🛵 Rome."
-tagline: "Robotics & Automation<br/> <small>Welcome to <b>Raffaello Bonghi</b> website!</small>"
+title: "Robotics, Software & Product Design"
+excerpt: "Explore Raffaello Bonghi’s robots, open-source software for NVIDIA Jetson and 3D-printed accessories for kitesurfing and CrossFit."
+tagline: "I’m Raffaello Bonghi. I build robots, write open-source software and design gear for kitesurfing and CrossFit."
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
@@ -15,7 +15,7 @@ header:
   - label: "Contact"
     url: "/contact"
 intro: 
-  - excerpt: "<big>Hello! Welcome here!</big><br/> I'm **Raffaello Bonghi** an 🇮🇹 **Italian** enthusiastic 🤖 **robotics** engineer, born in the eternal city of 🛵 **Rome** and now I'm living in 🇬🇧 England.<br/><br/> I [studied](/raffaello-bonghi) systems automation and robotics at  👨‍🎓  **University of Rome La Sapienza** and 👨‍🎓  **Universite Paris-Sud**, but I always made [**robots**](/robot/) and open-source [**projects**](/project/)!"
+  - excerpt: "I’m a robotics engineer from Rome, now based in England. I studied automation and robotics at [Sapienza University of Rome and Université Paris-Sud](/raffaello-bonghi). Here I share my [robots](/robot/), [open-source projects](/project/) and [sports gear](/sport/)."
 feature_row:
   - image_path: https://nanosaur.ai/assets/images/intro.jpg
     alt: "nanosaur"

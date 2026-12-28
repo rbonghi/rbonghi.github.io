@@ -11,9 +11,9 @@
   Edit from:
   https://github.com/mmistakes/minimal-mistakes/blob/master/_layouts/default.html
 -->
-<html lang="{{ site.locale | slice: 0,2 | default: "en" }}" class="no-js" data-build="{{ jekyll.environment | escape }}">
+<html lang="{{ page.locale | default: site.locale | slice: 0,2 | default: "en" }}" class="no-js" data-build="{{ jekyll.environment | escape }}">
   <head>
-    {% include head.html %}
+    {% include head.html locale=page.locale %}
     <!-- Google Tag Manager -->
     {% if jekyll.environment == 'production' and site.analytics.provider and page.analytics != false %}
       <script>
