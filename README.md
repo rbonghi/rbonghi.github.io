@@ -71,13 +71,15 @@ The PR workflow builds both configurations without deploying. It checks generate
 files, not a running Codespace. The theme follows upstream as on the original site.
 To run the same route checks after a local build: `python3 scripts/check_site.py _site`.
 
-The same command reports non-blocking warnings for missing, blank or duplicate
-titles and meta descriptions, missing or multiple H1s, skipped heading levels
-and images without an alt attribute. Heading jumps include the destination's
-first CSS class when present, to help distinguish theme components from article
-headings. Redirects are skipped. Duplicate counts
-refer to groups of pages; line numbers refer to generated HTML. An explicit
-`alt=""` is allowed for decorative images.
+For non-redirect HTML pages, the audit reports three levels:
+
+- **Error** (fails the build): not exactly one non-empty title or not exactly one H1.
+- **Warning**: duplicate page titles, missing, blank, multiple or duplicate meta
+  descriptions, skipped heading levels and images missing the alt attribute.
+  An explicit `alt=""` is allowed for decorative images.
+- **Info**: known Minimal Mistakes heading jumps grouped by component, and
+  descriptions shared only by generated pagination pages. Unexpected jumps
+  remain warnings. Line numbers refer to generated HTML.
 
 # Theme reference
 

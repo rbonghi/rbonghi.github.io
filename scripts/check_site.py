@@ -112,38 +112,61 @@ class Page(HTMLParser):
             self.references.add((unquote(target.path), unquote(target.fragment)))
 
 
-def audit(pages):
-    """Report editorial issues without blocking builds on legacy content."""
+# Only these observed Minimal Mistakes transitions are informational.
+THEME_JUMPS = {
+    "author__name": {(0, 3), (1, 3)},
+    "archive__subtitle": {(1, 3)},
+    "nav__title": {(1, 4)},
+    "page__share-title": {(1, 4), (2, 4)},
+}
+
+
+def audit(pages, pagination):
+    errors = []
+    info = defaultdict(list)
     warnings = defaultdict(list)
     owners = defaultdict(list)
     for page in pages.values():
         if page.redirect:
             continue
         for field, values in page.metadata.items():
-            if len(values) > 1:
+            if field == "title" and (len(values) != 1 or not values[0].strip()):
+                errors.append(f"{page.route}: expected one non-empty title")
+            elif len(values) > 1:
                 warnings[f"multiple {field} tags"].append(page.route)
-            if not values or not all(value.strip() for value in values):
+            elif not values or not all(value.strip() for value in values):
                 warnings[f"missing or blank {field}"].append(page.route)
             for value in {" ".join(v.split()).casefold() for v in values if v.strip()}:
                 owners[field, value].append(page.route)
 
         h1_count = sum(level == 1 for level, _, _ in page.headings)
         if h1_count != 1:
-            warnings["missing H1" if not h1_count else "multiple H1"].append(page.route)
-        previous = 0
+            errors.append(f"{page.route}: expected one H1, found {h1_count}")
+        previous = editorial = 0
         for level, line, classes in page.headings:
-            if level > previous + 1:
-                start = f"H{previous}" if previous else "start"
-                component = f" (.{classes[0]})" if classes else ""
-                warnings[f"{start} -> H{level}{component}"].append(f"{page.route}:{line}")
+            component = next((name for name in classes if name in THEME_JUMPS), None)
+            location = f"{page.route}:{line}"
+            # A sidebar or TOC must not hide a skipped level in the article.
+            parent = previous if component else editorial
+            if component and (previous, level) in THEME_JUMPS[component]:
+                info[f"theme .{component}"].append(location)
+            elif level > parent + 1:
+                start = f"H{parent}" if parent else "start"
+                warnings[f"{start} -> H{level}"].append(location)
+            if not component:
+                editorial = level
             previous = level
         for line in page.missing_alt:
             warnings["img without alt"].append(f"{page.route}:{line}")
 
     for (field, _), routes in owners.items():
-        if len(routes) > 1:
+        if len(routes) < 2:
+            continue
+        if field == "description" and set(routes) <= pagination:
+            info["shared pagination description"].extend(routes)
+        else:
             warnings[f"duplicate {field}"].append(", ".join(routes))
-    return warnings
+    return errors, warnings, info
 
 
 def check(root):
@@ -267,7 +290,11 @@ def check(root):
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
     print(f"Checked {len(pages)} HTML files in {environment}.")
-    for issue, findings in sorted(audit(pages).items()):
+    failures, warnings, info = audit(pages, set(routes[1:]))
+    errors.extend(failures)
+    for issue, findings in sorted(info.items()):
+        print(f"Info: {issue} ({len(findings)}), e.g. {findings[0]}")
+    for issue, findings in sorted(warnings.items()):
         print(f"Warning: {issue} ({len(findings)}): " + "; ".join(findings))
     return errors
 
