@@ -41,7 +41,7 @@ feature_row:
 
 Stai configurando il tuo robot aspirapolvere e dall'app ti viene richiesto che nome dare al robot. Che nome mettere in quel campo?
 
-## Introduzione
+# Introduzione
 
 Come faccio? Solitamente prendo come base di riferimento i [**robot dei film**](#nomi-di-robot-nei-films) che mi hanno più colpito o i [**nomi di robot realmente esistenti**](#nomi-di-robot-reali) ed infine [**costruisco un acronimo**](#costruire-un-acronimo-o-un-nome-per-robot) che possa ricordarmi delle caratteristiche per cui l'ho costruito.
 
@@ -54,7 +54,7 @@ Facciamo un rapido riassunto dei robot di film e reali che mi hanno appossionato
 **ℹ️ INFO** Articolo sempre in aggiornamento. Se manca qualche informazione o è incompleta non esitare a scrivermi, trovi i miei riferimenti in [contatti](/contact).
 {: .notice--primary}
 
-## Nomi di robot nei films
+# Nomi di robot nei films
 
 La prima grande fonte di ispirazione sono i film e dal primo film in assoluto [Metropolis](https://it.wikipedia.org/wiki/Metropolis_(film_1927)) del 1927 ad oggi ne sono usciti tantissimi e fare una lista completa sarebbe impossibile! :smile: Qui di seguito metterò quelli che mi hanno dato più ispirazione nei nomi dei miei robot o che possono ispirarti nella scelta del tuo nome.
 
@@ -62,10 +62,10 @@ La prima grande fonte di ispirazione sono i film e dal primo film in assoluto [M
 {: .notice--danger}
 
 Prima di proseguire ho diviso i robot che appaiono nei [film di azione](#robot-nei-film-dazione) e che appaiono nei [film di animazione](#robot-nei-film-di-animazione). La lista è lunga scorri anche il menu a tendina per cercare il robot che ti interessa di più.
-### Robot nei film d'azione
+## Robot nei film d'azione
 
 Si inizia e non si trova mai una fine ai film d'azione con robots! So già che per chi è NERD come me, nomi di film o robot non sono presenti, ma la lista sarebbe troppo lunga e non finirebbe mai, ma partiamo dalle serie più famose e popolari.
-#### Marvel Universe
+### Marvel Universe
 
 L'universo Marvel è una fonte infinita di nomi di robots o di personaggi che possono essere riutilizzati per il proprio robot.
 
@@ -97,7 +97,7 @@ Nato dalla fusione di JARVIS ed Ultron e da una gemma dell'infinito. Supereroe b
 
 Stai costruendo un robot umanoide, o un robot di interazione, questo nome è perfetto per te o per costruirci un [acronimo](#costruire-un-acronimo-o-un-nome-per-robot).
 
-#### [Star Wars](https://en.wikipedia.org/wiki/Star_Wars) (Guerre Stellari)
+### [Star Wars](https://en.wikipedia.org/wiki/Star_Wars) (Guerre Stellari)
 
 {% include figure image_path="/assets/posts/nome-robot/Star_Wars_Logo.png" alt="Star Wars" caption="Star Wars" %}
 
@@ -135,7 +135,7 @@ Se il tuo robot non ne sentiva di funzionare, ma dopo tante fatiche ha iniziato 
 IG-11 appare in [The Mandalorian](https://it.wikipedia.org/wiki/The_Mandalorian), ma un occhio attento lo avrà già visto in [Star Wars Episodio 5 - L'impero colpisce ancora](https://it.wikipedia.org/wiki/L%27Impero_colpisce_ancora) ed è un terribile cacciatore che come Bobba Fett cerca di catturare Han Solo.
 
 In [The Mandalorian](https://it.wikipedia.org/wiki/The_Mandalorian) IG-11 sin dal primo episiodio cerca di catturare la "facile" preda di Baby Yoda o Grogru, ma fa una brutta fine e viene riaddrestrato, diventerà un compagno di squadra assieme a Mando (che ha sempre odiato i Droidi).
-#### [Star Trek](https://it.wikipedia.org/wiki/Star_Trek)
+### [Star Trek](https://it.wikipedia.org/wiki/Star_Trek)
 
 {% include figure image_path="/assets/posts/nome-robot/Star-Trek-Logo.png" alt="Star Trek" caption="Star Trek" %}
 
@@ -151,7 +151,7 @@ Data, progettato per sembrare umano è un androide che svolge le funzioni di sec
 
 Come tutti i droidi e robot protocollari, il nome **Data** si presta perfettamente per robot di interazione o robot didattici.
 
-#### [Io Robot](https://it.wikipedia.org/wiki/Io,_robot_(film))
+### [Io Robot](https://it.wikipedia.org/wiki/Io,_robot_(film))
 
 {% include figure image_path="/assets/posts/nome-robot/Io_Robot.png" alt="NS-5" caption="NS-5" %}
 
@@ -166,7 +166,7 @@ Senza dilungarci nella storia, questo "uno" è proprio **Sonny** un robot del tu
 
 **Sonny** è un nome perfetto per un robot che a furia di tanti e tanti test e perfezionamenti è divenuto il perfetto compagno di casa o di gara.
 
-#### [Short Circuit - Corto circuito](https://it.wikipedia.org/wiki/Corto_circuito_(film))
+### [Short Circuit - Corto circuito](https://it.wikipedia.org/wiki/Corto_circuito_(film))
 
 {% include figure image_path="/assets/posts/nome-robot/Johnny_5.jpg" alt="Johnny 5" caption="Johnny 5" %}
 
@@ -176,13 +176,13 @@ Quante volte avrò guardato questo film da bambino, un robot che per un corto ci
 
 **Johnny 5** è un facile riferimento se il tuo robot è cingolato e magari dotato anche di una stereocamera.
 
-### Robot nei film di animazione
+## Robot nei film di animazione
 
 Come per i film d'azione, la letteratura in film di animazione dedicati ai robot è eterna e raccoglierne i riferimenti principali o più popolari è veramente difficile.
 
 Mi sono soffermato nei film più famosi e che reputo interessanti per i nomi da usare o prendere spunto per i propri robot, se ci fosse un film di animazione che è fondamentale avere in questa lista, non esitare a scrivermi!
 
-#### [Wall-E](https://it.wikipedia.org/wiki/WALL%E2%80%A2E)
+### [Wall-E](https://it.wikipedia.org/wiki/WALL%E2%80%A2E)
 
 {% include figure image_path="/assets/posts/nome-robot/wall-e-eve.jpg" alt="Wall-E ed EVE" caption="Wall-E ed EVE" %}
 
@@ -198,7 +198,7 @@ EVE ("Extraterrestrial Vegetation Evaluator", "Esaminatore di vegetazione extrat
 
 Se stai costruendo un robot agricolo o un robot che lavora con piante, questo acronimo è una base di partenza ideale.
 
-#### [Big Hero 6](https://it.wikipedia.org/wiki/Big_Hero_6_(film))
+### [Big Hero 6](https://it.wikipedia.org/wiki/Big_Hero_6_(film))
 
 {% include figure image_path="/assets/posts/nome-robot/bymax.jpg" alt="Baymax" caption="Baymax" %}
 
@@ -208,13 +208,13 @@ Appare come un rassicurante uomo-palla ed è spesso ritenuto simile a un enorme 
 
 Se stai costruendo un robot infermiere o di soccorso perché non partire da **Baymax** ?
 
-## Nomi di robot reali
+# Nomi di robot reali
 
 Partiamo dalle compagnie di robotica piu' famose che sono un ottimo spunto per trovare un nome al tuo robot. Se non li conosci questa lista fa per te!
 
 Ci sono anche tanti video se non li hai mai visti e per trovare delle caratteristiche che più assomigliano al tuo robot.
 
-### [Boston Dynamics](https://www.bostondynamics.com/)
+## [Boston Dynamics](https://www.bostondynamics.com/)
 
 Boston Dynamics (adesso parte di **Hyundai Motor Group**) è la compagnia che produce robots più famosa del mondo.
 
@@ -249,7 +249,7 @@ Prodigio dell'ingegneria, con i suoi motori pneumatici ed un sistema di sensori 
 
 Il tuo robot è un robot fantascientifico, roba da far invidiare la tua classe o da fare scena quando lo porti ad un evento come il Maker Faire. Il nome Atlas fa per te!
 
-### [Asimo](https://asimo.honda.com/) - Honda
+## [Asimo](https://asimo.honda.com/) - Honda
 
 {% include video id="QdQL11uWWcI" provider="youtube" %}
 
@@ -259,7 +259,7 @@ Questo nome in onore ad [Isaac Asimov](https://en.wikipedia.org/wiki/Isaac_Asimo
 
 Il nome Asimo lo usai più che per un robot, per un server su cui facevo esperimenti di robotica, ma può essere un ottimo riferimento per un robot dai grandi potenziali.
 
-### [AIBO](https://aibo.sony.jp/) - Sony
+## [AIBO](https://aibo.sony.jp/) - Sony
 
 {% include video id="5ifwGc-0mAY" provider="youtube" %}
 
@@ -268,7 +268,7 @@ Ebbi la fortuna durante i primissimi anni di università (2006) di poterne veder
 
 Stai facendo un robot cagnolino o il tuo robot aspirapolvere ti ricorda tanto un cagnolino che gira per casa. AIBO è il match perfetto!
 
-### Softbank robotics - Aldebaran
+## Softbank robotics - Aldebaran
 
 Aldebaran compagnia Francese poi acquisita dalla Softbank (Giapponese) è stata tra le prime compagnie capostipite dei primi robot umanoidi commerciali a prezzi "ragionevoli". Divenuta popolare con **NAO** qui di seguito ed in asia a venduto milioni di robot **Pepper**. Se fate un giro in Giappone ne troverete tantissimi nei negozi.
 
@@ -292,7 +292,7 @@ Divenuto popolare in Giappone come primo assistente all'ingresso dei negozi è f
 
 Pepper è un ottima nome se stai facendo un robottino od un braccio robotico che esegue movimenti alla presenza di persone.
 
-## Costruire un acronimo o un nome per robot
+# Costruire un acronimo o un nome per robot
 
 Se i nomi che abbiamo letto in [robot nei films](#nomi-di-robot-nei-films) e [robot reali](#nomi-di-robot-reali) non è sufficiente, possiamo sfruttare la nostra fantasia e costruire un acronimo che meglio risalta le caratteristiche del nostro robot.
 
@@ -308,7 +308,7 @@ Se ti serve una mano per generare acronimi, ecco qui di seguito qualche sito:
 * [acronymgenerator](https://www.acronymgenerator.net/)
 * [Generatore di acronimi](https://anytexteditor.com/it/acronym-generator)
 
-### Esempio
+## Esempio
 
 Facciamo un esempio, abbiamo un robot ottagonale, tipo questo in figura:
 
@@ -340,7 +340,7 @@ Indovinate che nome ho scelto?
 
 Altro esempio di robot nato da un acronimo? Il mio robot [Panther](https://rpanther.github.io/)!
 
-## I miei robots
+# I miei robots
 
 Per saperne di più dei robot che ho costruito visita la mia lista di robots che ho costruito:
 
