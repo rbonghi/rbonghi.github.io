@@ -2,7 +2,7 @@
 layout: splash
 title: "Robotics, Software & Product Design"
 excerpt: "Explore Raffaello Bonghi’s robots, open-source software for NVIDIA Jetson and 3D-printed accessories for kitesurfing and CrossFit."
-tagline: "I’m Raffaello Bonghi. I build robots, write open-source software and design gear for kitesurfing and CrossFit."
+tagline: "I’m Raffaello Bonghi, a robotics engineer who loves building things — from autonomous robots to kitesurfing gear."
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
@@ -14,8 +14,15 @@ header:
     url: "/raffaello-bonghi"
   - label: "Contact"
     url: "/contact"
-intro: 
-  - excerpt: "I’m a robotics engineer from Rome, now based in England. I studied automation and robotics at [Sapienza University of Rome and Université Paris-Sud](/raffaello-bonghi). Here I share my [robots](/robot/), [open-source projects](/project/) and [sports gear](/sport/)."
+intro:
+  - excerpt: |-
+      👋 **Ciao, I’m Raffaello!**
+
+      I grew up in Rome 🛵 and now live in Manchester, England. I was building [robots](/robot/) long before I studied automation and robotics at [Sapienza University of Rome and Université Paris-Sud](/raffaello-bonghi).
+
+      When I’m not working on my [open-source projects](/project/), you’ll often find me kitesurfing or training at the CrossFit gym. Sometimes a day on the water sends me straight back to the 3D printer to make [something for my kiteboard](/sport/).
+
+      This is where I share what I build, what I learn and what goes wrong along the way.
 feature_row:
   - image_path: https://nanosaur.ai/assets/images/intro.jpg
     alt: "nanosaur"
