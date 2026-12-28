@@ -23,7 +23,7 @@ jobs:
       - name: Build with GitHub Pages dependencies
         env:
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
-        run: bundle exec jekyll build --safe --future
+        run: bundle exec jekyll build --safe
       - name: Check production routes, archives, pagination and search
         run: python3 scripts/check_site.py _site
       - name: Build and check the preview configuration
@@ -31,5 +31,5 @@ jobs:
           JEKYLL_ENV: preview
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
         run: |
-          bundle exec jekyll build --safe --future --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
+          bundle exec jekyll build --safe --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
           python3 scripts/check_site.py "$RUNNER_TEMP/preview"
