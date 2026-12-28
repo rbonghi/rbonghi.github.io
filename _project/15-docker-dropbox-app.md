@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "docker-dropbox-app"
 excerpt: ":whale: Docker syncronization container for Dropbox using a token app"
 permalink: /project/docker-dropbox-app/

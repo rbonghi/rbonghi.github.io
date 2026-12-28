@@ -1,4 +1,5 @@
 ---
+date: 2025-04-28 # Estimated from site history (see #7)
 title: "Water bottle Barbell holder"
 excerpt: "Simple and effective Water bottle Barbell holder."
 permalink: /sport/water-bottle-barbell-holder

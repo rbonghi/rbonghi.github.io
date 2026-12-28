@@ -1,4 +1,5 @@
 ---
+date: 2025-05-15 # Estimated from site history (see #7)
 title: "Kiteboard / Snowboard stand"
 excerpt: "Kiteboard / Snowboard Stand – Versatile Display & Storage Solution"
 permalink: /sport/kiteboard-snowboard-stand

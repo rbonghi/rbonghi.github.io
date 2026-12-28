@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "ZED stand"
 excerpt: "A little stand to block your ZED camera in your robot, drone. To build this stand is required a 3D printer, a photographic screw, and if you want a spray."
 permalink: /project/zed-stand/

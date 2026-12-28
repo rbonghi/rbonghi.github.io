@@ -1,4 +1,5 @@
 ---
+date: 2021-02-16 # Estimated from site history (see #7)
 locale: it-IT
 title: "Blue Devil"
 excerpt: "(:it: in Italian) This robot was bought to test my other minisumo robots and to improve the tactics and velocity to recognize the enemy. Blue Devil is a Sumovore robot sell from Solar robotitcs, the core inside is BEAM and with a different layer the player can change in microcontroller version."

@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 locale: it-IT
 title: "Motion Control"
 excerpt: "(:it: in Italian) This board was designed in 2008 which a dsPIC Microchip controller can control 2 DC brushed motor with a velocity control. In addiction this board can communicate with the Navigation Board and with a home made communication system send telemetry information to a remoted PC. The evolution of this board is μNAV!"

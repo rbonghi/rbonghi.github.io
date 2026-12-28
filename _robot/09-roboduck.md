@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 locale: it-IT
 title: "Roboduck"
 excerpt: "(:it: in Italian) This robot controlled by a 18F4500 microchip could be obstacle avoidance little obstacle and walk autonomously."

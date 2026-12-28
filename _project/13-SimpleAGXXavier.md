@@ -1,4 +1,5 @@
 ---
+date: 2021-12-23 # Estimated from site history (see #7)
 title: "Simple NVIDIA Jetson AGX Xavier"
 excerpt: "Set of adapters for NVIDIA Jetson AGX Xavier"
 permalink: /project/SimpleAGXXavier/

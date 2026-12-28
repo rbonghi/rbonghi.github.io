@@ -1,4 +1,5 @@
 ---
+date: 2021-12-23 # Estimated from site history (see #7)
 title: "ZED-LIDAR stand"
 excerpt: "Combined stand for ZED camera and RPlidar"
 permalink: /project/ZED-LIDAR-stand/

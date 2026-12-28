@@ -1,4 +1,5 @@
 ---
+date: 2025-04-28 # Estimated from site history (see #7)
 title: "Kiteboard AirTag enclosure"
 excerpt: "Never miss your kiteboard! My simple tool to easily detect your kiteboard."
 permalink: /sport/kiteboard-airtag

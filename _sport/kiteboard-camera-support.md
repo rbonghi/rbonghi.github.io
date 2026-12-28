@@ -1,4 +1,5 @@
 ---
+date: 2025-04-28 # Estimated from site history (see #7)
 title: "Kiteboard action cam support"
 excerpt: "Cool camera view? With a camera support directly on your kiteboard."
 permalink: /sport/kiteboard-camera-support

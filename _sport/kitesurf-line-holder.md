@@ -1,4 +1,5 @@
 ---
+date: 2025-04-28 # Estimated from site history (see #7)
 title: "Kitesurf line holder"
 excerpt: "Pack and unpack quickly the kitesurf line few second. This simple tool, easily maitain the same order of the line and doesn't make a mess!"
 permalink: /sport/kitesurf-line-holder

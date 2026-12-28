@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "Dude"
 excerpt: "For Unmanned Discovering of Environments"
 permalink: /robot/dude

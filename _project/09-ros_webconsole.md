@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 title: "ros_webconsole"
 excerpt: ":globe_with_meridians: A ROS WEB console to control remotely your robot. Based with robotwebtools."
 permalink: /project/ros_webconsole/

@@ -1,4 +1,5 @@
 ---
+date: 2021-02-14 # Estimated from site history (see #7)
 locale: it-IT
 title: "RegBoard"
 excerpt: "(:it: in Italian) The regulation board is used to convert the tension from lithium batteries for all high level electronics boards. This board use a LM2576 produced from TI was used for Ottobot and Explorer robots."

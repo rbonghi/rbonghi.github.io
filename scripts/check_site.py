@@ -177,17 +177,18 @@ def audit(pages, pagination):
 
 
 def check_collection_dates(root, pages, errors):
-    """Undated portfolio entries must not inherit the build timestamp."""
+    """Check portfolio dates and gallery order against the sources."""
     rendered = {p.route.removesuffix(".html").rstrip("/"): p
                 for p in pages.values() if not p.redirect}
     sitemap = ET.parse(root / "sitemap.xml")
-    modified = {urlsplit(entry.findtext("{*}loc")).path.rstrip("/")
-                for entry in sitemap.getroot() if entry.find("{*}lastmod") is not None}
+    modified = {urlsplit(entry.findtext("{*}loc")).path.rstrip("/"): entry.findtext("{*}lastmod", "")[:10]
+                for entry in sitemap.getroot()}
     count = 0
     for collection in ("_robot", "_project", "_sport"):
         sources = sorted(Path(collection).rglob("*.md"))
         if not sources:
             errors.append(f"No source documents found in {collection}")
+        expected = []
         for source in sources:
             header = source.read_text(encoding="utf-8").split("\n---", 1)[0]
             link = re.search(r"^permalink:[ \t]+(\S+)", header, re.M)
@@ -199,14 +200,22 @@ def check_collection_dates(root, pages, errors):
             if not page:
                 errors.append(f"{source}: missing page at {route}")
                 continue
-            if re.search(r"^date:[ \t]+\S", header, re.M):
+            expected.append(route + "/")
+            dates = dict(re.findall(r"^(date|last_modified_at):[ \t]+['\"]?(\d{4}-\d\d-\d\d)\b", header, re.M))
+            if "date" not in dates:
+                errors.append(f"{source}: missing explicit publication date")
                 continue
             count += 1
-            if page.publication_dates:
-                errors.append(f"{route}: unexpected publication date {page.publication_dates}")
-            if route in modified and not re.search(r"^last_modified_at:[ \t]+\S", header, re.M):
-                errors.append(f"{route}: unexpected sitemap lastmod")
-    print(f"Checked {count} undated collection pages.")
+            if {(value or "")[:10] for value in page.publication_dates} != {dates["date"]}:
+                errors.append(f"{route}: publication date mismatch {page.publication_dates}")
+            if modified.get(route) != dates.get("last_modified_at", dates["date"]):
+                errors.append(f"{route}: sitemap lastmod mismatch")
+        if collection != "_sport":
+            expected.reverse()
+        gallery = rendered.get("/" + collection[1:])
+        if not gallery or gallery.posts != expected:
+            errors.append(f"{collection}: unexpected gallery order or missing links")
+    print(f"Checked {count} collection dates and gallery order.")
 
 
 def check(root):

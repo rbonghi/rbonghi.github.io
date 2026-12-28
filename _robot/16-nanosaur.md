@@ -1,4 +1,5 @@
 ---
+date: 2021-02-12 # Estimated from site history (see #7)
 title: "nanosaur"
 excerpt: "🦕 The smallest NVIDIA Jetson dinosaur robot"
 permalink: /robot/nanosaur

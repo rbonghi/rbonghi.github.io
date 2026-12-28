@@ -1,4 +1,5 @@
 ---
+date: 2021-12-22 # Estimated from site history (see #7)
 title: "Drone"
 excerpt: "This concept drone use an Infineon Larix 5 board."
 permalink: /robot/drone
