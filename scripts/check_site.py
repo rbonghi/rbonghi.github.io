@@ -224,9 +224,10 @@ def check(root):
     home = read("/")
     if home.lang != "en":
         errors.append("Expected English as the default homepage language")
-    italian = read("/tech/che-nome-dare-robot/")
-    if (italian.lang, italian.og_locale) != ("it", "it_IT"):
-        errors.append("Expected Italian HTML and Open Graph language on the robot naming article")
+    for route in ("/tech/che-nome-dare-robot/", "/interview/Interview-ItalianEmbedded/"):
+        italian = read(route)
+        if (italian.lang, italian.og_locale) != ("it", "it_IT"):
+            errors.append(f"{route}: expected Italian HTML and Open Graph language")
     if not home.splash:
         errors.append("Expected splash homepage at /")
     if "/posts/" not in home.menu or len(home.menu) != len(set(home.menu)):
