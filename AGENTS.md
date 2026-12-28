@@ -2,6 +2,11 @@
 
 These instructions apply throughout the repository.
 
+## Resuming work
+
+- Read [the roadmap](ROADMAP.md), check open issues and PRs, and inspect the latest merged changes before resuming. Follow the user's current scope. Do not start a later phase just because it is listed.
+- For design or content, read [Identity](IDENTITY.md) and [Editorial](EDITORIAL.md). Link implementation PRs to the relevant issue. Record verification, remaining work and the next step there so another session can resume without chat history.
+
 ## General engineering rules
 
 - Start from the user's latest goal. For a question or review, explain findings without changing files. For an implementation, make the smallest complete change.
