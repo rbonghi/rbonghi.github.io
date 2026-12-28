@@ -1,7 +1,7 @@
 ---
 locale: it-IT
 title: "Che nome dare al robot?"
-excerpt: "🤖 Un nome per il tuo Aspirapolvere, per il tuo robot da competizione che sia maschile, femminile o goliardico."
+excerpt: "Cerchi un nome per il tuo robot aspirapolvere o lavapavimenti? Prendi spunto dai robot dei film e da quelli reali, oppure crea un acronimo originale."
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"

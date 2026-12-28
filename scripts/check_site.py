@@ -115,6 +115,9 @@ def check(root):
     for name, page in pages.items():
         for path, fragment in sorted(page.references):
             validate(name, path, fragment)
+        if page.environment and not page.redirect:
+            if not page.lang or not page.og_locale or page.og_locale.split("_")[0] != page.lang:
+                errors.append(f"{name}: inconsistent lang={page.lang!r}, og:locale={page.og_locale!r}")
         if environment == "preview" and page.absolute:
             errors.append(f"{name}: production navigation in preview: {sorted(page.absolute)}")
 
@@ -204,6 +207,7 @@ def check(root):
             errors.append("Lunr includes redirect or pagination pages")
         if any(urlsplit(url).hostname in {"localhost", "0.0.0.0", "127.0.0.1"} for url in urls):
             errors.append("Lunr points to a local server")
+    print(f"Checked {len(pages)} HTML files in {environment}.")
     return errors
 
 
