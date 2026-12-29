@@ -109,7 +109,13 @@ sources share one file. Delete the index before a full re-encode after
 changing quality settings. Reserve `assets/optimized/` for generated files.
 
 The default layout selects WebP for local image sources and hero backgrounds.
-JPEG copies are at most 1920 pixels wide. PNG copies use lossless encoding.
+For JPEG and PNG grid teasers and linked gallery images, the generator checks
+`teaser` and `image_path` fields in Markdown, HTML and the site configuration.
+When the display file is at least 100 kB, it tries 400 and 800 pixel previews
+and keeps only copies saving at least 10%. The browser selects a size based on
+the rendered width and screen density. Click a gallery image for the original.
+
+JPEG copies are at most 1920 pixels wide. Full-size PNG copies use lossless encoding.
 Only grid teasers use still GIF posters. Article animations, external URLs,
 social metadata and links to originals keep their existing paths.
 Review gallery thumbnails, small text and diagrams in the preview.

@@ -82,6 +82,9 @@ class Page(HTMLParser):
             value = attrs.get(attr)
             if value:
                 self.reference(value)
+        if tag == "img" and (attrs.get("srcset") or "").startswith("/assets/optimized/"):
+            for candidate in attrs["srcset"].split(","):
+                self.reference(candidate.strip().split()[0])
         if tag == "nav":
             self.in_menu = attrs.get("id") == "site-nav"
         if tag == "meta" and attrs.get("http-equiv", "").lower() == "refresh":
@@ -280,6 +283,9 @@ def check(root):
             display = f"/assets/optimized/{images[original]}.webp"
             if prefix + display not in (root / route).read_text() or not (root / display[1:]).is_file():
                 errors.append(f"{route}: missing optimized image for {original}")
+        for route in ("sport/index.html", "robot/arvi.html"):
+            if 'srcset="/assets/optimized/' not in (root / route).read_text():
+                errors.append(f"{route}: expected responsive thumbnails")
         article = root / "review/nvidia-jetson-xavier-nx/index.html"
         if '<img src="/assets/review/NVIDIA-jetson-xavier-nx/XavierNX_cloud_native.gif"' not in article.read_text():
             errors.append("Expected original GIF in Xavier NX article")
