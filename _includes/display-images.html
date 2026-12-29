@@ -1,0 +1,28 @@
+{%- comment -%}
+  Process only rendered image sources and hero backgrounds. Keep links, metadata
+  and inline animations intact. Minimal Mistakes marks grid teasers separately.
+{%- endcomment -%}
+{%- assign pieces = include.html | split: include.prefix -%}
+{%- for piece in pieces -%}
+  {%- if forloop.first -%}
+    {{- piece -}}
+  {%- else -%}
+    {%- assign path = piece | split: include.quote | first -%}
+    {%- assign id = site.data.images[path] -%}
+    {%- assign extension = path | split: '.' | last | downcase -%}
+    {%- assign first_char = id | slice: 0 -%}
+    {{- include.prefix -}}
+    {%- if id and first_char != '-' -%}
+      {%- if extension != 'gif' or teaser -%}
+        {%- assign display = '/assets/optimized/' | append: id | append: '.webp' -%}
+        {%- assign piece = piece | replace_first: path, display -%}
+      {%- endif -%}
+    {%- endif -%}
+    {{- piece -}}
+  {%- endif -%}
+  {%- assign tail = piece | strip | split: '<' | last -%}
+  {%- assign teaser = false -%}
+  {%- if tail == 'div class="archive__item-teaser">' -%}
+    {%- assign teaser = true -%}
+  {%- endif -%}
+{%- endfor -%}

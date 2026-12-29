@@ -1,30 +1,54 @@
-// Only replace GIFs in Minimal Mistakes archive thumbnails, never in the article.
-const fs = require('node:fs/promises');
+// Build display copies from the Git index. Never write into source directories.
+const fs = require('node:fs');
+const { execFileSync } = require('node:child_process');
 const sharp = require('sharp');
 
-async function posters() {
-  const generated = new Set();
-  for (const file of await fs.readdir('.', { recursive: true })) {
-    if (!file.endsWith('.html')) continue;
-    const html = await fs.readFile(file, 'utf8');
-    const teaser = /<div class="archive__item-teaser">\s*<img src="(\/assets\/[^"]+\.gif)"/gi;
-    const updated = html.replace(teaser, (tag, src) => {
-      if (src.includes('..') || src.includes('\\')) throw Error('Invalid teaser path');
-      generated.add(src);
-      return tag.replace(src, src + '.poster.webp');
-    });
-    if (html !== updated) await fs.writeFile(file, updated);
+const dir = 'assets/optimized';
+const manifest = '_data/images.json';
+const previous = fs.existsSync(manifest) ? JSON.parse(fs.readFileSync(manifest)) : {};
+const images = {};
+const keep = new Set();
+
+async function build() {
+  fs.mkdirSync(dir, { recursive: true });
+  const entries = execFileSync('git', ['ls-files', '-sz', 'assets'], { encoding: 'utf8' });
+  let encoded = 0;
+  for (const entry of entries.split('\0')) {
+    const match = entry.match(/^100(?:644|755) ([a-f0-9]+) 0\t(assets\/(?!optimized\/|images\/favicon\/).+\.(jpe?g|png|gif))$/i);
+    if (!match) continue;
+    const [, id, path, ext] = match;
+    const key = '/' + path;
+    const file = dir + '/' + id + '.webp';
+    if (previous[key] === '-' + id) {
+      images[key] = previous[key];
+      continue;
+    }
+    if (!keep.has(file) && !(previous[key] === id && fs.existsSync(file))) {
+      const input = fs.readFileSync(path);
+      const gif = ext.toLowerCase() === 'gif';
+      const source = sharp(input);
+      const meta = await source.metadata();
+      if (!gif && meta.pages > 1) continue;
+      const output = await source.autoOrient()
+        .resize({ width: gif ? 800 : ext.toLowerCase() === 'png' ? meta.width : 1920, withoutEnlargement: true })
+        .webp(ext.toLowerCase() === 'png' ? { lossless: true } : { quality: 85 })
+        .toBuffer();
+      encoded++;
+      if (output.length >= input.length * 0.9) {
+        images[key] = '-' + id;
+        continue;
+      }
+      fs.writeFileSync(file, output);
+    }
+    keep.add(file);
+    images[key] = id;
   }
-  for (const src of generated) {
-    await sharp('.' + src, { pages: 1 })
-      .resize({ width: 800, withoutEnlargement: true })
-      .webp().toFile('.' + src + '.poster.webp');
-    console.log('Generated poster:', src);
+  for (const name of fs.readdirSync(dir)) {
+    const file = dir + '/' + name;
+    if (/^[a-f0-9]{40}\.webp$/.test(name) && !keep.has(file)) fs.unlinkSync(file);
   }
+  fs.writeFileSync(manifest, JSON.stringify(images, null, 2) + '\n');
+  console.log(encoded, 'encoded,', keep.size, 'unique smaller copies');
 }
 
-process.chdir('_optimized');
-posters().catch(error => {
-  console.error(error);
-  process.exitCode = 1;
-});
+build().catch(error => { console.error(error); process.exitCode = 1; });

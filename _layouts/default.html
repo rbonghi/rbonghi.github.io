@@ -40,7 +40,8 @@
     {% include_cached masthead.html %}
 
     <div class="initial-content">
-      {{ content }}
+      {% capture body_images %}{% include display-images.html html=content prefix='<img src="' quote='"' %}{% endcapture %}
+      {% include display-images.html html=body_images prefix="url('" quote="'" %}
       {% if jekyll.environment == "production" and page.collection == "posts" %}
       <aside aria-label="Advertisement" style="max-width: 728px; margin: 2rem auto;">
         <ins class="adsbygoogle"

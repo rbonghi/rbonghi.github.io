@@ -270,6 +270,17 @@ def check(root):
         if (root / name).exists():
             errors.append(f"Development file published: {name}")
 
+    if (root / "assets/optimized").is_dir():
+        import json
+        images = json.loads(Path("_data/images.json").read_text())
+        for route, original, prefix in [
+            ("sport/index.html", "/assets/sport/intro.jpg", "url('"),
+            ("project/index.html", "/assets/project/AGXxavierAdapters/XavierComplete.gif", '<img src="'),
+        ]:
+            display = f"/assets/optimized/{images[original]}.webp"
+            if prefix + display not in (root / route).read_text() or not (root / display[1:]).is_file():
+                errors.append(f"{route}: missing optimized image for {original}")
+
     home = read("/")
     if home.lang != "en":
         errors.append("Expected English as the default homepage language")
