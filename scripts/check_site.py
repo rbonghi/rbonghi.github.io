@@ -34,6 +34,8 @@ class Page(HTMLParser):
         self.ad_slots = 0
         self.invalid_loader = False
         self.ad_loaders = 0
+        self.youtube = set()
+        self.video_errors = []
         self.redirect = False
         self.in_head = self.in_title = False
         self.metadata = {"title": [], "description": []}
@@ -75,6 +77,15 @@ class Page(HTMLParser):
                     self.ad_loaders += 1
                 else:
                     self.invalid_loader = True
+        if tag == "a" and "data-youtube" in attrs:
+            video = attrs["data-youtube"]
+            self.youtube.add(video)
+            if not attrs.get("aria-label") or attrs.get("href") != f"https://www.youtube.com/watch?v={video}":
+                self.video_errors.append(f"Missing YouTube label or direct link for {video}")
+        if tag in ("iframe", "img") and attrs.get("src"):
+            host = urlsplit(attrs["src"]).hostname or ""
+            if re.search(r"(^|\.)(youtube|youtube-nocookie|ytimg)\.com$", host):
+                self.video_errors.append(f"Unexpected initial video request to {host}")
         if tag == "body":
             self.splash = "layout--splash" in attrs.get("class", "").split()
         if attrs.get("id"):
@@ -250,6 +261,13 @@ def check(root):
             errors.append(f"{source}: missing anchor {path}#{fragment}")
 
     for name, page in pages.items():
+        errors.extend(f"{name}: {error}" for error in page.video_errors)
+        if page.youtube and ("/assets/js/youtube.js", "") not in page.references:
+            errors.append(f"{name}: missing YouTube activation script")
+        for video in page.youtube:
+            poster = f"assets/video/yt-{video}.webp"
+            if poster in files and ("/" + poster, "") not in page.references:
+                errors.append(f"{name}: missing local poster for {video}")
         for path, fragment in sorted(page.references):
             validate(name, path, fragment)
         if page.environment and not page.redirect:

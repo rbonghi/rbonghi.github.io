@@ -1,0 +1,31 @@
+{% comment %}Match Minimal Mistakes' video parameters. Only YouTube waits for activation.{% endcomment %}
+{% assign video_id = include.id | strip %}
+{% if include.provider == 'youtube' %}
+  {% assign poster = '/assets/video/yt-' | append: video_id | append: '.webp' %}
+  {% assign poster_paths = site.static_files | map: 'path' %}
+  {% assign language = page.locale | default: site.locale | slice: 0, 2 %}
+  {% assign play = 'Play on YouTube' %}
+  {% if language == 'it' %}{% assign play = 'Riproduci su YouTube' %}{% endif %}
+  {% capture label %}{{ play }} · {{ include.title | default: page.title | strip_html }} · {% capture position %}{% increment youtube_number %}{% endcapture %}{{ position | plus: 1 }}{% endcapture %}
+  <div class="responsive-video-container">
+    <a class="youtube-preview" href="https://www.youtube.com/watch?v={{ video_id | escape }}"
+       data-youtube="{{ video_id | escape }}" aria-label="{{ label | escape }}">
+      {% if poster_paths contains poster %}<img src="{{ poster | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}
+      <span>{{ play }}</span>
+    </a>
+  </div>
+{% else %}
+  {% capture video_src %}
+    {% case include.provider %}
+      {% when 'vimeo' %}https://player.vimeo.com/video/{{ video_id }}?dnt=true
+      {% when 'google-drive' %}https://drive.google.com/file/d/{{ video_id }}/preview
+      {% when 'bilibili' %}https://player.bilibili.com/player.html?bvid={{ video_id }}&page=1&as_wide=1&high_quality=1&danmaku={{ include.danmaku | default: 0 }}
+    {% endcase %}
+  {% endcapture %}
+  {% assign video_src = video_src | strip %}
+  {% if video_src != '' %}
+    <div class="responsive-video-container">
+      <iframe src="{{ video_src | escape }}" title="{{ include.title | default: page.title | strip_html | escape }}" frameborder="0" allowfullscreen></iframe>
+    </div>
+  {% endif %}
+{% endif %}
