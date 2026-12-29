@@ -9,7 +9,7 @@ permissions:
 jobs:
   build:
     outputs:
-      changed: ${{ steps.images.outputs.changed }}
+      changed: ${{ steps.media.outputs.changed }}
     timeout-minutes: 20
     runs-on: ubuntu-24.04
     env:
@@ -23,14 +23,9 @@ jobs:
         with:
           node-version: '22'
       - name: Prepare display images
-        id: images
         run: |
           npm install --prefix "$RUNNER_TEMP/images" --ignore-scripts --no-audit --no-fund sharp@0.35.6
           NODE_PATH="$RUNNER_TEMP/images/node_modules" node scripts/optimize-images.cjs
-          git add -- _data/images.json assets/optimized
-          if ! git diff --cached --quiet; then
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
@@ -39,6 +34,16 @@ jobs:
         env:
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
         run: bundle exec jekyll build --safe
+      - name: Prepare icons from the rendered pages
+        id: media
+        run: |
+          npm install --prefix "$RUNNER_TEMP/icons" --ignore-scripts --no-audit --no-fund @fortawesome/fontawesome-free@7.3.1
+          python3 scripts/icons.py _site "$RUNNER_TEMP/icons/node_modules/@fortawesome/fontawesome-free" --write
+          cp assets/icons.css _site/assets/
+          git add -- _data/images.json assets/optimized assets/icons.css
+          if ! git diff --cached --quiet; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Check production routes, archives, pagination and search
         run: python3 scripts/check_site.py _site
       - name: Build and check the preview configuration
@@ -48,19 +53,25 @@ jobs:
         run: |
           bundle exec jekyll build --safe --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
           python3 scripts/check_site.py "$RUNNER_TEMP/preview"
+          python3 scripts/icons.py "$RUNNER_TEMP/preview" "$RUNNER_TEMP/icons/node_modules/@fortawesome/fontawesome-free"
 
       - name: Pass tested copies to the PR branch
-        if: steps.images.outputs.changed == 'true'
+        if: steps.media.outputs.changed == 'true'
         run: |
           # Never copy unrelated changes from the merge base to the PR.
-          git diff --quiet HEAD^2 HEAD -- assets _data/images.json scripts/optimize-images.cjs || {
-            echo 'Update your branch from the base before generating images.'
+          inputs=(assets _data/images.json scripts/optimize-images.cjs)
+          # Only icon updates depend on the entire rendered site.
+          if ! git diff --cached --quiet -- assets/icons.css; then
+            inputs=(.)
+          fi
+          git diff --quiet HEAD^2 HEAD -- "${inputs[@]}" || {
+            echo 'Update your branch from the base before saving generated assets.'
             exit 1
           }
           mkdir -p "$RUNNER_TEMP/display"
-          cp -R _data/images.json assets/optimized "$RUNNER_TEMP/display/"
+          cp -R _data/images.json assets/optimized assets/icons.css "$RUNNER_TEMP/display/"
       - uses: actions/upload-artifact@v4
-        if: steps.images.outputs.changed == 'true'
+        if: steps.media.outputs.changed == 'true'
         with:
           name: display-images
           path: ${{ runner.temp }}/display
@@ -91,9 +102,11 @@ jobs:
           test -f "$RUNNER_TEMP/display/images.json"
           git rm -rq --ignore-unmatch -- assets/optimized _data/images.json
           cp "$RUNNER_TEMP/display/images.json" _data/
+          test ! -L assets/icons.css
+          cp "$RUNNER_TEMP/display/icons.css" assets/
           cp -R "$RUNNER_TEMP/display/optimized" assets/
-          git add -- _data/images.json assets/optimized
+          git add -- _data/images.json assets/optimized assets/icons.css
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh display images for this PR'
+          git commit -m 'Refresh display images and icons for this PR'
           git push origin "HEAD:refs/heads/$BRANCH"

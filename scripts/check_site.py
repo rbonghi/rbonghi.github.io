@@ -39,6 +39,7 @@ class Page(HTMLParser):
         self.video_errors = []
         self.redirect = False
         self.in_head = self.in_title = False
+        self.icon_styles = []
         self.metadata = {"title": [], "description": []}
         self.headings = []
         self.missing_alt = []
@@ -54,6 +55,10 @@ class Page(HTMLParser):
             self.publication_dates.add(attrs.get("datetime"))
         if tag == "head":
             self.in_head = True
+        elif self.in_head and tag == "link":
+            href = attrs.get("href") or ""
+            if "fontawesome" in href or href == "/assets/icons.css":
+                self.icon_styles.append(href)
         elif self.in_head and tag == "title":
             self.in_title = True
             self.metadata["title"].append("")
@@ -290,6 +295,9 @@ def check(root):
 
     for name, page in pages.items():
         errors.extend(f"{name}: {error}" for error in page.video_errors)
+        # The theme has one preload and a fallback for browsers without JS.
+        if not page.redirect and page.icon_styles != ["/assets/icons.css"] * 2:
+            errors.append(f"{name}: unexpected icon stylesheets {page.icon_styles}")
         if page.youtube and ("/assets/js/youtube.js", "") not in page.references:
             errors.append(f"{name}: missing YouTube activation script")
         for video in page.youtube:
