@@ -49,7 +49,7 @@ jobs:
               const count=pattern=>matches.reduce((n,[p,s])=>n+(s.match(pattern)||[]).length,0);
               console.log('VIDEO coverage',matches.length,count(/data-youtube=/g),count(/src="[^"]*assets\/video\/yt-/g));
               assert(pages.some(([p,s])=>s.includes('drive.google.com/file/d/14uZDJSQCU8RlmveQID5iP__PuxQD3aqU/preview')));
-              assert(count(/src="[^"]*assets\/video\/yt-/g)>0);
+              assert(count(/src="[^"]*assets\/video\/yt-/g)===61);
               const origin='http://127.0.0.1:4000/';
               for(const mobile of [false,true]){
                 const p=await b.newPage({viewport:{width:mobile?390:1440,height:850},isMobile:mobile,hasTouch:mobile});

@@ -26,6 +26,27 @@ For a full rebuild, stop the server and run:
 JEKYLL_ENV=preview bundle exec jekyll serve --config _config.yml,_config.dev.yml
 ```
 
+## YouTube videos
+
+Use the usual video include or header. The page shows a local poster when
+available. Activating the link loads the YouTube privacy-enhanced player.
+The link opens YouTube directly when JavaScript is unavailable. A missing
+poster leaves the link usable. Set the include's `title` for a specific label.
+
+To cache new posters after a full build, run these commands from the site
+root with Node 22.12+ and npm. The script reads generated pages, downloads
+only missing thumbnails and leaves existing files alone.
+
+```sh
+tools_dir=$(mktemp -d)
+npm install --prefix "$tools_dir" --ignore-scripts --no-audit --no-fund sharp@0.35.6
+NODE_PATH="$tools_dir/node_modules" node scripts/video-posters.cjs
+git add assets/video
+```
+
+Rebuild after adding files. Only fetching posters needs Node and network
+access to YouTube. Pages serves the committed WebP files.
+
 ## Docker Compose
 
 Run `docker compose up` and open <http://localhost:4000>. The container uses

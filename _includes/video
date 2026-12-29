@@ -2,7 +2,7 @@
 {% assign video_id = include.id | strip %}
 {% if include.provider == 'youtube' %}
   {% assign poster = '/assets/video/yt-' | append: video_id | append: '.webp' %}
-  {% assign local_poster = site.static_files | where: 'relative_path', poster | first %}
+  {% assign poster_paths = site.static_files | map: 'path' %}
   {% assign language = page.locale | default: site.locale | slice: 0, 2 %}
   {% assign play = 'Play on YouTube' %}
   {% if language == 'it' %}{% assign play = 'Riproduci su YouTube' %}{% endif %}
@@ -10,7 +10,7 @@
   <div class="responsive-video-container">
     <a class="youtube-preview" href="https://www.youtube.com/watch?v={{ video_id | escape }}"
        data-youtube="{{ video_id | escape }}" aria-label="{{ label | escape }}">
-      {% if local_poster %}<img src="{{ poster | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}
+      {% if poster_paths contains poster %}<img src="{{ poster | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}
       <span>{{ play }}</span>
     </a>
   </div>
