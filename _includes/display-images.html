@@ -12,13 +12,14 @@
     {%- assign extension = path | split: '.' | last | downcase -%}
     {%- assign first_char = id | slice: 0 -%}
     {{- include.prefix -}}
+    {%- assign result = piece -%}
     {%- if id and first_char != '-' -%}
       {%- if extension != 'gif' or teaser -%}
         {%- assign display = '/assets/optimized/' | append: id | append: '.webp' -%}
-        {%- assign piece = piece | replace_first: path, display -%}
+        {%- assign result = piece | replace_first: path, display -%}
       {%- endif -%}
     {%- endif -%}
-    {{- piece -}}
+    {{- result -}}
   {%- endif -%}
   {%- assign tail = piece | strip | split: '<' | last -%}
   {%- assign teaser = false -%}

@@ -279,7 +279,9 @@ def check(root):
         ]:
             display = f"/assets/optimized/{images[original]}.webp"
             if prefix + display not in (root / route).read_text() or not (root / display[1:]).is_file():
-                errors.append(f"{route}: missing optimized image for {original}")
+                html = (root / route).read_text()
+                print([line.strip()[:250] for line in html.splitlines() if original in line or display in line][:4])
+                errors.append(f"{route}: missing optimized image for {original}, copies referenced: {html.count('/assets/optimized/')}")
 
     home = read("/")
     if home.lang != "en":
