@@ -1,0 +1,30 @@
+{% comment %}
+  Adapted from Minimal Mistakes _includes/gallery (MIT, Michael Rose).
+  Keep the original link independent of the displayed image.
+{% endcomment %}
+{% assign gallery = page.gallery %}
+{% if include.id %}{% assign gallery = page[include.id] %}{% endif %}
+{% assign gallery_layout = include.layout %}
+{% unless gallery_layout %}
+  {% if gallery.size == 2 %}
+    {% assign gallery_layout = 'half' %}
+  {% elsif gallery.size >= 3 %}
+    {% assign gallery_layout = 'third' %}
+  {% endif %}
+{% endunless %}
+
+{% assign gallery_preview = false %}
+{% if gallery.size > 1 %}{% assign gallery_preview = true %}{% endif %}
+<figure class="{{ gallery_layout }} {{ include.class }}">
+  {% for img in gallery %}
+    {% assign gallery_src = img.image_path | relative_url %}
+    {% if img.url %}
+      <a href="{{ img.url | relative_url }}"{% if img.title %} title="{{ img.title | escape_once }}"{% endif %}>
+    {% endif %}
+    <img alt="{{ img.alt | escape_once }}" {% include image-source.html path=gallery_src preview=gallery_preview %}>
+    {% if img.url %}</a>{% endif %}
+  {% endfor %}
+  {% if include.caption %}
+    <figcaption>{{ include.caption | markdownify | remove: "<p>" | remove: "</p>" }}</figcaption>
+  {% endif %}
+</figure>

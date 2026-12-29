@@ -1,36 +1,20 @@
 {%- comment -%}
-  Process only rendered image sources and hero backgrounds. Keep links, metadata
-  and inline animations intact. Minimal Mistakes marks grid teasers separately.
+  Process theme and Markdown images and hero backgrounds. The gallery
+  emits its own attributes with alt first, so it is already complete.
 {%- endcomment -%}
 {%- assign pieces = include.html | split: include.prefix -%}
+{%- assign teaser = false -%}
 {%- for piece in pieces -%}
   {%- if forloop.first -%}
     {{- piece -}}
   {%- else -%}
     {%- assign path = piece | split: include.quote | first -%}
-    {%- assign id = site.data.images[path] -%}
-    {%- assign extension = path | split: '.' | last | downcase -%}
-    {%- assign first_char = id | slice: 0 -%}
-    {{- include.prefix -}}
-    {%- assign display = path -%}
-    {%- if id and first_char != '-' -%}
-      {%- if extension != 'gif' or teaser -%}
-        {%- assign display = '/assets/optimized/' | append: id | append: '.webp' -%}
-      {%- endif -%}
+    {%- if include.quote == '"' -%}
+      <img {% include image-source.html path=path preview=teaser teaser=teaser %}{{ piece | remove_first: path | remove_first: '"' }}
+    {%- else -%}
+      {%- capture display -%}{% include image-source.html path=path background="yes" %}{%- endcapture -%}
+      {{- include.prefix -}}{{- piece | replace_first: path, display -}}
     {%- endif -%}
-    {%- assign hash = id | remove_first: '-' -%}
-    {%- assign thumb = site.data.images.thumbnails[hash] -%}
-    {%- assign link = 'a href="' | append: path | append: '"' -%}
-    {%- if thumb and include.quote == '"' -%}
-      {%- if teaser or tail contains link -%}
-        {%- assign base = '/assets/optimized/' | append: hash -%}
-        {%- capture candidates -%}
-          {{- base -}}-400.webp 400w, {% if thumb.large %}{{ base }}-800.webp 800w{% else %}{{ display }} {{ thumb.fallbackWidth }}w{% endif %}
-        {%- endcapture -%}
-        {%- capture display -%}{{ base }}-400.webp" srcset="{{ candidates }}" sizes="auto, 100vw" width="400" height="{{ thumb.height }}" loading="lazy" decoding="async{%- endcapture -%}
-      {%- endif -%}
-    {%- endif -%}
-    {{- piece | replace_first: path, display -}}
   {%- endif -%}
   {%- assign tail = piece | strip | split: '<' | last -%}
   {%- assign teaser = false -%}

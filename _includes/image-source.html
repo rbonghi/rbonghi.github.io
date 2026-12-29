@@ -1,0 +1,24 @@
+{%- comment -%}Shared by galleries, grid teasers and the default layout.{%- endcomment -%}
+{%- assign image_id = site.data.images[include.path] -%}
+{%- assign image_hash = image_id | remove_first: '-' -%}
+{%- assign image_base = '/assets/optimized/' | append: image_hash -%}
+{%- assign image_url = include.path -%}
+{%- assign image_ext = include.path | split: '.' | last | downcase -%}
+{%- if image_id and image_id == image_hash -%}
+  {%- if image_ext != 'gif' or include.teaser -%}
+    {%- assign image_url = image_base | append: '.webp' -%}
+  {%- endif -%}
+{%- endif -%}
+{%- assign thumb = site.data.images.thumbnails[image_hash] -%}
+{%- if include.background -%}
+  {{- image_url -}}
+{%- elsif include.preview and thumb -%}
+  {%- capture larger -%}
+    {%- if thumb.large -%}{{ image_base }}-800.webp 800w
+    {%- else -%}{{ image_url }} {{ thumb.fallbackWidth }}w
+    {%- endif -%}
+  {%- endcapture -%}
+  src="{{ image_base }}-400.webp" srcset="{{ image_base }}-400.webp 400w, {{ larger }}" sizes="auto, 100vw" width="400" height="{{ thumb.height }}" loading="lazy" decoding="async"
+{%- else -%}
+  src="{{ image_url }}"
+{%- endif -%}
