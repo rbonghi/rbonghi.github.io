@@ -19,7 +19,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 2
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - name: Prepare display images
@@ -49,6 +49,13 @@ jobs:
           bundle exec jekyll build --safe --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
           python3 scripts/check_site.py "$RUNNER_TEMP/preview"
 
+      - name: Compare representative routes with the image baseline
+        run: |
+          npm install --prefix "$RUNNER_TEMP/images" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          curl -fsSL https://raw.githubusercontent.com/rbonghi/rbonghi.github.io/860db7987083137e2d305b7478222b824d8c0bbb/scripts/image_baseline.cjs > "$RUNNER_TEMP/probe.cjs"
+          python3 -m http.server 4000 --bind 127.0.0.1 --directory _site >/dev/null 2>&1 &
+          trap 'kill $!' EXIT
+          NODE_PATH="$RUNNER_TEMP/images/node_modules" timeout 180 node "$RUNNER_TEMP/probe.cjs"
       - name: Pass tested copies to the PR branch
         if: steps.images.outputs.changed == 'true'
         run: |

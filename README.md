@@ -81,6 +81,39 @@ For non-redirect HTML pages, the audit reports three levels:
   descriptions shared only by generated pagination pages. Unexpected jumps
   remain warnings. Line numbers refer to generated HTML.
 
+## Images in pull requests
+
+Add originals under `assets/` and use the normal Markdown, figure, gallery
+and header fields. Keep links to full-size files. With a branch in this
+repository targeting master, wait for the Pages check and the image commit
+before merging. Pull the bot commit before making more edits. GitHub Pages
+still builds the branch with Jekyll. No Node installation is needed to read
+the checked-in copies, serve the site or publish it.
+
+The PR builds use `scripts/optimize-images.cjs` to prepare display copies.
+Only the separate save job can write, and only to the same PR branch.
+If the base has changed the image inputs, update the branch first.
+For a fork, generate and commit the files locally. With Node 22.12+ from
+the repository root, stage the originals first, then run:
+
+```sh
+tools_dir=$(mktemp -d)
+npm install --prefix "$tools_dir" --ignore-scripts --no-audit --no-fund sharp@0.35.6
+NODE_PATH="$tools_dir/node_modules" node scripts/optimize-images.cjs
+git add _data/images.json assets/optimized
+```
+
+The generated index maps each source to its Git blob ID. A leading minus
+means the copy saved less than 10% and the original stays in use. Identical
+sources share one file. Delete the index before a full re-encode after
+changing quality settings. Reserve `assets/optimized/` for generated files.
+
+The default layout selects WebP for local image sources and hero backgrounds.
+JPEG copies are at most 1920 pixels wide. PNG copies use lossless encoding.
+Only grid teasers use still GIF posters. Article animations, external URLs,
+social metadata and links to originals keep their existing paths.
+Review gallery thumbnails, small text and diagrams in the preview.
+
 # Theme reference
 
 Allowed plugins https://pages.github.com/versions/

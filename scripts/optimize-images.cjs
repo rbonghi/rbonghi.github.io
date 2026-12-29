@@ -11,6 +11,7 @@ const keep = new Set();
 
 async function build() {
   fs.mkdirSync(dir, { recursive: true });
+  execFileSync('git', ['diff', '--quiet', '--', 'assets', ':(exclude)assets/optimized']);
   const entries = execFileSync('git', ['ls-files', '-sz', 'assets'], { encoding: 'utf8' });
   let encoded = 0;
   for (const entry of entries.split('\0')) {
@@ -26,13 +27,13 @@ async function build() {
     if (!keep.has(file) && !(previous[key] === id && fs.existsSync(file))) {
       const input = fs.readFileSync(path);
       const gif = ext.toLowerCase() === 'gif';
+      const png = ext.toLowerCase() === 'png';
       const source = sharp(input);
       const meta = await source.metadata();
       if (!gif && meta.pages > 1) continue;
-      const output = await source.autoOrient()
-        .resize({ width: gif ? 800 : ext.toLowerCase() === 'png' ? meta.width : 1920, withoutEnlargement: true })
-        .webp(ext.toLowerCase() === 'png' ? { lossless: true } : { quality: 85 })
-        .toBuffer();
+      source.autoOrient();
+      if (!png) source.resize({ width: gif ? 800 : 1920, withoutEnlargement: true });
+      const output = await source.webp(png ? { lossless: true } : { quality: 85 }).toBuffer();
       encoded++;
       if (output.length >= input.length * 0.9) {
         images[key] = '-' + id;

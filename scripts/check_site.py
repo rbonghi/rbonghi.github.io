@@ -1,5 +1,6 @@
 """Check the generated rnext.it site without making network requests."""
 
+import json
 import os
 import re
 import sys
@@ -271,7 +272,6 @@ def check(root):
             errors.append(f"Development file published: {name}")
 
     if (root / "assets/optimized").is_dir():
-        import json
         images = json.loads(Path("_data/images.json").read_text())
         for route, original, prefix in [
             ("sport/index.html", "/assets/sport/intro.jpg", "url('"),
@@ -279,9 +279,10 @@ def check(root):
         ]:
             display = f"/assets/optimized/{images[original]}.webp"
             if prefix + display not in (root / route).read_text() or not (root / display[1:]).is_file():
-                html = (root / route).read_text()
-                print([line.strip()[:250] for line in html.splitlines() if original in line or display in line][:4])
-                errors.append(f"{route}: missing optimized image for {original}, copies referenced: {html.count('/assets/optimized/')}")
+                errors.append(f"{route}: missing optimized image for {original}")
+        article = root / "review/nvidia-jetson-xavier-nx/index.html"
+        if '<img src="/assets/review/NVIDIA-jetson-xavier-nx/XavierNX_cloud_native.gif"' not in article.read_text():
+            errors.append("Expected original GIF in Xavier NX article")
 
     home = read("/")
     if home.lang != "en":
