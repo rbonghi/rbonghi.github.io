@@ -7,6 +7,7 @@ classes: wide
 number: 2017
 link: https://github.com/rbonghi/jetson_easy
 header:
+  og_image_alt: "Illustration of a fairy godmother waving a wand over a Jetson board"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/jetson-easy/jetson-easy_header.png

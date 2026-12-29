@@ -12,6 +12,7 @@ sort_order: reverse
 sidebar:
   - nav: "about"
 header:
+  og_image_alt: "Panther tracked robot on rocky ground"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/robot/panther/panther_header.jpg

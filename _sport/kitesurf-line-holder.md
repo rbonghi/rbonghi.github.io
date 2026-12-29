@@ -5,6 +5,7 @@ excerpt: "Pack and unpack quickly the kitesurf line few second. This simple tool
 permalink: /sport/kitesurf-line-holder
 classes: wide
 header:
+  og_image_alt: "White line holder keeping kite lines together"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/sport/kitesurf-lines-holder/line-holder-cover.jpg

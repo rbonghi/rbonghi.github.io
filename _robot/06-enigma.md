@@ -6,6 +6,7 @@ excerpt: "(:it: in Italian) Enigma was my first minisumo project for didactics. 
 permalink: /robot/enigma
 classes: wide
 header:
+  og_image_alt: "Vista frontale del robot Enigma con i cartelli della gara"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/enigma/Enigma2.jpg

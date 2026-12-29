@@ -11,6 +11,7 @@ classes: wide
 sidebar:
   - nav: "about"
 header:
+  og_image_alt: "A kitesurfer holding a board in shallow water"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/sport/intro.jpg

@@ -3,6 +3,7 @@ title: "Jetson Nano Cameras - e-CAM30_CUNANO"
 excerpt: "e-consystems e-CAM30_CUNANO. How it is works with NVIDIA Jetson Nano"
 classes: wide
 header:
+  og_image_alt: "Hands connecting a camera module to a Jetson Nano"
   teaser: /assets/review/jetson-nano-e-cam30_CUNANO.png
   video:
     id: I9Cwa1xMp_U

@@ -7,6 +7,7 @@ classes: wide
 number: 2015
 link: https://github.com/rbonghi/ros_webconsole
 header:
+  og_image_alt: "ROS WebConsole displaying an empty 3D grid"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/ros_webconsole/ros-WebConsole.png

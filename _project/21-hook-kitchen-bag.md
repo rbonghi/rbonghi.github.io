@@ -7,6 +7,7 @@ classes: wide
 number: 2023
 link: https://makerworld.com/en/models/693274-hook-kitchen-bag
 header:
+  og_image_alt: "Black hook clipped over a white kitchen cabinet door"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/hook-kitchen/hook-kitchen.jpg

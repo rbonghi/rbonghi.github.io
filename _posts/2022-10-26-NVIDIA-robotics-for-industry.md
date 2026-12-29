@@ -4,6 +4,7 @@ excerpt: "Robots are becoming more ubiquitous for daily life usage, from smart a
 link: https://info.nvidia.com/EMEA-Inception-Robotics-for-Startups-webinar.html
 classes: wide
 header:
+  og_image_alt: "NVIDIA Isaac webinar announcement with several robots"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/NVIDIA/2507994-enterprise-social-inception-robotics-webinar-fb-ig-2048x2048-opt-2.jpg

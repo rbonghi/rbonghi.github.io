@@ -10,6 +10,7 @@ toc_icon: "cog"
 toc_sticky: true
 number: 2007
 header:
+  og_image_alt: "Dettaglio delle piste e dei componenti della scheda di controllo motori"
   teaser: /assets/project/motion-control/MotionControlParticolare.jpg
 ---
 

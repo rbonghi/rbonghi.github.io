@@ -5,6 +5,7 @@ classes: wide
 redirect_from:
   - /2018/06/new-nvidia-jetson-xavier/
 header:
+  og_image_alt: "NVIDIA Jetson AGX Xavier with its black heatsink"
   teaser: /assets/review/NVIDIA-jetson-AGX-xavier/xavier-structure.png
 categories:
   - Review

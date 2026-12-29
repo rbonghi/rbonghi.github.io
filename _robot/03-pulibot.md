@@ -5,6 +5,7 @@ excerpt: "A cleaning robot with a swiffer and a Parallax board. (2004)"
 permalink: /robot/pulibot
 classes: wide
 header:
+  og_image_alt: "PuliBOT with a cleaning roller beneath its frame"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/pulibot/PuliBOT.jpg

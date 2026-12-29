@@ -7,6 +7,7 @@ classes: wide
 number: 2015
 link: https://github.com/rbonghi/roboteq_control
 header:
+  og_image_alt: "Roboteq motor controller settings in the ROS dynamic reconfigure interface"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: https://github.com/rbonghi/roboteq_control/wiki/images/dynamic_reconfigure.png

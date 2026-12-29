@@ -13,6 +13,8 @@ description: &description "Raffaello Bonghi's engineering portfolio: robotics, o
 url: https://rnext.it
 repository: "rbonghi/rbonghi.github.io"
 teaser: /assets/images/intro.jpg
+og_image: /assets/images/raffaello.jpg
+og_image_alt: *name
 
 search: true
 search_full_content: true

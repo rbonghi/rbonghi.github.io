@@ -6,6 +6,7 @@ excerpt: "(:it: in Italian) This robot controlled by a 18F4500 microchip could b
 permalink: /robot/roboduck
 classes: wide
 header:
+  og_image_alt: "RoboDuck in movimento su una superficie bianca"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/rodobuck/roboduck-front.jpg

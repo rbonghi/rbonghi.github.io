@@ -9,6 +9,7 @@ sidebar:
   - nav: "about"
 taxonomy: Review
 header:
+  og_image_alt: "Jetson TX1 on a workbench between a multimeter and an oscilloscope"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/review/NVIDIA-jetson-tx1/jetsonTX1.jpg

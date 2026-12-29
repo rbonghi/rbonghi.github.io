@@ -3,6 +3,7 @@ title: "IEEE 2022 - AI in robotics"
 excerpt: "Learn about cutting edge platforms for robotics by NVIDIA"
 classes: wide
 header:
+  og_image_alt: "IEEE and NVIDIA announcement for AI in Robotics with Raffaello Bonghi"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/IEEE/raffaello-ieee.jpg

@@ -3,6 +3,7 @@ title: "NVIDIA Robotics and nanosaur at King's College in London"
 excerpt: "I am invited to present my robot nanosaur and my robotics experience at NVIDIA"
 classes: wide
 header:
+  og_image_alt: "Audience watching a robotics presentation in a lecture hall"
   teaser: /assets/posts/2022-11-Kingscollege/20221118_164527.jpg
 categories:
   - Events

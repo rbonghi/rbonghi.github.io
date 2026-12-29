@@ -3,6 +3,7 @@ title: "Adding AI Capabilities to Nanosaur"
 excerpt: "Edge Impulse - Imagine 2022 30th September"
 classes: wide
 header:
+  og_image_alt: "Adding AI Capabilities to Nanosaur with Raffaello Bonghi and Giovanni Di Dio Bruno"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/EdgeImpulse/Nanosaur-EI-Social.png

@@ -4,6 +4,7 @@ excerpt: "I am invited to present at NVIDIA Jetson meet-up in Korea"
 classes: wide
 link: https://festa.io/events/2920
 header:
+  og_image_alt: "Jetson meetup with a remote speaker on the main screen"
   teaser: /assets/posts/2016-japan-meetup/00-jetson-meetup.jpg
 categories:
   - Events

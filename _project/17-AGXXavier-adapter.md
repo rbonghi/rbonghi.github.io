@@ -7,6 +7,7 @@ classes: wide
 number: 2019
 link: https://www.thingiverse.com/thing:3999308
 header:
+  og_image_alt: "Black enclosure panels and screws laid out on a desk"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/AGXxavierAdapters/preview_Covers.jpg

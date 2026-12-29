@@ -4,6 +4,7 @@ excerpt: "we explore the steps to setting up and running a camera benchmark on y
 classes: wide
 link: https://developer.nvidia.com/blog/benchmarking-camera-performance-on-your-workstation-with-nvidia-isaac-sim/
 header:
+  og_image_alt: "Wide-angle view of a simulated warehouse in Isaac Sim"
   teaser: /assets/posts/NVIDIA/Isaac-Sim-Workstation-Benchmark.png
 categories:
   - Publications

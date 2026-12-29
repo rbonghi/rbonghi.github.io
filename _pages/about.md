@@ -9,6 +9,7 @@ classes: wide
 sidebar:
   - nav: "about"
 header:
+  og_image_alt: "Children gathered around small robots at Maker Faire Rome"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/MFR/2018/02-MFR2018.jpg

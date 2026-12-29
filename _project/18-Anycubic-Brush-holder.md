@@ -7,6 +7,7 @@ classes: wide
 number: 2019
 link: https://www.thingiverse.com/thing:4022362
 header:
+  og_image_alt: "A 3D printer building a brush holder"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/Anycubic-Brush-holder/brush-holder.jpg

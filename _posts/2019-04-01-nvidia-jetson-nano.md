@@ -3,6 +3,7 @@ title: "NVIDIA Jetson Nano"
 excerpt: "In this video an introduction and NVIDIA Jetson Nano unboxing. Comparison between the other NVIDIA Jetson board, Raspberry Pi and the BeagleBone Black."
 classes: wide
 header:
+  og_image_alt: "Jetson Nano developer kit box with pixelated sunglasses"
   teaser: /assets/review/NVIDIA-jetson-nano/jetson-nano.jpg
   video:
     id: KfOjhXq8Um4

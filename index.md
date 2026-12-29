@@ -4,6 +4,7 @@ title: "Robotics, Software & Product Design"
 excerpt: "Raffaello Bonghi's robots, open-source software for NVIDIA Jetson and 3D-printed accessories for kitesurfing and CrossFit."
 tagline: "I'm Raffaello Bonghi, a robotics engineer who loves building things, from autonomous robots to kitesurfing gear."
 header:
+  og_image_alt: "Raffaello Bonghi at Maker Faire Rome with the exhibition floor behind him"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/MFR/2018/01-MFR2018.jpg

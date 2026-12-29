@@ -6,6 +6,7 @@ excerpt: "(:it: in Italian) It was my first robot wit the highter ratio win. Eig
 permalink: /robot/dark-blade
 classes: wide
 header:
+  og_image_alt: "Robot sulla pista circolare di Robofesta"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/dark-blade/Robofesta-002.jpg

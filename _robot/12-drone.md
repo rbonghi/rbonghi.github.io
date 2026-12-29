@@ -8,6 +8,7 @@ toc_label: "Table of Contents"
 toc_icon: "cog"
 toc_sticky: true
 header:
+  og_image_alt: "Quadcopter with protective rings around its four propellers"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/drone/NewDrone-protection.jpg

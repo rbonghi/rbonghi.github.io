@@ -3,6 +3,7 @@ locale: it-IT
 title: "Che nome dare al robot?"
 excerpt: "Cerchi un nome per il tuo robot aspirapolvere o lavapavimenti? Prendi spunto dai robot dei film e da quelli reali, oppure crea un acronimo originale."
 header:
+  og_image_alt: "Robot mobili e un robot umanoide allo stand NVIDIA"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/review/GTC-Europe-2017/nvidia_booth.jpg

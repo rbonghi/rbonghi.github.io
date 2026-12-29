@@ -3,6 +3,7 @@ title: "Robobusiness 2015"
 excerpt: "Robobusiness 2015"
 classes: wide
 header:
+  og_image_alt: "RoboBusiness Europe 2015 announcement for Milan"
   teaser: /assets/posts/robobusiness2015/robobusiness2015.png
 categories:
   - Events

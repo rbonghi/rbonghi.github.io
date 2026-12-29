@@ -5,6 +5,7 @@ excerpt: "Cool camera view? With a camera support directly on your kiteboard."
 permalink: /sport/kiteboard-camera-support
 classes: wide
 header:
+  og_image_alt: "Action camera mount attached to a kiteboard"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/sport/actioncam-support/actioncam-kiteboard-cover.jpg

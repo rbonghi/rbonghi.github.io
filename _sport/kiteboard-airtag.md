@@ -5,6 +5,7 @@ excerpt: "Never miss your kiteboard! My simple tool to easily detect your kitebo
 permalink: /sport/kiteboard-airtag
 classes: wide
 header:
+  og_image_alt: "Orange AirTag enclosure on a kiteboard"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/sport/airtag/airtag.jpg

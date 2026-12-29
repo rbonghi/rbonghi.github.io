@@ -11,4 +11,8 @@
 <meta name="msapplication-config" content="/assets/images/favicon/browserconfig.xml">
 <meta name="theme-color" content="#ffffff">
 
+{% unless site.twitter.username %}
+  <meta name="twitter:card" content="{% if page_large_image %}summary_large_image{% else %}summary{% endif %}">
+{% endunless %}
+
 <!-- end custom head snippets -->

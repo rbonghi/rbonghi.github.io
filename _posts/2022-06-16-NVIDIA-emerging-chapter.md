@@ -4,6 +4,7 @@ excerpt: "Introduction on NVIDIA's Isaac robotics platform. Isaac is an end-to-e
 link: https://gateway.on24.com/wcc/experience/elitenvidiabrill/1407606/3297112/nvidia-emerging-chapters-education-series
 classes: wide
 header:
+  og_image_alt: "Mobile robot approaching a forklift in a warehouse"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/webinars/Isaac400x300_AncxE.jpeg

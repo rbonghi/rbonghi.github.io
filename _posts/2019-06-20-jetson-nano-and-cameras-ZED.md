@@ -3,6 +3,7 @@ title: "Jetson Nano and cameras - ZED"
 excerpt: "ZED Stereocamera. How it is works with NVIDIA Jetson Nano"
 classes: wide
 header:
+  og_image_alt: "Stereo camera views and terminal windows on the Jetson Nano desktop"
   teaser: /assets/review/jetson-nano-zed.png
   video:
     id: hZXizvT1bLE

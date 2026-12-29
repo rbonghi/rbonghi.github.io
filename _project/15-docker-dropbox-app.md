@@ -7,6 +7,7 @@ classes: wide
 number: 2018
 link: https://github.com/rbonghi/docker-dropbox-app
 header:
+  og_image_alt: "Docker whale carrying a stack of containers"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/images/docker.jpg

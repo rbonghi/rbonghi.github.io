@@ -7,6 +7,7 @@ classes: wide
 number: 2016
 link: https://makerworld.com/en/models/752125-zed-stand
 header:
+  og_image_alt: "ZED stereo camera with the parts of its printed stand"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/zed-stand/zed-stand_3.jpeg

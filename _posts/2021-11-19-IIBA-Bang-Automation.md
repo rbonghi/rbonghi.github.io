@@ -4,6 +4,7 @@ title: "IIBA - Digital Automation - Work in progress"
 excerpt: "L’IIBA Italy Chapter, l'associazione leader in Italia per la diffusione della Business Analysis"
 classes: wide
 header:
+  og_image_alt: "Locandina dell'evento Digital Automation, Work in Progress"
   teaser: /assets/posts/IIBA2021/IIBA-digital-automation.jpeg
   actions:
     - label: "Talk"

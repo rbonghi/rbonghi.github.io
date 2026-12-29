@@ -6,6 +6,7 @@ permalink: /sport/kiteboard-snowboard-stand
 link: https://makerworld.com/en/models/1410113-kiteboard-snowboard-stand
 classes: wide
 header:
+  og_image_alt: "Freestanding red board rack on a wooden floor"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: assets/sport/stand/kiteboard-snowboard-stand.jpg

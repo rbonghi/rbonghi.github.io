@@ -2,6 +2,7 @@
 title: "e-CAM31_TX2 - 3.4 MP Autofocus liquid lens Camera from e-con Systems"
 excerpt: "The e-CAM31_TX2 - 3.4 MP Autofocus liquid lens Camera from e-con Systems is born for the NVIDIA Jetson TX1/TX2. You can test this camera with the included Jetson adapter connector."
 header:
+  og_image_alt: "Camera module mounted on a Jetson TX2 developer kit"
   teaser: /assets/review/ecam31_TX2/ecam31_TX2.gif
 categories:
   - Review

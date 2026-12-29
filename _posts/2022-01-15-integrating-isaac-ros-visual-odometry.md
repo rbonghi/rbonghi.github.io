@@ -4,6 +4,7 @@ excerpt: "Tuesday 1st February 2022: 9am - 10am PT | Integrating Isaac ROS Visua
 link: https://info.nvidia.com/isaac-ros-and-nvidia-jetson-wbn.html
 classes: wide
 header:
+  og_image_alt: "3D model of nanosaur with coordinate axes for Isaac ROS visual odometry"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/nanosaur-isaac-ros.png

@@ -8,6 +8,7 @@ toc_label: "Table of Contents"
 toc_icon: "cog"
 toc_sticky: true
 header:
+  og_image_alt: "CAD model of the ARVI platform viewed from above"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/ARVI/ARVI2-top.png

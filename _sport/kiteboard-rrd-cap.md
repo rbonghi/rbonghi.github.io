@@ -6,6 +6,7 @@ permalink: /sport/kiteboard-rrd-cap
 link: https://makerworld.com/en/models/1418657-rrd-twintip-kiteboard-screw-cap-set
 classes: wide
 header:
+  og_image_alt: "Orange screw cap beside a kiteboard foot strap"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: assets/sport/rrd-cap/twintip-RRD-screw-cap.jpg

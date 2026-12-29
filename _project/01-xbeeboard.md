@@ -10,6 +10,7 @@ toc_icon: "cog"
 toc_sticky: true
 number: 2006
 header:
+  og_image_alt: "Scheda XBee con LED blu, rosso e verde accesi"
   teaser: /assets/project/xbeeboard/XBee.jpg
 ---
 

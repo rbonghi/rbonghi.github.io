@@ -7,6 +7,7 @@ classes: wide
 number: 2016
 link: https://github.com/rbonghi/rosmapjs
 header:
+  og_image_alt: "Robot web interface with a map and a navigation panel"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/ros_augmented_reality/web-interface.png

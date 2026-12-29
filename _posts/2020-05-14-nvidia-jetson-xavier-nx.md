@@ -6,6 +6,7 @@ redirect_from:
   - /review/jetson-xavier-nx
   - /2020/05/jetson-xavier-nx-developer-kit/
 header:
+  og_image_alt: "Jetson Xavier NX developer kit on a blue cutting mat"
   teaser: /assets/review/NVIDIA-jetson-xavier-nx/xavierNX.jpg
 categories:
   - Review

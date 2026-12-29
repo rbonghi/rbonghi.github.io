@@ -3,6 +3,7 @@ title: "Ph.D. in Automation and Operation Research"
 excerpt: "Non linear sampled - data control for mobile robotics"
 classes: wide
 header:
+  og_image_alt: "Blue cover of Raffaello Bonghi's doctoral thesis at Sapienza"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/Awards/PhD/01_PhD.jpg

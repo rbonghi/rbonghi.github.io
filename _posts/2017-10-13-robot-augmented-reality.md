@@ -3,6 +3,7 @@ title: "Robot augmented reality"
 excerpt: "Poster at NVIDIA GTC Europe 2017 on Robot augmented reality"
 classes: wide
 header:
+  og_image_alt: "Raffaello Bonghi beside an augmented reality research poster"
   teaser: /assets/posts/GTCEU2017/augmented-reality.jpg
 categories:
   - Publications

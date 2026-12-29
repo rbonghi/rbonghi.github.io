@@ -2,6 +2,7 @@
 title: "NVIDIA Jetson TX2"
 excerpt: "A full review of the NVIDIA Jetson TX2. The first feeling with the new embedded board built from NVIDIA, the successor of Jetson TX1."
 header:
+  og_image_alt: "Jetson TX2 developer kit in its open box"
   teaser: /assets/review/NVIDIA-jetson-tx2/jetsonTX2.jpg
 categories:
   - Review

@@ -10,6 +10,7 @@ toc_icon: "cog"
 toc_sticky: true
 number: 2008
 header:
+  og_image_alt: "Scheda di navigazione su sfondo blu"
   teaser: /assets/project/navigation-board/navigationboard_0.jpg
 ---
 
