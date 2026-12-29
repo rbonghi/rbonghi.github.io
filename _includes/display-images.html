@@ -1,0 +1,24 @@
+{%- comment -%}
+  Process theme and Markdown images and hero backgrounds. The gallery
+  emits its own attributes with alt first, so it is already complete.
+{%- endcomment -%}
+{%- assign pieces = include.html | split: include.prefix -%}
+{%- assign teaser = false -%}
+{%- for piece in pieces -%}
+  {%- if forloop.first -%}
+    {{- piece -}}
+  {%- else -%}
+    {%- assign path = piece | split: include.quote | first -%}
+    {%- if include.quote == '"' -%}
+      <img {% include image-source.html path=path preview=teaser teaser=teaser %}{{ piece | remove_first: path | remove_first: '"' }}
+    {%- else -%}
+      {%- capture display -%}{% include image-source.html path=path background="yes" %}{%- endcapture -%}
+      {{- include.prefix -}}{{- piece | replace_first: path, display -}}
+    {%- endif -%}
+  {%- endif -%}
+  {%- assign tail = piece | strip | split: '<' | last -%}
+  {%- assign teaser = false -%}
+  {%- if tail == 'div class="archive__item-teaser">' -%}
+    {%- assign teaser = true -%}
+  {%- endif -%}
+{%- endfor -%}

@@ -1,5 +1,6 @@
 """Check the generated rnext.it site without making network requests."""
 
+import json
 import os
 import re
 import sys
@@ -38,6 +39,7 @@ class Page(HTMLParser):
         self.metadata = {"title": [], "description": []}
         self.headings = []
         self.missing_alt = []
+        self.responsive_images = set()
         self.publication_dates = set()
 
     def handle_starttag(self, tag, attrs):
@@ -81,6 +83,10 @@ class Page(HTMLParser):
             value = attrs.get(attr)
             if value:
                 self.reference(value)
+        if tag == "img" and (attrs.get("srcset") or "").startswith("/assets/optimized/"):
+            self.responsive_images.add(attrs.get("src"))
+            for candidate in attrs["srcset"].split(","):
+                self.reference(candidate.strip().split()[0])
         if tag == "nav":
             self.in_menu = attrs.get("id") == "site-nav"
         if tag == "meta" and attrs.get("http-equiv", "").lower() == "refresh":
@@ -269,6 +275,33 @@ def check(root):
                  "rakefile", "scripts/check_site.py", ".devcontainer/devcontainer.json"):
         if (root / name).exists():
             errors.append(f"Development file published: {name}")
+
+    if (root / "assets/optimized").is_dir():
+        images = json.loads(Path("_data/images.json").read_text())
+        for route, original, prefix in [
+            ("sport/index.html", "/assets/sport/intro.jpg", "url('"),
+            ("project/index.html", "/assets/project/AGXxavierAdapters/XavierComplete.gif", '<img src="'),
+        ]:
+            display = f"/assets/optimized/{images[original]}.webp"
+            if prefix + display not in (root / route).read_text() or not (root / display[1:]).is_file():
+                errors.append(f"{route}: missing optimized image for {original}")
+        for route in ("sport/index.html", "robot/arvi.html"):
+            if 'srcset="/assets/optimized/' not in (root / route).read_text():
+                errors.append(f"{route}: expected responsive thumbnails")
+        # Exercise gallery cases where the link cannot identify the display image.
+        bottom = images["/assets/review/NVIDIA-jetson-AGX-xavier/Bottom.png"]
+        if not any(f"/assets/optimized/{bottom}-400.webp" in page.responsive_images
+                   for page in pages.values()):
+            errors.append("Expected responsive previews in the unlinked Xavier gallery")
+        poster = images["/assets/posts/GTCEU2016/Panther-poster-preview.jpg"]
+        preview = f"/assets/optimized/{poster}.webp"
+        link = "/assets/posts/GTCEU2016/Panther-poster.jpg"
+        if not any((preview, "") in page.references and (link, "") in page.references
+                   for page in pages.values()):
+            errors.append("Expected the large Panther preview and original poster link")
+        article = root / "review/nvidia-jetson-xavier-nx/index.html"
+        if '<img src="/assets/review/NVIDIA-jetson-xavier-nx/XavierNX_cloud_native.gif"' not in article.read_text():
+            errors.append("Expected original GIF in Xavier NX article")
 
     home = read("/")
     if home.lang != "en":

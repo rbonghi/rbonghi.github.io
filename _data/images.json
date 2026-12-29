@@ -1,0 +1,1232 @@
+{
+  "/assets/ICRA2023/raffaello-booth.jpg": "-88caf2b69661de77528956f1aacca31549479379",
+  "/assets/images/Colosseum-panorama.jpg": "54973a13e319a788f512b830f64bad8160e91a5b",
+  "/assets/images/docker.jpg": "e2a934fff9cb40414e5cb6bc1eab2efcaa9909f5",
+  "/assets/images/intro.jpg": "63943b1a550ab60246f1083576758731fc066ab0",
+  "/assets/images/nanosaur.jpg": "2221c824bce445d67862272b7bf9ea6bb28c1ac1",
+  "/assets/images/panther-card.jpg": "df89d557c484b3168f318d87ad1a5fed10996e6a",
+  "/assets/images/panther.jpg": "b5fd5099eadef3732f5441cd714f8956502d2f38",
+  "/assets/images/raffaello-jc.jpg": "f1790fe61de09fc18664538f505db6b001a7c949",
+  "/assets/images/raffaello-lab-mess.jpg": "-3373c870e9227d888ccad69f5ce267e590faca7c",
+  "/assets/images/raffaello-nvidia.jpg": "efa267d0a1e57b393aa0089735c782651785a120",
+  "/assets/images/raffaello.jpg": "-df422cc190c9d7f8ae0c5a3cabcc33f2dc26b780",
+  "/assets/images/rnext-r.png": "0e2837d3371ecbfb6654efd9e979f656167d20c7",
+  "/assets/posts/2016-japan-meetup/00-jetson-meetup.jpg": "7ca4710a533cc3dd75e9b9b7cb65f2b2beaf157f",
+  "/assets/posts/2016-japan-meetup/01-jetson-meetup.jpg": "9dd4f949e688349c497a24aa3285d5f5c594b31d",
+  "/assets/posts/2016-japan-meetup/02-jetson-meetup.jpg": "607f27ab1b4e7ac2724bd0a4c383e269b96c1a9b",
+  "/assets/posts/2016-japan-meetup/raffaello-comic.jpg": "13078b3b1c7ba3fe9569f6fc3681c56d8c962895",
+  "/assets/posts/2022-11-Kingscollege/20221118_164527.jpg": "fd5dc084b54ba404faf8c93102f7883b1e06f8d5",
+  "/assets/posts/2022-11-Kingscollege/20221118_164702.jpg": "982bc42dc9bc7e93cdec71054dba4b1c108f91f1",
+  "/assets/posts/2022-11-Kingscollege/20221118_164708.jpg": "05538ded6329b35263c1893214568f5ecfcb8084",
+  "/assets/posts/2022-11-Kingscollege/20221118_164709.jpg": "cf0a430ee9bf078b0bbd8798fd17a9459fb75a4f",
+  "/assets/posts/2022-11-Kingscollege/20221118_164711.jpg": "2fbde57022ab5bc6991d927d2685f0cbde7e7f46",
+  "/assets/posts/2023-Uni-Manchester/NVIDIA-IsaacROS-presentation.jpg": "4fded8e6451bbadafe7556a4152faa4267929f5c",
+  "/assets/posts/2023-Uni-Manchester/NVIDIA-linefollowers01.jpg": "-21609868048832a306925623639046b76c44176f",
+  "/assets/posts/2023-Uni-Manchester/NVIDIA-linefollowers02.jpg": "-af17b4d1e68e62fd94020a3906e68a0c475f569a",
+  "/assets/posts/2023-korea-meetup/nvidia-jetson-korea-meetup.jpeg": "906c2e4c8f2d173e5cf23ea8e33bff330faf272f",
+  "/assets/posts/2023-korea-meetup/nvidia-lunar-year.jpeg": "9a3a51baabea439a17a51d4b5bb434eaeab2c704",
+  "/assets/posts/Automatica/Automatica.jpg": "ee51935b3cb9f6905400fb1bbdf3fe549d9e2540",
+  "/assets/posts/Awards/BSc/RaffaelloBonghi_BSc.jpg": "2f8f8183900718a810878a134b411e02cc238e33",
+  "/assets/posts/Awards/IIT/Intership_IIT.jpg": "-4decd991a73029bb808edc17676eaf74d5cb842a",
+  "/assets/posts/Awards/MSc/RaffaelloBonghi_MSc.jpg": "5c44f153af228fac643b71142d8d5af56b9bf044",
+  "/assets/posts/Awards/PhD/01_PhD.jpg": "-a9971ddcb6f464f7eaa8add3d639c6f886198d40",
+  "/assets/posts/Awards/PhD/02_PhD.jpg": "-a2361129defd9df94541b3f74757ec15ea7ec20b",
+  "/assets/posts/Awards/PhD/03_PhD.jpg": "-530f48c1e0130ae4ad8cc9d2e1ec268812a4ea7d",
+  "/assets/posts/Awards/PhD/04_PhD.jpg": "56ba56807139346c8f40cc67d17ca2bba31e719b",
+  "/assets/posts/Awards/PhD/PhD_France.jpg": "-9f132e467af3dfd1321375bacf5fa507aeeb617b",
+  "/assets/posts/Awards/excellent-graduated-sapienza.jpg": "-713afed7e91140ffaf1136a926d3b02768e5b845",
+  "/assets/posts/Awards/nvidia-jetson-champ.png": "cd37e5ba5eb2f783dca244a132f2b1d75fb566bd",
+  "/assets/posts/CDTI2019/CDTI-Interview.jpg": "096dda071ce3bdc583436fed3db2e4a59f35177e",
+  "/assets/posts/CDTI2019/Raffaello-02.jpg": "7d23fb13f08625de045bc5c5202eebcc99d4ba3c",
+  "/assets/posts/CDTI2019/Raffaello.jpg": "-a4f55af1ea8591a5b89eadf43aace88a1178ab42",
+  "/assets/posts/EdgeImpulse/Nanosaur-EI-Social.png": "ca6d8e33a3576120df98b1281e92ee31cc504312",
+  "/assets/posts/GTC2015/GTC2015.jpg": "4b0f1f8da22c1966729abf13dc7855a9e1a9effa",
+  "/assets/posts/GTC2016/intelligent-oven.jpg": "abd360805f65ee3e4e38d4eddce67109c85101cc",
+  "/assets/posts/GTC2016/keynote2016.jpg": "f8d60e8492d47cab4558949a6c8d6eeb2b607c2f",
+  "/assets/posts/GTC2016/myzharbot-panther-02.jpg": "14d6cf95c38f5101cddbcd69e36d188dc1294531",
+  "/assets/posts/GTC2016/myzharbot-panther.jpg": "a9cd91df3d921e655ef44375e09c1d625eff36c6",
+  "/assets/posts/GTC2016/nvidia-booth.jpg": "025479be672430c09618ac428ac3cc362801a6bf",
+  "/assets/posts/GTC2016/panther-candy.jpg": "1db614c2de52732bf9e9adc4f4549805cc8c1358",
+  "/assets/posts/GTC2021/raffaello-bonghi.jpg": "c3a43fc5044aed7c771fc6667c0f23c42fa0d829",
+  "/assets/posts/GTC2022/raffaelloGTC2022Online.jpg": "ffb5dcff511043c70b4d6e112e09ef239f7925fe",
+  "/assets/posts/GTC2023/GTC23-Talk.png": "bf258e2db3a2e3090a2530eae752170c1f76ccfb",
+  "/assets/posts/GTC2023/nvidia-gtc23.png": "230510ceb3703d1ebbe54141c740975873bb6375",
+  "/assets/posts/GTCEU2016/NVIDIA-email.png": "c35f671261e293bffd1848bf98f6f4ae81eaaa8c",
+  "/assets/posts/GTCEU2016/Panther-poster-preview.jpg": "c2c1139411b2e60866b69ad00ada7630aebfcd21",
+  "/assets/posts/GTCEU2016/Panther-poster.jpg": "bc2faad019858dbb2d39631a1ac7ba0c22a888cd",
+  "/assets/posts/GTCEU2016/panther.jpg": "-1dc4696ab7713ef758d1501d2431cda860a218dd",
+  "/assets/posts/GTCEU2017/RobotAugmentedReality.png": "263d9837ff873baad73847bc64ba5f12277c7b4b",
+  "/assets/posts/GTCEU2017/augmented-reality.jpg": "25b5984ebe49d2c2c5a820ea232cdf8cdc06fdee",
+  "/assets/posts/IEEE/raffaello-ieee.jpg": "bc2c7e4b21712bfa1ffacab901522e6002f6dd57",
+  "/assets/posts/IIBA2021/IIBA-digital-automation.jpeg": "f34f7e7060a4b15718f7f131186d0ee0ebbdcbed",
+  "/assets/posts/ItalianEmbedded.png": "92cffa433024a05d3e3248156ec24b6619c730c3",
+  "/assets/posts/MFR/2015/Dude-Fun.jpg": "cb8b0d11a1453a744d2a7313aefb376309c091fc",
+  "/assets/posts/MFR/2015/Dude-tango.jpg": "bc790564ab1f2009636533b8c438c9c73d3a4df4",
+  "/assets/posts/MFR/2015/Raffaello.jpg": "dbb6f7e9c129601311127afc7d3cb24b08684c8e",
+  "/assets/posts/MFR/2015/Sapienza.jpg": "b620e776aa540e326a619b056e08ab44af990278",
+  "/assets/posts/MFR/2016/01-MFR2016.jpg": "672169ab24719d8c9b00805d9b84663c2832038f",
+  "/assets/posts/MFR/2016/02-MFR2016.jpg": "2c0c63dd42638b076e3e29fc9b91bc6d3c932426",
+  "/assets/posts/MFR/2016/03-MFR2016.jpg": "-f63a673eaabe5787c2857dbe63888847aea6414d",
+  "/assets/posts/MFR/2018/01-MFR2018.jpg": "-29acda7b30d2bf12c48fbec35c06b27109389d49",
+  "/assets/posts/MFR/2018/02-MFR2018.jpg": "-87557bf58478ea7cc7d84732e2727bb959525410",
+  "/assets/posts/MFR/2018/03-MFR2018.jpg": "-c438bc6514112978ce68f38bb398eab8f637e77c",
+  "/assets/posts/MFR/2018/04-MFR2018.jpg": "-774c48c0542acb5d656871a56727157a40b730be",
+  "/assets/posts/MFR/2019/01-MFR2019.jpg": "-b75e59d49f72d1d2caa1c69448a1993bf6f90933",
+  "/assets/posts/MFR/2019/02-MFR2019.jpg": "-7dc876c48ce175fe44630546c3c57a4b0c67e943",
+  "/assets/posts/MFR/2019/03-MFR2019.jpg": "-3a5db7b1a63bd6568330108100152d6306ef2573",
+  "/assets/posts/MFR/2020/nanosaur-OR.jpg": "58a535121e947b4097d98ffb6770ec32a93c88f2",
+  "/assets/posts/MFR/2021/01-MFR2021.jpg": "-3c097c7a2d7031a4e290da6685f4bae733d0eb51",
+  "/assets/posts/MFR/2021/02-MFR2021.jpg": "-2fb83012d9e49bef1ba79d510bf4e53e66f82f4f",
+  "/assets/posts/MFR/2021/03-MFR2021.jpg": "-bed08e7a05778c3403813f9df1952d8c6395440a",
+  "/assets/posts/MFR/2021/04-MFR2021.jpg": "-082c6c472124068c7bacdd5915d933259828aaf5",
+  "/assets/posts/MFR/2021/05-MFR2021.jpg": "-98ff4d44d45ad4fb46f26b2b1dc3eac47ee20b32",
+  "/assets/posts/MFR/2021/06-MFR2021.jpg": "-8589833dc7d2033cfe57988f7bc3b537f7a9aa77",
+  "/assets/posts/MFR/2022/Jumper_pizzarobotics.jpg": "-e1bcae6e649dc1185ab7df44a987c22041936ccb",
+  "/assets/posts/MFR/2022/lg-mfr22-sito.png": "f974a4f566b942b03e3f33e77b3400175a26a763",
+  "/assets/posts/MFR/2022/pizza_robotics_banzi.jpg": "-52a869305afedb805138e243513646602630bf46",
+  "/assets/posts/MFR/2022/pizza_robotics_team.jpg": "62e081a54880922c811774d1cde9b852aa52573b",
+  "/assets/posts/MFR/2022/presenting_robots.jpg": "0ae27be65763f0fac86b32269e704a7a9df7c1f6",
+  "/assets/posts/MFR/2022/presenting_robots_linefollower.jpg": "eec4a7a76982467d76497cc8ffdc20edc3655a3c",
+  "/assets/posts/MFR/2022/robotics_teaching.jpg": "7546962d7cce79acf80f8167b9bd24ebbfa78caa",
+  "/assets/posts/MFR/2023/makerFaireRome2023.jpg": "e87d98db973fa288137d45ef0155d91c9b969184",
+  "/assets/posts/MFR/2023/nanosaur_and_new_nanosaur.jpg": "8c58c850eecc0f5bba0710aca7e662c624932f5f",
+  "/assets/posts/MFR/2023/nanosaur_booth_pizzarobotics.jpg": "f017c9b26c0c2b69a2258bf4f12a628268f92b3d",
+  "/assets/posts/MFR/MF-Learn.jpg": "490c145cd4219db142686573594a8d4517ceec00",
+  "/assets/posts/MFR/MakerFaire.png": "194242eacf120fda68ff8c5fddec1f809bdb4da9",
+  "/assets/posts/MFR/makerfairerome2014.jpg": "744a41d687613595d2d1920d1f3bfb28461723ec",
+  "/assets/posts/MFT2016/MFT2016.jpg": "8decd624fc9e28defdaa4a163f3a747a09090c52",
+  "/assets/posts/MFT2016/booth-nvidia-02.jpg": "8ef837e2b805e6dcd4861056ecf1fc28536a4adb",
+  "/assets/posts/MFT2016/booth-nvidia-03.jpg": "63f0be93ba3940c890c7ed7b277c93fe824e416a",
+  "/assets/posts/MFT2016/booth-nvidia.jpg": "1c157fa77e79948f8336bac49dfb111b40d3010c",
+  "/assets/posts/MFT2016/panther-dude-booth.jpg": "f45d8b19d0a567cc55c986d948ca9a797af8b258",
+  "/assets/posts/MFT2016/panther-dude.jpg": "9ff0b35b14a461297f4b9a7ef17c3d1c02e4363d",
+  "/assets/posts/MFT2016/raffaello.jpg": "97b8a7f40fb6e3f3b2b7daa4b863948c51420434",
+  "/assets/posts/MFT2016/robot.jpg": "5bf3c62ad6446fd18a859984e50387e668ea8d99",
+  "/assets/posts/ML-meetup/ml-raffaello.jpeg": "11bca1521ac116871b3f3091e751b8ba2e6db371",
+  "/assets/posts/NVIDIA/2507994-enterprise-social-inception-robotics-webinar-fb-ig-2048x2048-opt-2.jpg": "627daa1fe5aa8f27acd1b78646e0de42071b850f",
+  "/assets/posts/NVIDIA/Isaac-Sim-Workstation-Benchmark.png": "ad2f5e7a8ccbc52a68006aff2b113728642794cd",
+  "/assets/posts/NVIDIA/OfficeHours.jpeg": "-4b60a0d2bd7365de38ea9194425e389191e33c0d",
+  "/assets/posts/NVIDIA/isaac-robotics-clearpath-husky-robot.jpg": "77a6f00811fa9fe157eed56d2d8f4029036f92fe",
+  "/assets/posts/NVIDIA/isaac_demo.gif": "a1d831903d95accc709be0f216553b3a51d3bb7e",
+  "/assets/posts/PC-assembly/01-PC-case.jpg": "fe06ba1b0a58996e6130d2db68fee551b3d64a33",
+  "/assets/posts/PC-assembly/02-PC-case.jpg": "1b8c1d7dda5a44e510f7875a87d60bfc06c56059",
+  "/assets/posts/PC-assembly/03-PC-case.jpg": "cb659a945a47645fccc1eab1827880e91e8ccde7",
+  "/assets/posts/PC-assembly/04-PC-case.jpg": "a2cfdc0976a6a6aaa6bdeb23dc30a7fe36d0e764",
+  "/assets/posts/PC-assembly/05-PC-case.jpg": "e64f5cacc3a730566abb72244d5466dc4d4cab34",
+  "/assets/posts/PC-assembly/06-PC-case.jpg": "21001d6d62dcc2c7b36e0619e440eaa1d773da81",
+  "/assets/posts/PC-assembly/07-PC-case.jpg": "ef6808020a41102243320e93922ce28b9729e28b",
+  "/assets/posts/PC-assembly/CPU-comparison.jpg": "08355d4b705b4dad0235cd7aab4a1f3ababfddc7",
+  "/assets/posts/PC-assembly/Mother-board.jpg": "1931fb0eadccdb6a344ec76ba263bb7e39255087",
+  "/assets/posts/PC-assembly/NVIDIA-GPU-card.jpg": "5f3471479379d0300be8725c6cad66f6c307b66e",
+  "/assets/posts/PC-assembly/components.jpg": "3c96eb437b55a19ae9d08ca6fba770697f95be29",
+  "/assets/posts/ROSCon2015/02-ROScon2015-nvidia.jpg": "5619e21c92f1cfd9c8e21ab222e5802c4378f352",
+  "/assets/posts/ROSCon2015/02-ROScon2015.jpg": "a924355142a0ded15f7c7dab494fc887137aaac6",
+  "/assets/posts/ROSCon2015/ROScon2015-nvidia.jpg": "3d5096fed6d41e8a11426ee7cc4e1e84221b32fb",
+  "/assets/posts/ROSCon2015/ROScon2015.jpg": "b99af36403af9b52da9558036a7be176db7a8ff6",
+  "/assets/posts/ROSDevDay/boards.jpg": "-dfae1c6bc251cf43b2b0890248265a5e15c43891",
+  "/assets/posts/ROSDevDay/jupiter.png": "9bcfe25803f446c368924c14bbeca80be0e8c00d",
+  "/assets/posts/ROSDevDay/raffaello.jpg": "1bb80bc91fdd39d72e4ace9123aebcf0c9b549a1",
+  "/assets/posts/ROSDevDay2022/ROS-developer-day2022.jpg": "c7979c9ef3f08a2d02579488b6a879f236202abf",
+  "/assets/posts/fareelettronica/FE-200406.png": "4a5dce206938d920f67be5b50c2256254d7e25e6",
+  "/assets/posts/fareelettronica/FE-200414.png": "38b2b45e97f8239dc8fe9cb129e3c799b1a8d52e",
+  "/assets/posts/fareelettronica/FE-200804.png": "a49b0d5c6967423d2e3eddd4f5d92ea546f7496b",
+  "/assets/posts/finalist-ros-developer-2022.jpg": "d4470ed5caf06b682cf47c35bf61c7814363f2ed",
+  "/assets/posts/nanosaur-deep-dive.png": "c84f4c83dca5b1da5f2b31c73f43a1c820d15672",
+  "/assets/posts/nanosaur-finalist-2022.jpg": "19c1b88dba5c4fab82bfa71a69d81f39a4393651",
+  "/assets/posts/nanosaur-isaac-ros.png": "3c498c89c08e3dee333c97dc3e6fa162edf4b69b",
+  "/assets/posts/nanosaur-localization.png": "23a3990e2ce3ddd5ef03cddd3f70f790043d1828",
+  "/assets/posts/nome-robot/IG-11.jpg": "eebf6f721e79787adabbeb52379d447eb2cf4a69",
+  "/assets/posts/nome-robot/Io_Robot.png": "07fdee2acdc117c9cb3f8978aa50d13fbe08c9cb",
+  "/assets/posts/nome-robot/Johnny_5.jpg": "-36f74fc597eba15301b6decfff42cf672972521c",
+  "/assets/posts/nome-robot/Marvel_Ultron.jpg": "038285f8444502496f40233ac02957503564a052",
+  "/assets/posts/nome-robot/Marvel_Vision.jpg": "4e5fe376117a053d8a5d6e78dc506eaa8d3aeb78",
+  "/assets/posts/nome-robot/Star-Trek-Logo.png": "bca8099643a14391851feec957d4b6f5a6c5e436",
+  "/assets/posts/nome-robot/Star_Wars_Logo.png": "284346005515a04c51f283e8038c8bdeef85cdf5",
+  "/assets/posts/nome-robot/bymax.jpg": "0a798b1a6a7d5e6e34629358bf21b929402e2593",
+  "/assets/posts/nome-robot/jarvis.jpg": "f40516b4a82b7574dcdd3a72b14dbdb6d7c8fdd7",
+  "/assets/posts/nome-robot/r2d2-and-c3po-star-wars.jpg": "b84de08e71f3aa03ef7290a545e7cb3d4cc8e0c5",
+  "/assets/posts/nome-robot/star-trek-picard-data-brent-spiner.jpg": "f332f43932789d1dfcbfdac2d4530a68dddd3ecd",
+  "/assets/posts/nome-robot/star-wars-droid.jpg": "579ea1b722a3c2ba9af462527fea025a1b261a68",
+  "/assets/posts/nome-robot/wall-e-eve.jpg": "2ca8a8af770ceb30db4679233c3b76d2cb0e1e4a",
+  "/assets/posts/robobusiness2015/01-people.jpg": "d98cec497d92167fcac5c2ceae1b27d089f20894",
+  "/assets/posts/robobusiness2015/02-people.jpg": "fa77343282b7a078a610e7441f9a6439e53d8a64",
+  "/assets/posts/robobusiness2015/02-raffaello.jpg": "33a37cfe871f80816be91ab89f5d534c25d2827f",
+  "/assets/posts/robobusiness2015/02-robobusiness.jpg": "3bedab017632511a1275528c319bfa7028c9a417",
+  "/assets/posts/robobusiness2015/03-people.jpg": "a285c19e886836d7d67c37e5b3bf7e2bfef3b7ae",
+  "/assets/posts/robobusiness2015/raffaello.jpg": "ca48bf7c97ee45ca8d17e015c0e93882671e5152",
+  "/assets/posts/robobusiness2015/robobusiness2015.png": "53128257c1530623ddde4b2963e8a8c716815276",
+  "/assets/posts/webinars/IsaaacSIM-webinar1-16x9.png": "a89d9c8f6b2f535341e397e18d8e71d50e97474f",
+  "/assets/posts/webinars/Isaac400x300_AncxE.jpeg": "268d7a3c709c1e4fc7439cc0d399e41f9679df00",
+  "/assets/posts/webinars/IsaacRoboticsPromoPackIsaacROSWebinarDevOpsTopic.jpg": "ebba7e2ec035377d6838b2fc9e778da1d50231eb",
+  "/assets/posts/webinars/isaacroswebinar.jpg": "1de0e6a9800afe459cba61b916bfcc5d1723da5e",
+  "/assets/project/AGXxavierAdapters/XavierComplete.gif": "9ad2c4a9338cf03505841f7586f3ec10fa0946ce",
+  "/assets/project/AGXxavierAdapters/preview_Covers.jpg": "08c142a85c8b4cf6d4b527958b0721fad1409f69",
+  "/assets/project/Anycubic-Brush-holder/brush-holder.jpg": "f73eb3ecadd193d7720283579f65d5dd7d92afc1",
+  "/assets/project/Insta360-stick-wrist-support/01-insta360-stick-wrist-parts.jpg": "9966897131e5b12b53b98da711a63464003999f5",
+  "/assets/project/Insta360-stick-wrist-support/02-insta360-stick-wrist-screw.jpg": "f6a87a230dd28b54518990cfc51d10eca047a3e6",
+  "/assets/project/Insta360-stick-wrist-support/03-insta360-stick-wrist-screw-cap.jpg": "d2a6442eb5de6bcdcf2fe8766835993d56bb029d",
+  "/assets/project/Insta360-stick-wrist-support/04-insta360-stick-wrist-lock.jpg": "3d675f24ad5b290befe82fae8a317c9b751858c3",
+  "/assets/project/Insta360-stick-wrist-support/05-insta360-stick-wrist-glue.jpg": "fbe420e97e33c665a8c827b0cdec7bfdbfdc87cc",
+  "/assets/project/Insta360-stick-wrist-support/06-insta360-stick-wrist-assembled.jpg": "708fbf7e8e77b544d1bedcbd6daaf45f0aa30627",
+  "/assets/project/Insta360-stick-wrist-support/07-insta360-stick-wrist-on-stick.jpg": "12dd3426b98d459d331a575b87bece5b052c441a",
+  "/assets/project/SimpleAGX/SupportAGXXavier.jpg": "5b4607cbca455bcbfb136cdad8964c56df02c363",
+  "/assets/project/SimpleAGX/SupportAGXcomplete.jpg": "2761b07022d7f4c1f8f589c96069ee0943d5bf80",
+  "/assets/project/ZED-LIDAR/ZED-LIDAR-cad.jpeg": "e2fbb4aa7be153771d9bdea34267b4fd27c76022",
+  "/assets/project/ZED-LIDAR/ZED-LIDAR-panther.jpg": "53377373fa8eb94dc3d4d931959bcb19779397f5",
+  "/assets/project/h-bridge/H-Bridge-Front.jpg": "bcd126fb40fc2afded6ca0d1a17ea009ce1dbb9c",
+  "/assets/project/h-bridge/H-Bridge2.jpg": "7ada775e997f578539975d319e4842df3a56bcfb",
+  "/assets/project/h-bridge/HbridgeFiltrato.jpg": "8fd09be9bb2894721212e48f57a19433719a65a7",
+  "/assets/project/h-bridge/HbridgeNonfiltrato1.jpg": "6e6e072aab9d6b7c3cf972a97b321fe10e87fe3e",
+  "/assets/project/h-bridge/Ponte1.jpg": "ba34209439c9c9603115e84a55c21d3be8b38cf8",
+  "/assets/project/h-bridge/testHbridge.jpg": "159c74e8436180cd3e8ce6301892409556637bfd",
+  "/assets/project/hook-kitchen/hook-kitchen.jpg": "5a283ee09e941d45cf348272a993ab3337630fdd",
+  "/assets/project/hook-kitchen/hook-mounted.jpg": "06880343187cf2738e4cf9a4414c3d8500313030",
+  "/assets/project/hook-kitchen/hook-print.png": "e98f9850243b7ea7d25406812158ba2a40a4459f",
+  "/assets/project/hook-kitchen/hook-printed.jpg": "228aac498def46704c3821b87cb088ce9c6c6b1d",
+  "/assets/project/jetson-easy/jeson-easy.jpg": "80e4dfcea11dd7f3702e6b1575344c88feb56516",
+  "/assets/project/jetson-easy/jetson-easy_header.png": "110b727f3acdbfec5e132b1e833b44fa8fc4eff6",
+  "/assets/project/jetson-stats/01-jtop.gif": "39d8257e83122b443e03755b061f3494e9a48683",
+  "/assets/project/jetson-stats/02-jtop.gif": "48a5415614331fa0d1c81b3715d061e786ec83c4",
+  "/assets/project/jetson-stats/03-jtop.gif": "8a7751db92b198bab1c29798567fa1b424836e99",
+  "/assets/project/jetson-stats/04-jtop.gif": "20e067be38f388c278972941fd13cba9f6b0ae47",
+  "/assets/project/jetson-stats/05-jtop.gif": "8c90e907901b8129ab4d91abdbf6e531ed4e69fb",
+  "/assets/project/jetson-stats/jtop.png": "e66f69cdc5b1293d2c8319d70477e8d9c13379fa",
+  "/assets/project/jetson-stats/jtop_header.png": "173637d739d5f8bdcad0b43edc63b68e4b241b7c",
+  "/assets/project/makerbeans/makerbeans.png": "5407ea708d1b098b8699f4ff54846d6e82fec51b",
+  "/assets/project/motion-control/Motion-Control-Top.jpg": "-f27bf66b8a26581415b0992bd0f335a0e36c725d",
+  "/assets/project/motion-control/MotionControlCompleta.jpg": "b76597de76b678dfc82545ce9ce7cd7db4f38380",
+  "/assets/project/motion-control/MotionControlParticolare.jpg": "a4edfa2817a0fd334ec2792ff013e185e7a15be0",
+  "/assets/project/motion-control/architetturadspic.jpg": "160c786b489153119a32c1883d6f61ba776e2ced",
+  "/assets/project/navigation-board/navigation-board-top.jpg": "-6356e0a2b983e9b6b6c87352fa4196b263ff0c19",
+  "/assets/project/navigation-board/navigationboard_0.jpg": "ab6b123a1427532d67bb15e568ef3c3944339244",
+  "/assets/project/navigation-board/sensori.jpg": "ac5ede17f47b95daa44c3d21a04b45c1dae99afc",
+  "/assets/project/regboard/Regboard-lisa0008.jpg": "25c3b1be708e8223c1e2b5bb5cad7f6c792e0e73",
+  "/assets/project/regboard/Regboardlisa0010.jpg": "1f36b9270d5dbc02f644462b6b93bc9c541a402c",
+  "/assets/project/regboard/bancoregboard.jpg": "ce3dbb0598221299d945547b00e9c859452c6447",
+  "/assets/project/regboard/regboard2_0.jpg": "6162283da7292b0cd6dfac854386162fe460844a",
+  "/assets/project/regboard/regboard3.jpg": "edacf0be5578101bb715252743a2651c458e16dc",
+  "/assets/project/ros_augmented_reality/web-interface.png": "622695f756c91c2a961136d812725691547912c1",
+  "/assets/project/ros_maestro/maestro_pololu.jpg": "aac05a8c50a959a313025037cba4ce937aa17d12",
+  "/assets/project/ros_orchestrator/ros_orchestrator.png": "312d4b2a3c4c78480712edbc7d150a3b4ecdb0bf",
+  "/assets/project/ros_webconsole/ros-WebConsole.png": "74fe74b9c47aaf88499076e2e55ff573b93b516e",
+  "/assets/project/unav/RoboController.png": "81b25d7035c632be003f77b5cc5dadaf8ca61a20",
+  "/assets/project/unav/dsNav33.png": "c6f370bd426f4a4ec07cb0678325ca79412600e9",
+  "/assets/project/unav/unav-componenti.jpg": "f569a1dbc44a58ceebde6eabb81eca76d4fa36ed",
+  "/assets/project/unav/unav-history.png": "a0e563e0e9b746553903b263e3c4baa18702b1b4",
+  "/assets/project/unav/unavConnection.jpg": "c046056cf86fc5d0f5b4ed1bfbead88d515e9045",
+  "/assets/project/unav/unav_small.png": "a39d061a30c143a9de31269b0a97dcbe349e29e8",
+  "/assets/project/xbeeboard/ModuloXbee-rendering.png": "176ee5ac0f6b19ab03e0f1e6313246449d09f225",
+  "/assets/project/xbeeboard/XBee.jpg": "7d556f1f240f985aebc6fe008ffe1cdce7d332db",
+  "/assets/project/xbeeboard/strutturaxbee.jpg": "3219a2258c9b9bd5e81521bf274471de223c354d",
+  "/assets/project/zed-stand/zed-camera.jpg": "99b6ad0036f7700c41fdaa6b76e879c50ab71518",
+  "/assets/project/zed-stand/zed-stand_1.jpeg": "46c1f3c036498a78c00ce8575ab64f648724dcbc",
+  "/assets/project/zed-stand/zed-stand_2.jpeg": "a511c032d8e91dfa601ffbebf3a2ff3691c5ef6b",
+  "/assets/project/zed-stand/zed-stand_3.jpeg": "931366471d0954869f5dd4abfd998c71b3375273",
+  "/assets/project/zed-stand/zed-stand_4.jpeg": "-b47523bbd5451bfc6f9e5d6bd3315df74b07bdd3",
+  "/assets/project/zed-stand/zed-stand_5.jpg": "d13299acb2594cf476852390c12dfb02c3133492",
+  "/assets/project/zed-stand/zed-stand_6.jpg": "d48f5635698543f1d6d910c28343cc656b6010c5",
+  "/assets/project/zed-stand/zed-stand_7.jpg": "ed4a750ccf8f1f43e377f60257f282f8b5efd840",
+  "/assets/project/zed-stand/zed-stand_layout.jpg": "fa340956831acfedc1bd1b563f140642152b773f",
+  "/assets/project/zed-stand/zed-stand_layout_2.jpg": "3c07261199863969869efb493517448684385ee6",
+  "/assets/project/zed-stand/zed-stand_printer_1.jpg": "e5e71522e03ade32359161a9148315dee5fdf18d",
+  "/assets/project/zed-stand/zed-stand_printer_2.jpg": "89dbf1279ace85aa4316db92873d092088dd763b",
+  "/assets/project/zed-stand/zed-stand_screw.jpeg": "83846b206ab5efd52d0e67d7a8ca43c8ecf5cfb5",
+  "/assets/project/zed-stand/zed-stand_screw_dimension.jpg": "2c9f2ae9e517bf48ca722ce32363d1b54f3aad77",
+  "/assets/review/GTC-Europe-2017/Detail-Map-panther.jpg": "af62afb67636ef2efbd506937982968680f7b966",
+  "/assets/review/GTC-Europe-2017/JetsonCar.jpg": "4ecf7b5947b8f21eed1988b91eb0b8765408d299",
+  "/assets/review/GTC-Europe-2017/Map-Panther.jpg": "87bfa6b5740205897619c008151bd10ad8aaaeff",
+  "/assets/review/GTC-Europe-2017/autonomous_machines.jpg": "6ed0dd763c737b80edcb52d01580ec3073813af9",
+  "/assets/review/GTC-Europe-2017/fusion.jpg": "04ae98e7cc7d571365c5b999feda3adddc637cf6",
+  "/assets/review/GTC-Europe-2017/future_computing.jpg": "46253c05468bb6450ccd01c76688394a4875ea5a",
+  "/assets/review/GTC-Europe-2017/holodeck.jpg": "8e84fb261242c3a4c0e4597d23fdbdda8a81b273",
+  "/assets/review/GTC-Europe-2017/holodeck2.jpg": "88444041bc309e0f8e8814a0151f8f02de7c64b4",
+  "/assets/review/GTC-Europe-2017/nvidia_booth.jpg": "230620413fd82c3a41031063050579dc0c76dd77",
+  "/assets/review/GTC-Europe-2017/nvidia_drive.jpg": "b1f2c6a49cd842bb4d17f1b6ced7a39c0448ae10",
+  "/assets/review/GTC-Europe-2017/nvidia_drive2.jpg": "7de6d086f2f6a8c74e806eec069bc48edde0dde7",
+  "/assets/review/GTC-Europe-2017/nvidia_drive_comparison.png": "188a59497eacd98faeb3176df37a2e813f3e7eec",
+  "/assets/review/GTC-Europe-2017/nvidia_drive_startups.jpg": "3377442ec4b717c6252768d45d2ec4387008a35a",
+  "/assets/review/GTC-Europe-2017/nvidia_driveless.jpg": "e5894481919c8e145592ab513de823978aa3c25f",
+  "/assets/review/GTC-Europe-2017/nvidia_gtc.jpg": "064278a7810d647c13f2a12c5b0109f547becb62",
+  "/assets/review/GTC-Europe-2017/nvidia_gtc_auto_car.jpg": "c222fca3c6364e734211d83ed960ca6984e75bba",
+  "/assets/review/GTC-Europe-2017/nvidia_gtc_car.jpg": "e7663032a43015a298df943d060da53fd39982f1",
+  "/assets/review/GTC-Europe-2017/nvidia_gtc_panther.jpg": "cd1456dc68eed448442ad2009ba9eb49c296cab7",
+  "/assets/review/GTC-Europe-2017/nvidia_gtc_poster.jpg": "25b5984ebe49d2c2c5a820ea232cdf8cdc06fdee",
+  "/assets/review/GTC-Europe-2017/nvidia_gtc_welcome.jpg": "847f6917992350fb1eb0c7107846906ec288f750",
+  "/assets/review/GTC-Europe-2017/nvidia_pegasus.jpg": "ebb4e1337c1bf84ef41eb85c961e13536befe932",
+  "/assets/review/GTC-Europe-2017/nvidia_xavier.jpg": "d4588e7d227355c825bfe5d6a1bacab35242e3c4",
+  "/assets/review/GTC-Europe-2017/tensorrt3.jpg": "5f7c46b0a36d1c34f7199ca8276dffbfe99560d9",
+  "/assets/review/GTC-Europe-2017/tensorrt_server.jpg": "65e699149219c65d839d426bd9d843acfb31bcb2",
+  "/assets/review/GTC-Europe-2017/tensorrt_server2.jpg": "73aed9bb4b3ff1b36be05c0985430084bafc708b",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/Bottom.png": "d3fd4e6f9fd4d77ecc120478d77760ff3f9631eb",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/ConnectorA.png": "bbca541ce00e92795d9298e17b8817acacbbde9a",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/ConnectorB.png": "ecf9c46f90029e738bf55139ade0616e9e290d83",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/DevelopmentKit.png": "b8d2b0bb6ddbe775385eec10dc4b558e2f2d5076",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/Industrial.png": "72de3a8eee511012478c319073123e02d9faac4f",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/JetsonXavier-Version.png": "a5cd36c50f5b88b7f789a475dd21b4ecf7b2b348",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/Xavier_Cropped.jpg": "b7fc6bdb1b131c30f7e863a3dd2199131e9a353a",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/xavier-structure.png": "0ab28e042b48819453b60c9a579e46e046cb6448",
+  "/assets/review/NVIDIA-jetson-AGX-xavier/xavier.png": "1478629e36f4762a22965710b1044a4cbbc871fa",
+  "/assets/review/NVIDIA-jetson-nano-2gb/Batuu.png": "61f58aecb4788d416b45d2661b00841f75acaa1d",
+  "/assets/review/NVIDIA-jetson-nano-2gb/ComparisonJetsonNano2Gb.png": "9df65669d4f6d196b010cb6ef7e007bc9b6fee26",
+  "/assets/review/NVIDIA-jetson-nano-2gb/DeepLearningInferencePerformance.png": "ee7ed6fdb7e2aaed8570125e5e055b608a8a56f4",
+  "/assets/review/NVIDIA-jetson-nano-2gb/JetsonAiCertification.png": "-521180902acc04916d89ed2bcccdc4183397b915",
+  "/assets/review/NVIDIA-jetson-nano-2gb/JetsonNanoCarriers.jpg": "-45038e04e7493d13a8941d5b9fcea7c27c33f14c",
+  "/assets/review/NVIDIA-jetson-nano-2gb/LXDE-JetsonNano2Gb.png": "5228893cccf6eb723d9a8a55e086c60511c60432",
+  "/assets/review/NVIDIA-jetson-nano-2gb/NVIDIA-Jetson-Nano-2GB-Dev-Kit3-edited.jpg": "8f0aa80cb2cd160489569a5d5640cc0b75428f39",
+  "/assets/review/NVIDIA-jetson-nano-2gb/NVIDIA-Jetson-Nano-2GB-Package2-edited.jpg": "8972a8c144f54513835b560513f429d161daef89",
+  "/assets/review/NVIDIA-jetson-nano-2gb/Nano2Gb.jpg": "e7a7a151cd9bdc5d954f426c420bbf4b17369b61",
+  "/assets/review/NVIDIA-jetson-nano-2gb/Porg.jpg": "274d0a82074d2276530588172ee1f5108c33d857",
+  "/assets/review/NVIDIA-jetson-nano-2gb/community-fever_control_lepton3.jpg": "13fa37bb0128ae2ec04556e7c7d614439d4ee827",
+  "/assets/review/NVIDIA-jetson-nano-2gb/community-sign_language.png": "fb885efb39d93e079d07498fc29cf87f311dd307",
+  "/assets/review/NVIDIA-jetson-nano-2gb/jtop.gif": "20e067be38f388c278972941fd13cba9f6b0ae47",
+  "/assets/review/NVIDIA-jetson-nano-2gb/realtime-pose-estimation.png": "5570ea2968d8fd574d78273a17c49f2c144cfd87",
+  "/assets/review/NVIDIA-jetson-nano/jetson-nano.jpg": "0b80069a8c0abbee9f5296229ec8c8b6219bc66a",
+  "/assets/review/NVIDIA-jetson-tx1/TX1_core_back.jpg": "55a325ff78c7d84113ef3a07120d27ec3d40baf1",
+  "/assets/review/NVIDIA-jetson-tx1/TX1_core_front.jpg": "ab4c1f417cf7ea93e774e9d28c000e9bf74c756c",
+  "/assets/review/NVIDIA-jetson-tx1/TX1_development_board.jpg": "9dcacaec7b495a68b7baa581db663c226dc8bbf9",
+  "/assets/review/NVIDIA-jetson-tx1/core_and_carrier_tx1.jpg": "5471ed5a5ff899f0dc7ab39a062da5a174fcf04e",
+  "/assets/review/NVIDIA-jetson-tx1/jetsonTX1.jpg": "83a09f1cd6c41fb939f60e7d596992e92c08be62",
+  "/assets/review/NVIDIA-jetson-tx2/GPIOExpansionHeader1.png": "4c8cbedc2c7e97c6713ad018462af4c339a9a98d",
+  "/assets/review/NVIDIA-jetson-tx2/GPIOExpansionHeader2.png": "c364b8fb754e2c0147a009eef58f42465b231b45",
+  "/assets/review/NVIDIA-jetson-tx2/JetsonTX2_overview.jpg": "1c13d419536b9085e5725579725ad7aaad009411",
+  "/assets/review/NVIDIA-jetson-tx2/NVIDIA_JetsonTX2_battery_module_WHT_2000pxWM.png": "d4a575c030f954774cc2b2b68edee8a8e91ce48c",
+  "/assets/review/NVIDIA-jetson-tx2/carrier_layout.jpg": "7e109a864fb5d3f9abd5d91d27ace39791d27b10",
+  "/assets/review/NVIDIA-jetson-tx2/comparison_power_supply.jpg": "f4c458df1798bdc7138f8f6106e0bfba2b30d2a0",
+  "/assets/review/NVIDIA-jetson-tx2/jetsonTX2.jpg": "0eea73a1968ae2ece735b414470578ac53ecaf9b",
+  "/assets/review/NVIDIA-jetson-xavier-nx/900px-Jetson_NX_Block_Diagram.png": "-2562a54599f814486a3324ca4835ac0c1a0e8dd3",
+  "/assets/review/NVIDIA-jetson-xavier-nx/CloudNativeScreenshot.png": "6eda11b2386b976c3452aaabef288a9af5a11d89",
+  "/assets/review/NVIDIA-jetson-xavier-nx/DeepLearningInferencePerformance.png": "-dd10dcce33fe660209b6f5d393d06f80c8586a35",
+  "/assets/review/NVIDIA-jetson-xavier-nx/Jakku.jpg": "-65299ad6ec5515fbb5dc00306b22b256995c3a08",
+  "/assets/review/NVIDIA-jetson-xavier-nx/Porg.jpg": "274d0a82074d2276530588172ee1f5108c33d857",
+  "/assets/review/NVIDIA-jetson-xavier-nx/XavierNX-botton.jpg": "e943590c839f5fda0376c95c4ff95ce60a094997",
+  "/assets/review/NVIDIA-jetson-xavier-nx/XavierNX-top.jpg": "264dfe8fe0da9184ee28608b6bcc03543b6af155",
+  "/assets/review/NVIDIA-jetson-xavier-nx/XavierNX_cloud_native.gif": "075d3a91387595ab12d6a77326d45e817da10be1",
+  "/assets/review/NVIDIA-jetson-xavier-nx/difference_packages.jpg": "9712fc3187204a6d702a5164056e89dca33d92bb",
+  "/assets/review/NVIDIA-jetson-xavier-nx/difference_packages_2.jpg": "3b3130651a2299f8e9cd60bfdfc1b77ae6bba437",
+  "/assets/review/NVIDIA-jetson-xavier-nx/docker_containers.png": "-465ee1997eda3526a6c07583f0b1c2aa9211e0bd",
+  "/assets/review/NVIDIA-jetson-xavier-nx/docker_images.png": "-ff1597dcc4cdff36d53540430c176afd8a36df59",
+  "/assets/review/NVIDIA-jetson-xavier-nx/inside_box.jpg": "98f10694aa8e3b73f0c473cb2b867d2985405f7e",
+  "/assets/review/NVIDIA-jetson-xavier-nx/jetson-nano-jetson-xaviernx.jpg": "355ada662cb0f04e68400ec9499121ad48e3d6af",
+  "/assets/review/NVIDIA-jetson-xavier-nx/jetson-xaviernx-mem.png": "466bb24eb42707419da879dc406801bab393f002",
+  "/assets/review/NVIDIA-jetson-xavier-nx/jtop-info-xaviernx.png": "bd9992a9aa8d456b645c3619387630b5d0806630",
+  "/assets/review/NVIDIA-jetson-xavier-nx/jtop-xaviernx.png": "5f5ff4c38c5bf6292d09ce3d8414ebcb519e3ef8",
+  "/assets/review/NVIDIA-jetson-xavier-nx/xavierNX.jpg": "778897ea3f65318734a3a111e12616d8992a2f9d",
+  "/assets/review/NVIDIA-jetson-xavier-nx/xaviernx-box.jpg": "ed23c95e4e7bbf7a1860138a3694ff3b0ddc20d1",
+  "/assets/review/NVIDIA-jetson-xavier-nx/xaviernx-shop.png": "-7efe7aa0729a64597128d63f0b0ce54793d5f0e2",
+  "/assets/review/ecam31_TX2/e-CAM-unboxing.jpg": "da2869b2992ef90d9584fcec3f4779074711138e",
+  "/assets/review/ecam31_TX2/e-CAM31-Sensor.png": "-bcc5ba378428de793489eca75b55dc1b634edc01",
+  "/assets/review/ecam31_TX2/e-CAM31-adapterA.png": "bce71a17181da1d05027bc43fe9cc3279f066e93",
+  "/assets/review/ecam31_TX2/e-CAM31-adapterB.png": "f258864b0ce04ef885ece6918c1d7fe3ca693a4d",
+  "/assets/review/ecam31_TX2/e-CAM31_module.jpg": "febf8605ebd0d162881be198da8d9d9384507ef0",
+  "/assets/review/ecam31_TX2/ecam31_TX2.gif": "5df90b77dd0c767f51cea66bfafed2f1f4927390",
+  "/assets/review/ecam31_TX2/econsystem-300x83.jpg": "48e404efca09b897e890bf56b605503dfd9d6a2c",
+  "/assets/review/ecam31_TX2/init3mp.png": "196d4b4ad6655250b55f995e2217cd2b52827b08",
+  "/assets/review/ecam31_TX2/screenshot_JetsonTX2_camera.png": "e0a37603337af9dc990d51ee01f1d608f4d875fb",
+  "/assets/review/jetson-nano-e-cam30_CUNANO.png": "f7677f223b2a679465681298011bc0df312ca41b",
+  "/assets/review/jetson-nano-first-boot.png": "62e47c527455d5a12b4b1a5e0c975a1a93b5d000",
+  "/assets/review/jetson-nano-zed.png": "33fd2c800e0c855e46cbfc987f6e72b9e95b880a",
+  "/assets/review/reComputerJ1020/Jetsonh01carriedboard-bottom.jpg": "0e90d0b1975f02f482701d84bbb87b7de7997f8e",
+  "/assets/review/reComputerJ1020/Jetsonh01carriedboard-top.jpg": "f55fa62a1717964770dc68ee32725da7529831d3",
+  "/assets/review/reComputerJ1020/NVIDIAJetson-Nano-seeedstudio-carrier-SSD.jpg": "3afd98eb11d8d9629c08b24b40a831010e788c44",
+  "/assets/review/reComputerJ1020/NVIDIAJetson-Nano-seeedstudio-carrier-down.jpg": "592db6b5060dfa13e20524bd3542052931ba9b3b",
+  "/assets/review/reComputerJ1020/NVIDIAJetson-Nano-seeedstudio-carrier-top.jpg": "8f80878aebb706fd510685ea6704449da207cf14",
+  "/assets/review/reComputerJ1020/NVIDIAJetson-Nano-seeedstudio-carrier.jpg": "8195ee1a8471d3dc0f0d24bc0ac96751e896d02d",
+  "/assets/review/reComputerJ1020/SDKmanager-JetsonNano.jpg": "925df1f821507ac82249f5a06e1e6785a4a0b530",
+  "/assets/review/reComputerJ1020/TypeSSDcard.jpg": "e978424982f17646ff7d1a2c2023f578375a08ff",
+  "/assets/review/reComputerJ1020/installSSD.png": "730f8a11bcbe15c6d420fe9c655eaa3a0fc2fa75",
+  "/assets/review/reComputerJ1020/reComputer-case-A.jpg": "825a02b24a68f3dbb908c20d0ea18fc4c43fce1f",
+  "/assets/review/reComputerJ1020/reComputer-case-B.jpg": "9a6773f8db31f65a81b9156c5a6c4f4019dda845",
+  "/assets/review/reComputerJ1020/seeedStudio-reComputer-box-inside.jpg": "86f347124b3b474a3dbe797810f594f94aef33ab",
+  "/assets/review/reComputerJ1020/seeedStudio-reComputer-box.jpg": "93941704990409f3bd209c4826311dcf2cbb4037",
+  "/assets/review/reComputerJ1020/seeedstudio-12vpower-adapter.jpg": "0e42230c50a1b5e2bc53c74ef955494254892e34",
+  "/assets/review/reComputerJ1020/seeedstudio-open-button.jpg": "311967148485a915333a00e230ad210a86a98021",
+  "/assets/review/reComputerJ1020/seeedstudio-reComputerJ1020-open.jpg": "452153ce1eac003157b804064f338a2c0e9f1dd8",
+  "/assets/review/reComputerJ1020/seeedstudio-reComputerJ1020.jpg": "d8e3447743e5c8c053eb5fafeba406ea160e1dad",
+  "/assets/review/reComputerJ1020/ssd-card-install.jpg": "ffc3cb7875b5acbb5145fcf8c5f77ff011db3800",
+  "/assets/review/reComputerJ1020/ssd-format.png": "37b954fe74f023df509b297b1c852ee22464096f",
+  "/assets/review/unboxing-xavier-nx.png": "bc54595c930dc3a214b36f526b7903fb3892314f",
+  "/assets/robot/ARVI/ARVI-ISO.png": "f81defc92acfa2a40b8e0a851a7ccd5c1f941cea",
+  "/assets/robot/ARVI/ARVI-Top-dimension.png": "c22f443fb495e82f2127518defa782655e3cfd8b",
+  "/assets/robot/ARVI/ARVI-front-dimension.png": "7c4104c4c23d3ea093ece2a1fe3c146f4187ffa8",
+  "/assets/robot/ARVI/ARVI-spring-track.png": "4bc4f8563b57244525b6ecb7316d1cbc0376b1a3",
+  "/assets/robot/ARVI/ARVI-tube.png": "29e4329e441f7afb2e2ceb1e7060df765378e122",
+  "/assets/robot/ARVI/ARVI05-top.png": "426dc4bf2f65f452ef3179fd00c545b3b0e599cb",
+  "/assets/robot/ARVI/ARVI1-top.jpg": "1516924a8b9a32b216df0eeadd8722c8ac414e2a",
+  "/assets/robot/ARVI/ARVI2-top.png": "4d2b9018c89a6c9fda5ad9bdb7bd83e7a0531a66",
+  "/assets/robot/ARVI/CameraTile.jpg": "0b1cd4906b6a9c03cef246e256c2b09748326d3b",
+  "/assets/robot/ARVI/FTU-Gate.JPG": "9e5d2c938d4a02e117f1657e060af3e6849e806b",
+  "/assets/robot/ARVI/FTU-Size1.png": "cc52c09932bc474b4011ea154890e6a6b8196a63",
+  "/assets/robot/ARVI/FTU-Size2.png": "ff9bdfb7b7a973a5274a3b7f32d80c33ba3482b1",
+  "/assets/robot/ARVI/FTU-Tile.jpg": "0937d0248dc7f61b734645b8b4bb8a45f502aaa4",
+  "/assets/robot/ARVI/FTU-Tiles.jpg": "86f55e0970b5e957726d84db1db23aec5fc6d2c8",
+  "/assets/robot/ARVI/FTU-Tokamak-section.jpg": "-f8808e984f15fbf12ce9a2246a80298028f30f9b",
+  "/assets/robot/ARVI/FTU-tokamak.jpg": "-30ae30d20f01a340c8bc1f6f23c11e751ef49953",
+  "/assets/robot/ARVI/HS422.jpg": "569873ff50f32e5d17d3061da831a1c4860d7b27",
+  "/assets/robot/ARVI/TileLoad.JPG": "ee81e91714b41354799bdb8c0d4261452d26830b",
+  "/assets/robot/ARVI/arvi-tile.jpeg": "977a4fd95201ffc140f53c31b18fb7d8aced892d",
+  "/assets/robot/ARVI/camera.jpg": "-4dcbf432faa8efb28696e39bd419a333a4fdc9e2",
+  "/assets/robot/ARVI/cameraDet.jpg": "ae120ff56b7df16924ba7d21e130c0280e6f433b",
+  "/assets/robot/ARVI/mini_maestro.jpg": "-321211c4f7a8d89769386218ccf3ef8f1d038819",
+  "/assets/robot/ARVI/motor_driver.jpg": "fa02942a14b6357192f5b9a71048a5570d398c3a",
+  "/assets/robot/ARVI/motors.png": "babe889e572819d26334bd9a9403830658417d3a",
+  "/assets/robot/ARVI/piston.JPG": "21e9a97bec5b3ebab62e8a88cebc8237b417dc3d",
+  "/assets/robot/ARVI/power_supply.jpg": "b9d7cd6868465bfe616431fbd1dbcd4a8c2db48b",
+  "/assets/robot/ARVI/spring-a.png": "05be74737f782c9044d20cce9d2439c5ce248b8e",
+  "/assets/robot/ARVI/spring-compressed.png": "a01d26685067172411ce27cb97cef503e237e99e",
+  "/assets/robot/NX-01/NX-01-Versione-1.2-2.jpg": "4d76aa99147e18c01abd9fb76bdb75eff3ac9829",
+  "/assets/robot/NX-01/NX-01-Versione-1.2.jpg": "8814152f1d383ab2c1fe6af3d0815bb4163b3c93",
+  "/assets/robot/NX-01/NX-01-Versione-1.jpg": "61ae31ed8ef5615cb17ef2522f225091d0d48d69",
+  "/assets/robot/NX-01/NX-01-Versione-2.jpg": "00a3a3e38fda4fe61775088ca614b544c66ce9c7",
+  "/assets/robot/NX-01/NX-01-Versione2.jpg": "781ca06ddb483923a935933c808fcea34f08a7df",
+  "/assets/robot/NX-01/NX-01-breadboard.jpg": "-e28ee3f1cde4536f71e08e2712e5f3d65e91d76d",
+  "/assets/robot/NX-01/NX-01-neve.jpg": "eb19d2f516288c49fa0198877c0553373293b4a1",
+  "/assets/robot/NX-01/NX-01-pc.jpg": "8c2bd45773ea86d065e940d371c51a2981b0980e",
+  "/assets/robot/NX-01/NX-01-saldatore.jpg": "72b5baa90bc8d624c9723efaf2c2490aeb5f13c9",
+  "/assets/robot/NX-01/NX-01.jpg": "09a8e43dbaa46dcc0298d96ca0303a48a7db6961",
+  "/assets/robot/NX-01/NX-01_first.jpg": "0be5d249155e64640c1821ce2866a9ff757c25e3",
+  "/assets/robot/NX-01/NX01-linefollower.jpg": "33b4ac7bc73bd7c922e6a70e7128a6e474e8c269",
+  "/assets/robot/NX-01/premi/2004Cardano2.jpg": "9087918ed567c0f7d10bf2876e7afc078f515320",
+  "/assets/robot/NX-01/premi/2004Neumann2.jpg": "907e910b6d5757f66ebdb9e3cc494acaaded6235",
+  "/assets/robot/NX-01/premi/2004Pacinotti1.jpg": "3bc82ea04dfe9f644bb377856663cbe88262366b",
+  "/assets/robot/NX-01/premi/2005Cardano1.jpg": "4a8e0546b9e9b9725e539c887b740656ed824e08",
+  "/assets/robot/NX-01/premi/2005Pisa1.jpg": "68ecccaf02ccadc52f369767ac32589dc3a3eded",
+  "/assets/robot/NX-01/premi/LogoCategoria.jpg": "8c4d2e057011dd1b3f0fd65ed7c2222ab617cfc5",
+  "/assets/robot/blue-devil/BlueDevil.jpg": "7545427b5226d6a9d63252f1cb27f87d60080fc0",
+  "/assets/robot/blue-devil/Sumovore.jpg": "32497080af518ea09ced561fe9d335f0b6f62cc5",
+  "/assets/robot/blue-devil/bluedevil-gara.jpg": "835c55518f1436f7c79f38ea0dde60d420fe0b13",
+  "/assets/robot/blue-devil/bluedevil-robofesta.jpg": "e7b6dda4529859fc5831344ca1c86ba028b2de6c",
+  "/assets/robot/blue-devil/premi/2005Cardano2.jpg": "cdf33deeed40b45096ad009cdabb2cac8cdcca46",
+  "/assets/robot/blue-devil/premi/2005Neumann3.jpg": "ffb5aa331e2097dc0f0b33a3bebcf2a3d3172369",
+  "/assets/robot/blue-devil/premi/2005Neverland2.jpg": "3763229d56c6c731c124346e898e7955d3a96142",
+  "/assets/robot/dark-blade/Prima-Copertura-2.jpg": "d3f952da252e2c73e5e3171b87139dddf7d5f5c9",
+  "/assets/robot/dark-blade/Prima-Copertura-3.jpg": "25adf382f3ec7c7632c5ad7284808240f0c6b639",
+  "/assets/robot/dark-blade/Robofesta-002.jpg": "ff9bc3878d9619f34d49aca9ac1540543d64f86d",
+  "/assets/robot/dark-blade/Robofesta-027.jpg": "4f5075a225bd1daa17555a977355dafa4313b7a3",
+  "/assets/robot/dark-blade/Telaio-2.jpg": "5e0a4f6d9014a5b6df72e47f6863ed58a8828c35",
+  "/assets/robot/dark-blade/Test-Alluminio.jpg": "dbafd8a04b0e92cf449ee576ee426bf4f25835e5",
+  "/assets/robot/dark-blade/darkblade-competizione.jpg": "db9d450c300c8a37c2fce0614faad762afc5a10a",
+  "/assets/robot/dark-blade/darkblade-copertura.jpg": "6435015fd50801f0a091820bcec2c2c995fe8f21",
+  "/assets/robot/dark-blade/darkblade-elettronica.jpg": "969bacfeea0c3410e1049fcdd62d9a42144dd8a4",
+  "/assets/robot/dark-blade/darkblade-laterale.jpg": "c1b23164251373484d4808e34528a469dfc71516",
+  "/assets/robot/dark-blade/darkblade-meccanica.jpg": "99260b376810ba00f6a0bef8976ce65466b69460",
+  "/assets/robot/dark-blade/darkblade-motori.jpg": "159740b2eff4e4d56f37268dcf3b9461e7850305",
+  "/assets/robot/dark-blade/darkblade-spqr.jpg": "-e9f17c020ab3c84e75293f336d9ed3038920c714",
+  "/assets/robot/dark-blade/elettronica.jpg": "3df36c2067e6b3c63689198d5085481861517c58",
+  "/assets/robot/dark-blade/premi/2005Neumann2.jpg": "af4545ee0d68c15231e56ee21c423b31db9a4cfe",
+  "/assets/robot/dark-blade/premi/2005Neverland1.jpg": "15a546c3fdc96451b8eafb0ae32de99c47914412",
+  "/assets/robot/dark-blade/premi/2005NeverlandDesign.jpg": "c36bc21bedccc63e26baa6fe51d5789f16996e35",
+  "/assets/robot/dark-blade/premi/2006Catania2.jpg": "409173b74229e0744bec677f3a64bb169b38bbef",
+  "/assets/robot/dark-blade/premi/2006Neumann1.jpg": "4988589bbe96be6a50301178d2995fb7278f8e1f",
+  "/assets/robot/dark-blade/premi/2006Pisa1.jpg": "c528ba30a719b536b0960f632730beb652ca22c9",
+  "/assets/robot/dark-blade/premi/2007Numann1.jpg": "78b3f1ff5cb84c60b29f400a006867b16944c137",
+  "/assets/robot/dark-blade/premi/2007Pacinotti2.jpg": "a60cb45b4a556ef676cdb4b14fd803bae1b69e7a",
+  "/assets/robot/dark-blade/premi/2007Pisa1.jpg": "3c597eb52cd1eebf5f96a6e9e9173b3fec9df4a4",
+  "/assets/robot/dark-blade/premi/2007RomeCup1.jpg": "04a5777b533759a0535c9c41a14febe4e2fef289",
+  "/assets/robot/dark-blade/premi/2008Neumann2.jpg": "b8a3bcef59e55811385fed9dcb9e0468270aa429",
+  "/assets/robot/dark-blade/premi/2008Pisa1.jpg": "2d1bc54a07a43a67beb583c1e4bf2b029f81ba75",
+  "/assets/robot/dark-blade/premi/2009Pacinotti2.jpg": "c0baf4b13d4aea45a4e21692a7bc665a4086ad26",
+  "/assets/robot/dark-blade/premi/2009Pisa1.jpg": "dc8185942763d6e51b31c66369ba09954d11726e",
+  "/assets/robot/dark-blade/premi/2010PisaFairPlay.jpg": "ded9b97009cef1ec8b678dd906d92a8808ca1763",
+  "/assets/robot/drone/IMU.jpg": "0334a6dcfbf493fb09d971dbcd4acf737e226791",
+  "/assets/robot/drone/NewDrone-feet.jpg": "0185df0557591417b6e2d5c09401bb6c5e40fc90",
+  "/assets/robot/drone/NewDrone-protection.jpg": "08502332a965be8304e175c15a2e866ba282ebd0",
+  "/assets/robot/drone/NewDroneBase.jpg": "006d09f0af6997ec3c692c3426c7e7b65643d65f",
+  "/assets/robot/drone/XMC4500.jpg": "ee9d8a373e6c2c86ad0ae9f73057787c9def6254",
+  "/assets/robot/drone/battery.jpg": "adf353135993daa23a196b913a25595da3c9844b",
+  "/assets/robot/drone/brushless.jpg": "a6f813c1e34412b9d14d3117e67baf3d1c0521a2",
+  "/assets/robot/drone/drone-spacer.png": "e9572b30ff5adf910a276e77babbd0214cb4af76",
+  "/assets/robot/drone/drone_control.jpg": "a73c39e59f7dddc6fd97f0195f4448a766c1fc15",
+  "/assets/robot/drone/motor_control.jpg": "ebd5ba2425d2f7a139204ba484d242ea8bc8ad18",
+  "/assets/robot/drone/motors_parts.jpg": "dd6b7c40ce4878371d8f908df7abd016ed169f36",
+  "/assets/robot/drone/propeller.jpg": "a8ece7dd2e81398ebc8229029f0b584d9f0f339d",
+  "/assets/robot/dude/Assembly_parts.jpg": "51de3e0d478f59d3a11e6b2398f76cbea76483b6",
+  "/assets/robot/dude/Carbon-Fibre.jpg": "6e0863a0c14dcb7e99ea8fc8151e543071a94017",
+  "/assets/robot/dude/Dude-rendering.png": "9c84fe3547900f061db6d0ca1e8c28542957e25d",
+  "/assets/robot/dude/Hacksaw.jpg": "b4b8c723a8c4f6956109ae645690467969418fe6",
+  "/assets/robot/dude/SLAM-1.jpg": "0b26c274fdbc76ad4e3128aa4b8e6d19e2c72540",
+  "/assets/robot/dude/SLAM-2.jpg": "a4da71b35e01fc74ce2aa5a9a867e74a6f513d07",
+  "/assets/robot/dude/Wrenches.jpg": "3f29240c423f336dfeabebad5e40d82ddf032c7a",
+  "/assets/robot/dude/chassis-battery.jpg": "7e778c129fab9f9cd4f994d63e21719a78262d13",
+  "/assets/robot/dude/components.jpg": "9ec3c13365c4b45625e9139a9c37cfccabb606f5",
+  "/assets/robot/dude/cutter.jpg": "b2fd8df620994b220d0953cb2c2a991bb21751c4",
+  "/assets/robot/dude/cutting_part.jpg": "002b64e078cded1d7f313988e6895e811034565c",
+  "/assets/robot/dude/dude-assembly-second_frame.jpg": "9abb473afcbce50738293a820905848906e66ea8",
+  "/assets/robot/dude/dude-assembly-second_frame_upper.jpg": "d647d236851c146295020d95c070cb55dcb0f261",
+  "/assets/robot/dude/dude-cover.jpg": "0faaaa77d3e7a748fa9fc9a63976da23a1527b61",
+  "/assets/robot/dude/dude-extension-board.jpg": "abd1f58df30e47722a65a44344dd3d3bb7b2c6f7",
+  "/assets/robot/dude/dude-imu-assembled.jpg": "f0ed8ea610181aedcf82c8ff824d56a1a797d703",
+  "/assets/robot/dude/dude-imu-serial.jpg": "c3f79cb0ca2f1848d761a3e976a92620e23bebf7",
+  "/assets/robot/dude/dude-imu.jpg": "6b3bcd6a0256a5e360f27bb28b2c5a7c9eb08d04",
+  "/assets/robot/dude/dude-mapping.jpg": "b76baf702bea8ccc2a2f5410810e199ac4195766",
+  "/assets/robot/dude/dude-real-map-second.png": "29e933ec824a913c061d3b9139f8e61c5195c552",
+  "/assets/robot/dude/dude-real-map.png": "a646ea8af38ff414bacd3af0ae1317fdd62632d7",
+  "/assets/robot/dude/dude-xtion.jpg": "d2a4c61f07320a2655e3246e5edbe31d5d1cc3a1",
+  "/assets/robot/dude/dude.jpg": "5c585b1ecf86e6cec25b8752507a738a6484deb0",
+  "/assets/robot/dude/dude_base_0.png": "6e31a7bbcce9ecd8059ec691a80a98e3ea97691f",
+  "/assets/robot/dude/dude_base_1.jpg": "57abc2e1466001920f336c07c67824d2aeb919a5",
+  "/assets/robot/dude/dude_base_2.png": "e507883768d518ff3efcdcc42c25a333ad02aa16",
+  "/assets/robot/dude/dude_base_3.png": "1378b9ddad6c786a4ec0db7636526dfaab30f7a2",
+  "/assets/robot/dude/dude_base_4.png": "5dcbe3d5703c8e6b5982e6aacd20843e91b18090",
+  "/assets/robot/dude/dude_build.jpg": "f91dd6707ce5c4172962f675c7b3ba81e3788a07",
+  "/assets/robot/dude/dude_header.jpg": "1d0991ed4ead20c25fd72c90978965dfd3c7ec1c",
+  "/assets/robot/dude/dude_second_frame.jpg": "00ccf656f2c7c3b6f311c36bd2565529200d3469",
+  "/assets/robot/dude/dude_up.jpg": "44f36684ffbc4192ef26b42688a29a83c8747d92",
+  "/assets/robot/dude/electrical_parts.jpg": "cc368dd71ad1fff7f85758a9bafd66d024659a95",
+  "/assets/robot/dude/layers_components.jpg": "34949f69137f963d0e541077577974bc159fb72c",
+  "/assets/robot/dude/motor_support_omniwheel.jpg": "37c17050bfedacf669a605b2efb3e362aacd6bf5",
+  "/assets/robot/dude/motors_omniwheel.jpg": "0ad52d7f165901d1a41d794fbc4116f794db71c3",
+  "/assets/robot/dude/nvidia-tk1-frame.jpg": "f3049315d23454658a829d9129c0f0c477966b57",
+  "/assets/robot/dude/omniwheel_support.jpg": "0872bd0773fb6793da05e1b085dc09086cf7bb8a",
+  "/assets/robot/dude/omniwheel_support_assembled.jpg": "a34060de0a1b95bed543977cd4a1428faa52a794",
+  "/assets/robot/dude/rviz/dude-gazebo-navigation.png": "e4acaf06d7dc4ae6bbe47cd260902f5a726383d9",
+  "/assets/robot/dude/rviz/dude-gazebo.jpg": "b4fe31bf70e4c97146a4724040c646cfffab98f0",
+  "/assets/robot/dude/rviz/dude-mapping.png": "0b7448a2d6b77b9ffbc4db812ab8e46fb3b90079",
+  "/assets/robot/dude/rviz/dude-rviz.png": "a97593d0b3891dfc465a78c36a3bea4da4becfec",
+  "/assets/robot/dude/screwdrivers.gif": "1a8bba7827f1f990eb9fa3d4f4743b4fac29e9b8",
+  "/assets/robot/dude/threadedrod.jpg": "480fb294c9942ce88f13c8b0459173b05c68bbfa",
+  "/assets/robot/enigma/Enigma.jpg": "1b5fbd8dbf57fd12a297d952c42a9d5cd82c9f2e",
+  "/assets/robot/enigma/Enigma2.jpg": "8e2d606f142927358c8a6fa8f04e744ea4e828b4",
+  "/assets/robot/enigma/enigma-Robofesta.jpg": "5552f4df44dfbbd97aae063a79aa56a39d98ab1b",
+  "/assets/robot/enigma/enigma-millefori.jpg": "21d60beaedb14f9660872953d5bc504942bc2268",
+  "/assets/robot/enigma/enigma-robofesta2.jpg": "e884a83a41b2c4dc191d678edb13b9c9d41a29ed",
+  "/assets/robot/enigma/premi/2006Neumann2.jpg": "14f688e6f7af1a5efef173ad1db359c778a4fe78",
+  "/assets/robot/enigma/premi/2006Pisa2.jpg": "0ac87fc3737088d64ca4ffe86549b8ab68e4441e",
+  "/assets/robot/enigma/premi/2008Neumann3.jpg": "1364910cc327c435de03a48e087f14ca4d3bf1cd",
+  "/assets/robot/enigma/primaversione.jpg": "0cd3fc69bd77875bdc7334e05b1c956ff8c54dd3",
+  "/assets/robot/explorer/explorer-Jetson-LOW.png": "85bd2b7c5cdd8a84258bb64d240164e2575e4866",
+  "/assets/robot/explorer/explorer-Livello2.jpg": "3803fc82a89722873904c9ff40b4eba4f61231f4",
+  "/assets/robot/explorer/explorer-box-01.jpg": "7ecd1049433f92af42caa5d40f48d08f7d6c9b54",
+  "/assets/robot/explorer/explorer-box-02.jpg": "74759e70780b7fedb57cc7daeb130d27cc1fe41f",
+  "/assets/robot/explorer/explorer-box-03.jpg": "-d231bbb7c18c7e365b7e801166fb8a362e0e5635",
+  "/assets/robot/explorer/explorer-box-04.jpg": "164a5ab4a0ed87268c8c016f451fabd0c804690c",
+  "/assets/robot/explorer/explorer-box-05.jpg": "cc6d3c7dec43c0df00103a419cab4b0852d8071e",
+  "/assets/robot/explorer/explorer-box-06.jpg": "a69556a6f07f7fb1d827d5d77fb1c300aadc73c5",
+  "/assets/robot/explorer/explorer-building.jpg": "f1026ca5c698b97b2279aa079344abf6e6cb4042",
+  "/assets/robot/explorer/explorer-components.jpg": "fd1380065cf646857e067afda5abdd0deebd0d92",
+  "/assets/robot/explorer/explorer-groundFrame.jpg": "f625e752a0cc9e8fbc1a25934467166d83dd5f18",
+  "/assets/robot/explorer/explorer-plotter.jpg": "e3e58f9ab6c2ebeb1364b56c3f2fe90460d3d61d",
+  "/assets/robot/explorer/explorer-programma02.jpg": "0b5e2ecbefb620d0f1aa1b301a47d2ef491f30c8",
+  "/assets/robot/explorer/explorer-programma03.jpg": "2b9f5ad7ee7b051d864e4fc31d3b6d9b76e6282a",
+  "/assets/robot/explorer/explorer-programma04.jpg": "ae9a9cc52127ac3deb235de6bb12f96f03611b03",
+  "/assets/robot/explorer/explorer-programma05.jpg": "7b4c57954639fafeab2c51507d0c71e77dd0461d",
+  "/assets/robot/explorer/explorer-rendering-cover.jpg": "b8fd9cd45b8347fe47c4b47c39df38c541be3cc4",
+  "/assets/robot/explorer/explorer-rendering-front.png": "2b25b4af05e316edc0c584e296252a76a125b0b2",
+  "/assets/robot/explorer/explorer-rendering-side.png": "a1b280e997ab3c30cc17f73900f2c47e6b6501c9",
+  "/assets/robot/explorer/explorer-rendering-ultrasonic.jpg": "b1a2b3312092956fc5767f1955c1a251084b696d",
+  "/assets/robot/explorer/explorer-rendering.jpg": "cbbf91eab7921166955437546245018ccb4df091",
+  "/assets/robot/explorer/explorer.jpg": "010f5349dff43b580b0bfdadd0a39e71f4682478",
+  "/assets/robot/explorer/explorerLivello1.jpg": "359e181a5cb2c53ddc144bd192082c52fd26b8c6",
+  "/assets/robot/explorer/explorer_header.jpg": "ae6a4636b04143a483b82c127294f966891f93b9",
+  "/assets/robot/magazine/Panettone.jpg": "637d2a74b9424b520c5cc62a61d7b4a10489e87f",
+  "/assets/robot/magazine/cybot-1.jpg": "4d32417f14b07a8c36bf343cc2151ddc8c4459a2",
+  "/assets/robot/magazine/cybot-2.jpg": "df5aac745597ffee4250d11dfd89179331ce1869",
+  "/assets/robot/magazine/cybot-3.jpg": "76339066ada00e91608c4d0e87a66790ab79bec5",
+  "/assets/robot/magazine/robozak-1.jpg": "7a58bb8e55d7fb2da9ae33233700588a5d639ee2",
+  "/assets/robot/magazine/robozak-2.jpg": "e2ba4eecd2a02475a0a42570f69779d42a760f3e",
+  "/assets/robot/nanosaur/nanosaur-winner-2022.jpg": "3f71f2fe5592b7ab672399ea47f9fc8ccff1a51e",
+  "/assets/robot/nanosaur/nanosaur.jpg": "165d41e085c64525b024655fa50852dfa2474dc1",
+  "/assets/robot/nanosaur/nanosaur_header.jpg": "1c0c38061145a83304a8a11e10527366d31a0495",
+  "/assets/robot/ottobot/ottobot-asfuart.jpg": "799cb2939f6446214e0757da03f35ea55a35f6ad",
+  "/assets/robot/ottobot/ottobot-collegamenti.jpg": "47318cb00547dc1bcd207a511d9f3077186e7727",
+  "/assets/robot/ottobot/ottobot-firstChassis.jpg": "f35c023b16e6c5cb72e5c1ac991336e00cc2fee3",
+  "/assets/robot/ottobot/ottobot-firstChassisBottom.jpg": "a6a654522099c0d3b58837a82197602584d10d10",
+  "/assets/robot/ottobot/ottobot-miniplotter.jpg": "240dbe994eeb4051c4f5984f71656a7a6a893d62",
+  "/assets/robot/ottobot/ottobot-miniplotter2.png": "dbdf335ebd96c4b02d432926ecd576e802368542",
+  "/assets/robot/ottobot/ottobot-plotter-old.jpg": "5200bf69ca35b9a5c052c23317fe5c122170c94f",
+  "/assets/robot/ottobot/ottobot-robotalto.jpg": "9222fb17ef636720db5f8aa018a2a4ce25e58e76",
+  "/assets/robot/ottobot/ottobot-roundrobing.jpg": "6e95e371604938b0f67531f7d57853f00d724f70",
+  "/assets/robot/ottobot/ottobot-scheduler.png": "933b3fdd77e2745c167bb6b96a4b6a8ed4024fec",
+  "/assets/robot/ottobot/ottobot-secondChassisFrontal.jpg": "9914122c0b18f6788d7d1c86af34516553f55771",
+  "/assets/robot/ottobot/ottobot-secondChassisHigh.jpg": "-2cc5406aa17a3b84f2dc3e7d263a4337c0d0bbac",
+  "/assets/robot/ottobot/ottobot-sensorPositioning.jpg": "1b47a0d1c52b0a3c8c4da93870ba39ce3513a3f8",
+  "/assets/robot/ottobot/ottobot-strutturarobot2.jpg": "6c636f601137aea112a93e47dfafdb6d1312d54c",
+  "/assets/robot/ottobot/ottobot-twoChassis.jpg": "3fb7f0f1b7a134bcc45cb851059e6c8b9cc1d7eb",
+  "/assets/robot/ottobot/ottobot.jpg": "5eed5d804b7922482bea021b5ddbf31c4b65259d",
+  "/assets/robot/ottobot/ottobot_header.jpg": "a7297669d92f1b541a8b3b21d173b63218bf2248",
+  "/assets/robot/panther/panther.jpg": "b45f0667a66309f31096fb8fe0d41bc3b4339b2b",
+  "/assets/robot/panther/panther_header.jpg": "-82f0d1768b5d691023b24b28d415144a78e4001e",
+  "/assets/robot/pulibot/PuliBOT.jpg": "2a92d9269b42ffc41888d9f431f1470d15e1df35",
+  "/assets/robot/pulibot/PuliBOT4.jpg": "661171f8d9ad032d64a55b9c96807fad2f735358",
+  "/assets/robot/pulibot/PuliBOT5.jpg": "a9071bde596781313754fac514a9f225deb3f5bd",
+  "/assets/robot/rodobuck/roboduck-firstversion.jpg": "c1abaec28bb8947687601599750b51d504073e90",
+  "/assets/robot/rodobuck/roboduck-front.jpg": "82f1aadf0176872f2657bdfcd267e26a682d6c1c",
+  "/assets/robot/rodobuck/roboduck-no-batteries.jpg": "481508097cbac562a70a5c87de1c0940e3d6b4d9",
+  "/assets/robot/rodobuck/roboduck-side.jpg": "db3498eefa8c14fa9893ae7d0cdcf621b9e63b8e",
+  "/assets/robot/rodobuck/roboduck-walk.jpg": "a93c73ba8ee66996e49d344a4f5a97f74dfbf18a",
+  "/assets/robot/rodobuck/roboduck-weights.jpg": "0d8f3dd090a25adf7e27580c5b6a772926b40573",
+  "/assets/robot/rodobuck/roboduckScheda.jpg": "-74936647ca806464b764db369e89c18d6f71fdaf",
+  "/assets/robot/slider/slider-parti.jpg": "7d224287c4ee0f09ac5b88edff962ed02b6f8845",
+  "/assets/robot/slider/slider-robofesta.jpg": "-ca32363c8b923dc8584685edc93ba4167c089663",
+  "/assets/robot/slider/slider-robofesta2.jpg": "-5c1cb326a5b7b1e09c06ac9276487bbef66c7001",
+  "/assets/robot/slider/slider-sensori.jpg": "9df6fa812c1ade75ff8ef88df543ce4a34a763a9",
+  "/assets/robot/slider/slider.jpg": "8793a8fd821571a5c25b4b21054e7fc3d22ab492",
+  "/assets/robot/zippy/Raffaello-Zippy-2003-2.jpg": "04d423806a016c82aea97d50abd30fc79f5c710f",
+  "/assets/robot/zippy/Raffaello-Zippy-2003.jpg": "92abf02ac4adc0c7f7b63018c69ff0455596df15",
+  "/assets/robot/zippy/ZIPPY.jpg": "b6f8a7729c9de16077734594a8cefa48d2979145",
+  "/assets/robot/zippy/ZippyN.jpg": "-8a6a14901a38e6d6a80064a2b23818265e2b625c",
+  "/assets/robot/zippy/Zippylavoro.jpg": "-18e2770ed8c7d36324d119cb59f383e426ea03e3",
+  "/assets/robot/zippy/zippy-breadboard.jpg": "26744f94d5da402b3bd5c30836bbd0c0ca973fd6",
+  "/assets/robot/zippy/zippy-explorer.jpg": "307ccb6929b08abe757c2c0cc44febf43d284433",
+  "/assets/sport/actioncam-support/actioncam-kiteboard-assembly.jpg": "b02034664679fed8a900c84e52b131f1863be8a2",
+  "/assets/sport/actioncam-support/actioncam-kiteboard-components.jpg": "ef37360a8a882c0a5612206283d7107b622abe0b",
+  "/assets/sport/actioncam-support/actioncam-kiteboard-cover.jpg": "610bac303870fd95b8e1b6f26e67a914ddd7b28c",
+  "/assets/sport/actioncam-support/actioncam-kiteboard-snapshot.jpg": "b5f641ac355e03f72877962d1b4b6de4cf3a280e",
+  "/assets/sport/actioncam-support/actioncam-kiteboard.jpg": "610bac303870fd95b8e1b6f26e67a914ddd7b28c",
+  "/assets/sport/airtag/airtag-cover-tag.jpg": "18c4d728ea6d9baddd2305dac87a8ce26384b326",
+  "/assets/sport/airtag/airtag.jpg": "471525af2b23789cb61562855dfbb19771cbd024",
+  "/assets/sport/airtag/travel-airtag.jpg": "f1e4a812405b6a642e2552a05ff4a0038b6407fa",
+  "/assets/sport/barbell-holder/water-bottle-barbell-holder-cover.jpg": "a39abea09071321b89faba3acf2f91728d15e7bd",
+  "/assets/sport/barbell-holder/water-bottle-barbell-holder.jpg": "dc0e78a160c33c4ca428915d122b5e6f21ef739a",
+  "/assets/sport/barbell-holder/water-bottle-cup.jpg": "f121216db8fa00c1c5dd58bb42baf303e4c7f678",
+  "/assets/sport/bigair/handle-bigair-v0.jpg": "62fb51564c83423ab3216a54c636059669df8504",
+  "/assets/sport/bigair/handle-bigair-v1.jpg": "cd367f7816dfba0761f96b505d371fbb40d50416",
+  "/assets/sport/handle/datasheet-rrd-handle.png": "8f870f44832d6a83ce2068617fb7d220290d41b4",
+  "/assets/sport/handle/datasheet-slingshot-handle.png": "0a3b5096bfad997b13ccf8b2e4dc37e61b31f8a5",
+  "/assets/sport/handle/handle-rrd.jpg": "e3db3d20b69a1c84f13a2c47e72616daf1e09af2",
+  "/assets/sport/intro.jpg": "97f2bd6e04e6d660a98b5366c69e9c0d4630548d",
+  "/assets/sport/kitesurf-lines-holder/line-holder-componet.jpg": "b8594465e0cf7582763ce1f47013362f707c532f",
+  "/assets/sport/kitesurf-lines-holder/line-holder-cover.jpg": "a6634af6235f7d203c3459b4262a1315ef9d2d8e",
+  "/assets/sport/kitesurf-lines-holder/line-holder.jpg": "e6d37afb740f8fe2237f91f07e32480f34400bcd",
+  "/assets/sport/rrd-cap/RRD-screw-cap.jpg": "3c02e387f4d068e084169b7e0096f320587a4b1b",
+  "/assets/sport/rrd-cap/RRD-set4-screw-cap.jpg": "85bb58fb5c6696a7a90ac2fd126020b702f1d773",
+  "/assets/sport/rrd-cap/twintip-RRD-screw-cap.jpg": "2951399bdb7b9d0721f3cf73db2796ca13e4279d",
+  "/assets/sport/stand/kiteboard-freestand.jpg": "6b83f9847cb7d6a8397247f97794e2eade168e55",
+  "/assets/sport/stand/kiteboard-snowboard-stand.jpg": "5cee4e80175dcb9597daffead56b26ca0f320f85",
+  "/assets/sport/stand/kiteboard-wall-stand.jpg": "e7f52755d70326fb8609b24ed3c36ee9308a2460",
+  "/assets/websites/soloingegneria/firstlogo.jpg": "889bee452c97c7e8330fb53b8cd61919fd69d0fe",
+  "/assets/websites/soloingegneria/pre-site.jpg": "2167fb2f2a2b1768c1d1f754989486d076ec1da5",
+  "/assets/websites/soloingegneria/pre-site_2.jpg": "1e61e5fa52f1c432746c12553426cf281d5c9d1a",
+  "/assets/websites/soloingegneria/second-logo.jpg": "fc988feac31f46fc855e1ce04d07d9db209ffaef",
+  "/assets/websites/soloingegneria/solodiag.png": "c8acabac5132fae872ec49d764f835c822a3c2fe",
+  "/assets/websites/soloingegneria/website.jpg": "012d0be6b6feb167fefdae7a8054c3cda261d39f",
+  "/assets/websites/soloingegneria/website_old.jpg": "4401e48c850424dc605bc45a43c0e2df8cda165d",
+  "thumbnails": {
+    "63943b1a550ab60246f1083576758731fc066ab0": {
+      "height": 300,
+      "large": true
+    },
+    "4401e48c850424dc605bc45a43c0e2df8cda165d": {
+      "height": 198,
+      "large": true
+    },
+    "012d0be6b6feb167fefdae7a8054c3cda261d39f": {
+      "height": 191,
+      "large": true
+    },
+    "a9971ddcb6f464f7eaa8add3d639c6f886198d40": {
+      "height": 533,
+      "large": true
+    },
+    "54973a13e319a788f512b830f64bad8160e91a5b": {
+      "height": 245,
+      "large": true
+    },
+    "98ff4d44d45ad4fb46f26b2b1dc3eac47ee20b32": {
+      "height": 300,
+      "large": true
+    },
+    "7d23fb13f08625de045bc5c5202eebcc99d4ba3c": {
+      "height": 300,
+      "large": true
+    },
+    "83a09f1cd6c41fb939f60e7d596992e92c08be62": {
+      "height": 300,
+      "large": true
+    },
+    "5c585b1ecf86e6cec25b8752507a738a6484deb0": {
+      "height": 300,
+      "large": true
+    },
+    "4b0f1f8da22c1966729abf13dc7855a9e1a9effa": {
+      "height": 300,
+      "large": true
+    },
+    "dbb6f7e9c129601311127afc7d3cb24b08684c8e": {
+      "height": 533,
+      "large": false,
+      "fallbackWidth": 768
+    },
+    "5471ed5a5ff899f0dc7ab39a062da5a174fcf04e": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 768
+    },
+    "1c157fa77e79948f8336bac49dfb111b40d3010c": {
+      "height": 300,
+      "large": true
+    },
+    "8ef837e2b805e6dcd4861056ecf1fc28536a4adb": {
+      "height": 300,
+      "large": true
+    },
+    "9ff0b35b14a461297f4b9a7ef17c3d1c02e4363d": {
+      "height": 300,
+      "large": true
+    },
+    "97b8a7f40fb6e3f3b2b7daa4b863948c51420434": {
+      "height": 300,
+      "large": true
+    },
+    "c35f671261e293bffd1848bf98f6f4ae81eaaa8c": {
+      "height": 166,
+      "large": true
+    },
+    "c2c1139411b2e60866b69ad00ada7630aebfcd21": {
+      "height": 283,
+      "large": true
+    },
+    "f63a673eaabe5787c2857dbe63888847aea6414d": {
+      "height": 400,
+      "large": true
+    },
+    "3c96eb437b55a19ae9d08ca6fba770697f95be29": {
+      "height": 300,
+      "large": true
+    },
+    "1931fb0eadccdb6a344ec76ba263bb7e39255087": {
+      "height": 533,
+      "large": false,
+      "fallbackWidth": 768
+    },
+    "0eea73a1968ae2ece735b414470578ac53ecaf9b": {
+      "height": 300,
+      "large": true
+    },
+    "847f6917992350fb1eb0c7107846906ec288f750": {
+      "height": 300,
+      "large": true
+    },
+    "c222fca3c6364e734211d83ed960ca6984e75bba": {
+      "height": 300,
+      "large": true
+    },
+    "d3fd4e6f9fd4d77ecc120478d77760ff3f9631eb": {
+      "height": 207,
+      "large": true
+    },
+    "bbca541ce00e92795d9298e17b8817acacbbde9a": {
+      "height": 206,
+      "large": true
+    },
+    "ecf9c46f90029e738bf55139ade0616e9e290d83": {
+      "height": 204,
+      "large": true
+    },
+    "b8d2b0bb6ddbe775385eec10dc4b558e2f2d5076": {
+      "height": 206,
+      "large": true
+    },
+    "29acda7b30d2bf12c48fbec35c06b27109389d49": {
+      "height": 225,
+      "large": true
+    },
+    "87557bf58478ea7cc7d84732e2727bb959525410": {
+      "height": 300,
+      "large": true
+    },
+    "c438bc6514112978ce68f38bb398eab8f637e77c": {
+      "height": 300,
+      "large": true
+    },
+    "774c48c0542acb5d656871a56727157a40b730be": {
+      "height": 300,
+      "large": true
+    },
+    "62e47c527455d5a12b4b1a5e0c975a1a93b5d000": {
+      "height": 225,
+      "large": true
+    },
+    "33fd2c800e0c855e46cbfc987f6e72b9e95b880a": {
+      "height": 226,
+      "large": true
+    },
+    "f7677f223b2a679465681298011bc0df312ca41b": {
+      "height": 226,
+      "large": true
+    },
+    "7dc876c48ce175fe44630546c3c57a4b0c67e943": {
+      "height": 249,
+      "large": true
+    },
+    "b75e59d49f72d1d2caa1c69448a1993bf6f90933": {
+      "height": 300,
+      "large": true
+    },
+    "3a5db7b1a63bd6568330108100152d6306ef2573": {
+      "height": 300,
+      "large": true
+    },
+    "bc54595c930dc3a214b36f526b7903fb3892314f": {
+      "height": 225,
+      "large": true
+    },
+    "778897ea3f65318734a3a111e12616d8992a2f9d": {
+      "height": 300,
+      "large": true
+    },
+    "9712fc3187204a6d702a5164056e89dca33d92bb": {
+      "height": 300,
+      "large": true
+    },
+    "3b3130651a2299f8e9cd60bfdfc1b77ae6bba437": {
+      "height": 300,
+      "large": true
+    },
+    "264dfe8fe0da9184ee28608b6bcc03543b6af155": {
+      "height": 300,
+      "large": true
+    },
+    "e943590c839f5fda0376c95c4ff95ce60a094997": {
+      "height": 300,
+      "large": true
+    },
+    "dfae1c6bc251cf43b2b0890248265a5e15c43891": {
+      "height": 300,
+      "large": true
+    },
+    "9bcfe25803f446c368924c14bbeca80be0e8c00d": {
+      "height": 249,
+      "large": true
+    },
+    "1bb80bc91fdd39d72e4ace9123aebcf0c9b549a1": {
+      "height": 225,
+      "large": true
+    },
+    "e7a7a151cd9bdc5d954f426c420bbf4b17369b61": {
+      "height": 300,
+      "large": true
+    },
+    "3c097c7a2d7031a4e290da6685f4bae733d0eb51": {
+      "height": 301,
+      "large": true
+    },
+    "2fb83012d9e49bef1ba79d510bf4e53e66f82f4f": {
+      "height": 300,
+      "large": true
+    },
+    "bed08e7a05778c3403813f9df1952d8c6395440a": {
+      "height": 300,
+      "large": true
+    },
+    "082c6c472124068c7bacdd5915d933259828aaf5": {
+      "height": 711,
+      "large": false,
+      "fallbackWidth": 720
+    },
+    "8589833dc7d2033cfe57988f7bc3b537f7a9aa77": {
+      "height": 300,
+      "large": true
+    },
+    "c84f4c83dca5b1da5f2b31c73f43a1c820d15672": {
+      "height": 225,
+      "large": true
+    },
+    "3c498c89c08e3dee333c97dc3e6fa162edf4b69b": {
+      "height": 400,
+      "large": true
+    },
+    "bc2c7e4b21712bfa1ffacab901522e6002f6dd57": {
+      "height": 224,
+      "large": true
+    },
+    "ffb5dcff511043c70b4d6e112e09ef239f7925fe": {
+      "height": 400,
+      "large": true
+    },
+    "c7979c9ef3f08a2d02579488b6a879f236202abf": {
+      "height": 209,
+      "large": true
+    },
+    "ee51935b3cb9f6905400fb1bbdf3fe549d9e2540": {
+      "height": 533,
+      "large": true
+    },
+    "a89d9c8f6b2f535341e397e18d8e71d50e97474f": {
+      "height": 227,
+      "large": true
+    },
+    "92cffa433024a05d3e3248156ec24b6619c730c3": {
+      "height": 224,
+      "large": false,
+      "fallbackWidth": 510
+    },
+    "452153ce1eac003157b804064f338a2c0e9f1dd8": {
+      "height": 300,
+      "large": true
+    },
+    "93941704990409f3bd209c4826311dcf2cbb4037": {
+      "height": 300,
+      "large": true
+    },
+    "86f347124b3b474a3dbe797810f594f94aef33ab": {
+      "height": 300,
+      "large": true
+    },
+    "d8e3447743e5c8c053eb5fafeba406ea160e1dad": {
+      "height": 300,
+      "large": true
+    },
+    "311967148485a915333a00e230ad210a86a98021": {
+      "height": 300,
+      "large": true
+    },
+    "9a6773f8db31f65a81b9156c5a6c4f4019dda845": {
+      "height": 300,
+      "large": true
+    },
+    "825a02b24a68f3dbb908c20d0ea18fc4c43fce1f": {
+      "height": 300,
+      "large": true
+    },
+    "8195ee1a8471d3dc0f0d24bc0ac96751e896d02d": {
+      "height": 300,
+      "large": true
+    },
+    "8f80878aebb706fd510685ea6704449da207cf14": {
+      "height": 300,
+      "large": true
+    },
+    "592db6b5060dfa13e20524bd3542052931ba9b3b": {
+      "height": 300,
+      "large": true
+    },
+    "f55fa62a1717964770dc68ee32725da7529831d3": {
+      "height": 197,
+      "large": true
+    },
+    "ca6d8e33a3576120df98b1281e92ee31cc504312": {
+      "height": 225,
+      "large": true
+    },
+    "62e081a54880922c811774d1cde9b852aa52573b": {
+      "height": 300,
+      "large": true
+    },
+    "52a869305afedb805138e243513646602630bf46": {
+      "height": 300,
+      "large": true
+    },
+    "eec4a7a76982467d76497cc8ffdc20edc3655a3c": {
+      "height": 300,
+      "large": true
+    },
+    "0ae27be65763f0fac86b32269e704a7a9df7c1f6": {
+      "height": 300,
+      "large": true
+    },
+    "7546962d7cce79acf80f8167b9bd24ebbfa78caa": {
+      "height": 300,
+      "large": true
+    },
+    "e1bcae6e649dc1185ab7df44a987c22041936ccb": {
+      "height": 534,
+      "large": false,
+      "fallbackWidth": 959
+    },
+    "627daa1fe5aa8f27acd1b78646e0de42071b850f": {
+      "height": 400,
+      "large": true
+    },
+    "fd5dc084b54ba404faf8c93102f7883b1e06f8d5": {
+      "height": 185,
+      "large": true
+    },
+    "982bc42dc9bc7e93cdec71054dba4b1c108f91f1": {
+      "height": 185,
+      "large": true
+    },
+    "05538ded6329b35263c1893214568f5ecfcb8084": {
+      "height": 185,
+      "large": true
+    },
+    "cf0a430ee9bf078b0bbd8798fd17a9459fb75a4f": {
+      "height": 185,
+      "large": true
+    },
+    "2fbde57022ab5bc6991d927d2685f0cbde7e7f46": {
+      "height": 185,
+      "large": true
+    },
+    "9a3a51baabea439a17a51d4b5bb434eaeab2c704": {
+      "height": 660,
+      "large": true
+    },
+    "230510ceb3703d1ebbe54141c740975873bb6375": {
+      "height": 400,
+      "large": true
+    },
+    "4fded8e6451bbadafe7556a4152faa4267929f5c": {
+      "height": 713,
+      "large": false,
+      "fallbackWidth": 718
+    },
+    "21609868048832a306925623639046b76c44176f": {
+      "height": 533,
+      "large": true
+    },
+    "af17b4d1e68e62fd94020a3906e68a0c475f569a": {
+      "height": 533,
+      "large": true
+    },
+    "88caf2b69661de77528956f1aacca31549479379": {
+      "height": 534,
+      "large": true
+    },
+    "f017c9b26c0c2b69a2258bf4f12a628268f92b3d": {
+      "height": 300,
+      "large": true
+    },
+    "e87d98db973fa288137d45ef0155d91c9b969184": {
+      "height": 533,
+      "large": true
+    },
+    "4b60a0d2bd7365de38ea9194425e389191e33c0d": {
+      "height": 225,
+      "large": true
+    },
+    "77a6f00811fa9fe157eed56d2d8f4029036f92fe": {
+      "height": 224,
+      "large": true
+    },
+    "ad2f5e7a8ccbc52a68006aff2b113728642794cd": {
+      "height": 225,
+      "large": true
+    },
+    "81b25d7035c632be003f77b5cc5dadaf8ca61a20": {
+      "height": 320,
+      "large": true
+    },
+    "c6f370bd426f4a4ec07cb0678325ca79412600e9": {
+      "height": 364,
+      "large": false,
+      "fallbackWidth": 561
+    },
+    "5407ea708d1b098b8699f4ff54846d6e82fec51b": {
+      "height": 200,
+      "large": true
+    },
+    "e5e71522e03ade32359161a9148315dee5fdf18d": {
+      "height": 281,
+      "large": true
+    },
+    "b47523bbd5451bfc6f9e5d6bd3315df74b07bdd3": {
+      "height": 419,
+      "large": true
+    },
+    "312d4b2a3c4c78480712edbc7d150a3b4ecdb0bf": {
+      "height": 209,
+      "large": true
+    },
+    "e98f9850243b7ea7d25406812158ba2a40a4459f": {
+      "height": 387,
+      "large": false,
+      "fallbackWidth": 1293
+    },
+    "708fbf7e8e77b544d1bedcbd6daaf45f0aa30627": {
+      "height": 300,
+      "large": true
+    },
+    "9966897131e5b12b53b98da711a63464003999f5": {
+      "height": 300,
+      "large": true
+    },
+    "f6a87a230dd28b54518990cfc51d10eca047a3e6": {
+      "height": 300,
+      "large": true
+    },
+    "d2a6442eb5de6bcdcf2fe8766835993d56bb029d": {
+      "height": 300,
+      "large": true
+    },
+    "3d675f24ad5b290befe82fae8a317c9b751858c3": {
+      "height": 533,
+      "large": true
+    },
+    "fbe420e97e33c665a8c827b0cdec7bfdbfdc87cc": {
+      "height": 300,
+      "large": true
+    },
+    "12dd3426b98d459d331a575b87bece5b052c441a": {
+      "height": 300,
+      "large": true
+    },
+    "7a58bb8e55d7fb2da9ae33233700588a5d639ee2": {
+      "height": 533,
+      "large": false,
+      "fallbackWidth": 768
+    },
+    "18e2770ed8c7d36324d119cb59f383e426ea03e3": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 720
+    },
+    "8a6a14901a38e6d6a80064a2b23818265e2b625c": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 720
+    },
+    "04d423806a016c82aea97d50abd30fc79f5c710f": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 800
+    },
+    "8c4d2e057011dd1b3f0fd65ed7c2222ab617cfc5": {
+      "height": 500,
+      "large": false,
+      "fallbackWidth": 768
+    },
+    "3763229d56c6c731c124346e898e7955d3a96142": {
+      "height": 300,
+      "large": true
+    },
+    "8e2d606f142927358c8a6fa8f04e744ea4e828b4": {
+      "height": 300,
+      "large": true
+    },
+    "8793a8fd821571a5c25b4b21054e7fc3d22ab492": {
+      "height": 300,
+      "large": true
+    },
+    "e9f17c020ab3c84e75293f336d9ed3038920c714": {
+      "height": 300,
+      "large": true
+    },
+    "f35c023b16e6c5cb72e5c1ac991336e00cc2fee3": {
+      "height": 300,
+      "large": true
+    },
+    "a6a654522099c0d3b58837a82197602584d10d10": {
+      "height": 300,
+      "large": true
+    },
+    "2cc5406aa17a3b84f2dc3e7d263a4337c0d0bbac": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 640
+    },
+    "2b25b4af05e316edc0c584e296252a76a125b0b2": {
+      "height": 225,
+      "large": true
+    },
+    "a1b280e997ab3c30cc17f73900f2c47e6b6501c9": {
+      "height": 225,
+      "large": true
+    },
+    "0334a6dcfbf493fb09d971dbcd4acf737e226791": {
+      "height": 533,
+      "large": false,
+      "fallbackWidth": 768
+    },
+    "4d2b9018c89a6c9fda5ad9bdb7bd83e7a0531a66": {
+      "height": 271,
+      "large": true
+    },
+    "0937d0248dc7f61b734645b8b4bb8a45f502aaa4": {
+      "height": 472,
+      "large": true
+    },
+    "426dc4bf2f65f452ef3179fd00c545b3b0e599cb": {
+      "height": 309,
+      "large": true
+    },
+    "1516924a8b9a32b216df0eeadd8722c8ac414e2a": {
+      "height": 292,
+      "large": true
+    },
+    "f81defc92acfa2a40b8e0a851a7ccd5c1f941cea": {
+      "height": 250,
+      "large": true
+    },
+    "b4fe31bf70e4c97146a4724040c646cfffab98f0": {
+      "height": 239,
+      "large": true
+    },
+    "e4acaf06d7dc4ae6bbe47cd260902f5a726383d9": {
+      "height": 246,
+      "large": true
+    },
+    "d647d236851c146295020d95c070cb55dcb0f261": {
+      "height": 300,
+      "large": true
+    },
+    "6b3bcd6a0256a5e360f27bb28b2c5a7c9eb08d04": {
+      "height": 300,
+      "large": true
+    },
+    "c3f79cb0ca2f1848d761a3e976a92620e23bebf7": {
+      "height": 300,
+      "large": true
+    },
+    "6e31a7bbcce9ecd8059ec691a80a98e3ea97691f": {
+      "height": 232,
+      "large": true
+    },
+    "e507883768d518ff3efcdcc42c25a333ad02aa16": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 800
+    },
+    "1378b9ddad6c786a4ec0db7636526dfaab30f7a2": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 800
+    },
+    "5dcbe3d5703c8e6b5982e6aacd20843e91b18090": {
+      "height": 300,
+      "large": false,
+      "fallbackWidth": 800
+    },
+    "b45f0667a66309f31096fb8fe0d41bc3b4339b2b": {
+      "height": 300,
+      "large": true
+    },
+    "a39abea09071321b89faba3acf2f91728d15e7bd": {
+      "height": 350,
+      "large": true
+    },
+    "dc0e78a160c33c4ca428915d122b5e6f21ef739a": {
+      "height": 533,
+      "large": true
+    },
+    "f121216db8fa00c1c5dd58bb42baf303e4c7f678": {
+      "height": 533,
+      "large": true
+    },
+    "471525af2b23789cb61562855dfbb19771cbd024": {
+      "height": 300,
+      "large": true
+    },
+    "cd367f7816dfba0761f96b505d371fbb40d50416": {
+      "height": 300,
+      "large": true
+    },
+    "610bac303870fd95b8e1b6f26e67a914ddd7b28c": {
+      "height": 533,
+      "large": true
+    },
+    "e3db3d20b69a1c84f13a2c47e72616daf1e09af2": {
+      "height": 300,
+      "large": true
+    },
+    "2951399bdb7b9d0721f3cf73db2796ca13e4279d": {
+      "height": 300,
+      "large": true
+    },
+    "5cee4e80175dcb9597daffead56b26ca0f320f85": {
+      "height": 300,
+      "large": true
+    },
+    "6b83f9847cb7d6a8397247f97794e2eade168e55": {
+      "height": 300,
+      "large": true
+    },
+    "e7f52755d70326fb8609b24ed3c36ee9308a2460": {
+      "height": 533,
+      "large": true
+    },
+    "a6634af6235f7d203c3459b4262a1315ef9d2d8e": {
+      "height": 264,
+      "large": true
+    }
+  }
+}
