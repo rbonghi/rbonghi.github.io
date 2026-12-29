@@ -9,7 +9,7 @@ title: "rnext - Raffaello Bonghi"
 masthead_title: "rnext"
 subtitle: "Raffaello Bonghi"
 name: &name "Raffaello Bonghi"
-description: &description "Raffaello Bonghi's engineering portfolio: robotics, open-source software, electronics and 3D-printed sports equipment."
+description: &description "Raffaello Bonghi's engineering portfolio: robotics, Physical AI, open-source software, electronics and 3D-printed sports equipment."
 url: https://rnext.it
 repository: "rbonghi/rbonghi.github.io"
 teaser: /assets/images/intro.jpg
@@ -49,7 +49,7 @@ analytics:
 
 author:
   name        : "Raffaello Bonghi"
-  bio         : "I'm really into robotics and AI. In my free time, I enjoy working on robotics projects. I have a Ph.D. in Robotics and work as an automation engineer."
+  bio         : "I'm a robotics engineer with a PhD in Automation. I build robots like Panther and nanosaur and write open-source tools like jetson-stats."
   avatar      : "/assets/images/raffaello.jpg"
   links:
     - label: "LinkedIn"
