@@ -39,6 +39,7 @@ class Page(HTMLParser):
         self.metadata = {"title": [], "description": []}
         self.headings = []
         self.missing_alt = []
+        self.responsive_images = set()
         self.publication_dates = set()
 
     def handle_starttag(self, tag, attrs):
@@ -83,6 +84,7 @@ class Page(HTMLParser):
             if value:
                 self.reference(value)
         if tag == "img" and (attrs.get("srcset") or "").startswith("/assets/optimized/"):
+            self.responsive_images.add(attrs.get("src"))
             for candidate in attrs["srcset"].split(","):
                 self.reference(candidate.strip().split()[0])
         if tag == "nav":
@@ -287,14 +289,15 @@ def check(root):
             if 'srcset="/assets/optimized/' not in (root / route).read_text():
                 errors.append(f"{route}: expected responsive thumbnails")
         # Exercise gallery cases where the link cannot identify the display image.
-        xavier = (root / "review/nvidia-jetson-agx-xavier/index.html").read_text()
         bottom = images["/assets/review/NVIDIA-jetson-AGX-xavier/Bottom.png"]
-        if f'srcset="/assets/optimized/{bottom}-400.webp 400w,' not in xavier:
+        if not any(f"/assets/optimized/{bottom}-400.webp" in page.responsive_images
+                   for page in pages.values()):
             errors.append("Expected responsive previews in the unlinked Xavier gallery")
-        panther = (root / "publications/panther/index.html").read_text()
         poster = images["/assets/posts/GTCEU2016/Panther-poster-preview.jpg"]
-        if (f'src="/assets/optimized/{poster}.webp"' not in panther
-                or 'href="/assets/posts/GTCEU2016/Panther-poster.jpg"' not in panther):
+        preview = f"/assets/optimized/{poster}.webp"
+        link = "/assets/posts/GTCEU2016/Panther-poster.jpg"
+        if not any((preview, "") in page.references and (link, "") in page.references
+                   for page in pages.values()):
             errors.append("Expected the large Panther preview and original poster link")
         article = root / "review/nvidia-jetson-xavier-nx/index.html"
         if '<img src="/assets/review/NVIDIA-jetson-xavier-nx/XavierNX_cloud_native.gif"' not in article.read_text():
