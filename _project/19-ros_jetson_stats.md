@@ -7,6 +7,7 @@ classes: wide
 number: 2019
 link: https://github.com/rbonghi/ros_jetson_stats
 header:
+  og_image_alt: "ROS runtime monitor listing Jetson diagnostic values"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: https://github.com/rbonghi/ros_jetson_stats/raw/master/.github/runtime_monitor.gif

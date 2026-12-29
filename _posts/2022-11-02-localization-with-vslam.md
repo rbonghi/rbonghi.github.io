@@ -4,6 +4,7 @@ excerpt: "Isaac VSLAM ROS2 package performs stereo visual simultaneous localizat
 link: https://gateway.on24.com/wcc/experience/elitenvidiabrill/1407606/3998202/isaac-ros-webinar-series
 classes: wide
 header:
+  og_image_alt: "Visual odometry diagram showing tracked features and the camera view"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/webinars/isaacroswebinar.jpg

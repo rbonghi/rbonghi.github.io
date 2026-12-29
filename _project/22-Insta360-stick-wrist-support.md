@@ -7,6 +7,7 @@ classes: wide
 number: 2023
 link: https://makerworld.com/en/models/754438-insta360-stick-wrist-support
 header:
+  og_image_alt: "Assembled wrist strap for an Insta360 selfie stick"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/Insta360-stick-wrist-support/06-insta360-stick-wrist-assembled.jpg

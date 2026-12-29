@@ -3,6 +3,7 @@ title: "BSc in Automation and System Engineering"
 excerpt: "Design and Realization of an autonomous mobile platform"
 classes: wide
 header:
+  og_image_alt: "Raffaello Bonghi holding his red thesis in front of his face"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/Awards/BSc/RaffaelloBonghi_BSc.jpg

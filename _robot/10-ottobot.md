@@ -9,6 +9,7 @@ toc_label: "Tavola dei contenuti"
 toc_icon: "cog"
 toc_sticky: true
 header:
+  og_image_alt: "Dettaglio dell'elettronica sul telaio rosso di Ottobot"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/ottobot/ottobot.jpg

@@ -5,6 +5,7 @@ excerpt: "I made severals robot during my childhood, some of these was from maga
 permalink: /robot/magazines
 classes: wide
 header:
+  og_image_alt: "Orange and black Robozak humanoid robot"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/magazine/Panettone.jpg

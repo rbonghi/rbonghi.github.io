@@ -12,6 +12,7 @@ sort_order: reverse
 sidebar:
   - nav: "about"
 header:
+  og_image_alt: "The jtop terminal showing system resources on an NVIDIA Jetson"
   overlay_color: "#001"
   overlay_filter: "0.5"
   overlay_image: /assets/project/jetson-stats/jtop_header.png

@@ -9,6 +9,7 @@ toc_label: "Tavola dei contenuti"
 toc_icon: "cog"
 toc_sticky: true
 header:
+  og_image_alt: "Robot Explorer con telaio giallo e sensori laterali"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/explorer/explorer.jpg

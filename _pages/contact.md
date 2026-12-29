@@ -6,6 +6,7 @@ classes: wide
 sidebar:
   - nav: "about"
 header:
+  og_image_alt: "Raffaello Bonghi with a mobile robot and a laptop"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/robobusiness2015/03-people.jpg

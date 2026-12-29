@@ -4,6 +4,7 @@ excerpt: "How to use Husky robot on NVIDIA Isaac SIM and Isaac ROS"
 classes: wide
 link: https://developer.nvidia.com/blog/simulate-and-localize-a-husky-robot-with-nvidia-isaac/
 header:
+  og_image_alt: "Clearpath Husky robot fitted with sensors in a field"
   teaser: /assets/posts/NVIDIA/isaac-robotics-clearpath-husky-robot.jpg
 categories:
   - Publications

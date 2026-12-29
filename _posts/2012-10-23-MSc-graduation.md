@@ -3,6 +3,7 @@ title: "MSc in System and Control Engineering"
 excerpt: "An autonomous mobile platform in an Augmented reality environment"
 classes: wide
 header:
+  og_image_alt: "Master's thesis presentation projected in a lecture hall"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/Awards/MSc/RaffaelloBonghi_MSc.jpg

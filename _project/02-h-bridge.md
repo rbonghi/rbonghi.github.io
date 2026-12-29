@@ -10,6 +10,7 @@ toc_icon: "cog"
 toc_sticky: true
 number: 2008
 header:
+  og_image_alt: "Scheda del ponte H con morsetti blu sullo schema elettrico"
   teaser: /assets/project/h-bridge/H-Bridge2.jpg
 ---
 

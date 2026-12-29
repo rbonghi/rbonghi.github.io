@@ -3,6 +3,7 @@ title: "NVIDIA - University of Manchester"
 excerpt: "Robotics event at University of Manchester"
 classes: wide
 header:
+  og_image_alt: "Speaker presenting NVIDIA Isaac ROS beside a projection screen"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/2023-Uni-Manchester/NVIDIA-IsaacROS-presentation.jpg

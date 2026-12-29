@@ -5,6 +5,7 @@ excerpt: "My first homemade robot (2003)"
 permalink: /robot/zippy
 classes: wide
 header:
+  og_image_alt: "Zippy Explorer navigating between numbered obstacles"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/zippy/ZIPPY.jpg

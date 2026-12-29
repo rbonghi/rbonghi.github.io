@@ -4,6 +4,7 @@ excerpt: "How to use NVIDIA Isaac SIM and Isaac ROS running on NVIDIA Jetson"
 classes: wide
 link: https://developer.nvidia.com/blog/design-your-robot-on-hardware-in-the-loop-with-nvidia-jetson/
 header:
+  og_image_alt: "Simulation and 3D visualization windows showing a yellow vehicle"
   teaser: /assets/posts/NVIDIA/isaac_demo.gif
 categories:
   - Publications

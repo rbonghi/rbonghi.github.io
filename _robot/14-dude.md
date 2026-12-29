@@ -12,6 +12,7 @@ toc_label: "Table of Contents"
 toc_icon: "cog"
 toc_sticky: true
 header:
+  og_image_alt: "DUDE robot with a front-mounted stereo camera"
   teaser: /assets/robot/dude/dude.jpg
   overlay_image: /assets/robot/dude/dude_header.jpg
   actions:

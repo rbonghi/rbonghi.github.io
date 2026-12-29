@@ -7,6 +7,7 @@ classes: wide
 number: 2018
 link: https://www.thingiverse.com/thing:3208909
 header:
+  og_image_alt: "ZED stereo camera mounted above the Panther robot chassis"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/ZED-LIDAR/ZED-LIDAR-panther.jpg

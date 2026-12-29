@@ -3,6 +3,7 @@ locale: it-IT
 title: "Maker Learn - Hands-on nanosaur"
 excerpt: "(:it: in Italian) Come costruire un #nanosaur? Approfondimento su questo semplice robot"
 header:
+  og_image_alt: "Locandina del festival Maker Learn di Maker Faire Rome"
   teaser: /assets/posts/MFR/MF-Learn.jpg
   video:
     id: Pi5Xgs-MGAQ

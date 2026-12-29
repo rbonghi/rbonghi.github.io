@@ -8,6 +8,7 @@ sidebar:
   - nav: "about"
 taxonomy: Interview
 header:
+  og_image_alt: "A robotics presentation in a conference room"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/CDTI2019/Raffaello-02.jpg

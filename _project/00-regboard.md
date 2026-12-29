@@ -10,6 +10,7 @@ toc_icon: "cog"
 toc_sticky: true
 number: 2006
 header:
+  og_image_alt: "Scheda di alimentazione con bobina in rame e condensatore"
   teaser: /assets/project/regboard/regboard2_0.jpg
 ---
 

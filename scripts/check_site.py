@@ -74,7 +74,10 @@ class Page(HTMLParser):
         if self.in_head and tag == "meta":
             key = attrs.get("property") or attrs.get("name") or ""
             if key.startswith(("og:", "twitter:")):
-                self.social[key].append((attrs.get("content") or "").strip())
+                value = (attrs.get("content") or "").strip()
+                self.social[key].append(value)
+                if key == "og:image" and value:
+                    self.reference(value)
         if tag == "script" and attrs.get("src"):
             src = urlsplit(attrs["src"])
             if src.path.endswith("/adsbygoogle.js"):
@@ -155,6 +158,7 @@ def audit(pages, pagination):
     info = defaultdict(list)
     warnings = defaultdict(list)
     owners = defaultdict(list)
+    alt_images = defaultdict(set)
     for page in pages.values():
         if page.redirect:
             continue
@@ -174,11 +178,13 @@ def audit(pages, pagination):
                 warnings[f"missing, blank or duplicate {field}"].append(page.route)
         for value in page.social.get("og:image", []):
             image = urlsplit(value)
-            if image.hostname and image.hostname != "rnext.it":
+            for alt in page.social.get("og:image:alt", []):
+                alt_images[alt].add(value)
+            if image.hostname and image.hostname not in {"rnext.it", "www.rnext.it"}:
                 info["external sharing image"].append(page.route)
             elif not image.path.lower().endswith((".jpg", ".jpeg", ".png", ".gif", ".webp")):
                 warnings["unexpected sharing image format"].append(page.route)
-            if page.environment == "production" and image.scheme != "https":
+            if page.environment == "production" and (image.scheme != "https" or not image.hostname):
                 warnings["non-HTTPS sharing image"].append(page.route)
 
         h1_count = sum(level == 1 for level, _, _ in page.headings)
@@ -200,6 +206,10 @@ def audit(pages, pagination):
             previous = level
         for line in page.missing_alt:
             warnings["img without alt"].append(f"{page.route}:{line}")
+
+    for alt, images in alt_images.items():
+        if len(images) > 1:
+            warnings[f"same og:image:alt for different images ({alt})"].extend(sorted(images))
 
     for (field, _), routes in owners.items():
         if len(routes) < 2:

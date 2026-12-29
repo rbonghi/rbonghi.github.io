@@ -6,6 +6,7 @@ excerpt: "(:it: in Italian) This robot was bought to test my other minisumo robo
 permalink: /robot/blue-devil
 classes: wide
 header:
+  og_image_alt: "Blue Devil lungo il bordo bianco della pista di Robofesta"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/blue-devil/BlueDevil.jpg

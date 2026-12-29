@@ -2,6 +2,7 @@
 title: "seeed studio - reComputer J1020"
 excerpt: "A small NVIDIA Jetson Nano box, with a powerful carrier board"
 header:
+  og_image_alt: "Seeed Studio reComputer J1020 with the top cover removed"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/review/reComputerJ1020/seeedstudio-reComputerJ1020-open.jpg

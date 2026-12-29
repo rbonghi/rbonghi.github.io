@@ -4,6 +4,7 @@ excerpt: "IEEE Spectrum readers share how they’ve been staying productive with
 classes: wide
 link: https://spectrum.ieee.org/how-roboticists-and-robots-have-been-working-from-home
 header:
+  og_image_alt: "Raffaello Bonghi working on a tracked robot"
   teaser: /assets/posts/IEEE/raffaello-bonghi-s-robot.webp
 categories:
   - Interview

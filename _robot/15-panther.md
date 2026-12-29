@@ -12,6 +12,7 @@ redirect_from:
 link: https://rpanther.github.io/
 classes: wide
 header:
+  og_image_alt: "Panther tracked robot on rocky ground"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/panther/panther.jpg

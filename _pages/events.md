@@ -11,6 +11,7 @@ sidebar:
   - nav: "about"
 taxonomy: Events
 header:
+  og_image_alt: "Small wheeled robots on a demonstration mat at Maker Faire Rome"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/MFR/2021/05-MFR2021.jpg

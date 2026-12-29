@@ -3,6 +3,7 @@ title: "CDTI Interviews - Raffaello Bonghi"
 excerpt: "CDTI - Club Dirigenti Tecnologie d'Azienda"
 classes: wide
 header:
+  og_image_alt: "A robotics presentation in a conference room"
   teaser: /assets/posts/CDTI2019/Raffaello-02.jpg
   overlay_image: /assets/posts/CDTI2019/Raffaello-02.jpg
 categories:

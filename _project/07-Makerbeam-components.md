@@ -7,6 +7,7 @@ classes: wide
 number: 2015
 link: https://grabcad.com/library/makerbeam-components-1
 header:
+  og_image_alt: "Black structural beams joined at right angles"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/makerbeans/makerbeans.png

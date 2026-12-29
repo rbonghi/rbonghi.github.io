@@ -6,6 +6,7 @@ excerpt: "(:it: in Italian) Slider was my last experiment about minisumo robot. 
 permalink: /robot/slider
 classes: wide
 header:
+  og_image_alt: "Dettaglio della fila di sensori del robot Slider"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/robot/slider/slider.jpg

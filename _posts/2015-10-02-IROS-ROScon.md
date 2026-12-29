@@ -3,6 +3,7 @@ title: "IROS & ROScon 2015"
 excerpt: "International Conference IROS and ROScon 2015"
 classes: wide
 header:
+  og_image_alt: "ROSCon 2015 sign in Hamburg"
   teaser: /assets/posts/ROSCon2015/02-ROScon2015.jpg
 categories:
   - Events

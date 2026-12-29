@@ -5,6 +5,7 @@ redirect_from:
   - /jetson-nano-2gb/
   - /jetson-nano-2gb
 header:
+  og_image_alt: "Jetson Nano 2GB board with its box and pixelated sunglasses"
   teaser: /assets/review/NVIDIA-jetson-nano-2gb/Nano2Gb.jpg
 categories:
   - Review

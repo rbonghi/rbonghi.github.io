@@ -8,6 +8,7 @@ redirect_from:
 classes: wide
 link: https://nanosaur.ai/
 header:
+  og_image_alt: "Green nanosaur tracked robot on a waterfront railing"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: https://nanosaur.ai/assets/images/intro.jpg

@@ -7,6 +7,7 @@ classes: wide
 number: 2018
 link: https://www.thingiverse.com/thing:3209530
 header:
+  og_image_alt: "Jetson AGX Xavier board mounted on a black support"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/SimpleAGX/SupportAGXXavier.jpg

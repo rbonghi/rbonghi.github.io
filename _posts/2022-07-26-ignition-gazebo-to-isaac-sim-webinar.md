@@ -3,6 +3,7 @@ title: "Migrating ROS-Based robot simulations from Ignition Gazebo to NVIDIA Isa
 excerpt: "Thursday, August 4th, 2022: 8am - 9am PT | Migrating ROS-Based robot simulations from Ignition Gazebo to NVIDIA Isaac SIM"
 link: https://info.nvidia.com/ignition-gazebo-to-isaac-sim-webinar.html
 header:
+  og_image_alt: "Simulated mobile robot among stacks of boxes in a warehouse"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/webinars/IsaaacSIM-webinar1-16x9.png

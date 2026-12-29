@@ -5,6 +5,7 @@ excerpt: "You want to jump high, you need an handle for your acrobatics jump, li
 permalink: /sport/kiteboard-bigair-handle
 classes: wide
 header:
+  og_image_alt: "Printed big air handle between two kiteboard foot straps"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/sport/bigair/handle-bigair-v1.jpg

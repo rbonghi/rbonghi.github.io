@@ -5,6 +5,8 @@ classes: wide
 redirect_from:
   - /2017/03/pc-building/
 header:
+  og_image: /assets/posts/PC-assembly/components.jpg
+  og_image_alt: "Motherboard, graphics card and cooling fans laid out for assembly"
   teaser: /assets/review/NVIDIA-jetson-nano/jetson-nano.jpg
   video:
     id: z_0DZAqE0Kk

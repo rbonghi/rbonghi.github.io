@@ -7,6 +7,7 @@ classes: wide
 number: 2014
 link: https://github.com/rbonghi/maestro_node
 header:
+  og_image_alt: "Pololu Maestro servo controller with USB connector and pin headers"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/ros_maestro/maestro_pololu.jpg

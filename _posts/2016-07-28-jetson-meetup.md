@@ -3,6 +3,7 @@ title: "Jetson meet-up - Japan"
 excerpt: "Jetson meet-up - Japan"
 classes: wide
 header:
+  og_image_alt: "A speaker beside two screens at a Jetson meetup"
   teaser: /assets/posts/2016-japan-meetup/01-jetson-meetup.jpg
 categories:
   - Events

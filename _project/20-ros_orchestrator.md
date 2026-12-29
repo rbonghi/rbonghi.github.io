@@ -7,6 +7,7 @@ classes: wide
 number: 2020
 link: https://github.com/rbonghi/ros_orchestrator
 header:
+  og_image_alt: "Turtles resting on a log in the water"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/ros_orchestrator/ros_orchestrator.png

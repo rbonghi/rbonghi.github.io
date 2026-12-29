@@ -8,6 +8,7 @@ classes: wide
 number: 2018
 # link: https://github.com/rbonghi/jetson_stats
 header:
+  og_image_alt: "The jtop terminal showing system resources on an NVIDIA Jetson"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/project/jetson-stats/jtop_header.png

@@ -5,6 +5,7 @@ classes: wide
 categories:
   - Events
 header:
+  og_image_alt: "Fifth ROS Developers Day announcement for June 2022"
   video:
     id: V5qOOWkkpww
     provider: youtube

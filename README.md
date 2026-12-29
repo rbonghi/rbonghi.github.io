@@ -102,6 +102,20 @@ For non-redirect HTML pages, the audit reports three levels:
   descriptions shared only by generated pagination pages. Unexpected jumps
   remain warnings. Line numbers refer to generated HTML.
 
+## Sharing previews
+
+Set `header.og_image_alt` in the page language when adding an image.
+Minimal Mistakes selects the first available header field in this order:
+`og_image`, `overlay_image`, `image`, `teaser`. Use `og_image` to override the
+social preview without changing the visible page. Pages without a picture
+use the site portrait and name. The theme also inherits the site name as
+alt text if a custom picture has no description.
+
+The audit checks Open Graph title, description, URL, image and alt text,
+plus the Twitter card type. It warns about missing, blank or repeated tags,
+alt text shared by different images and non-HTTPS production images.
+Missing local image files fail the build. Check external images manually.
+
 ## Images in pull requests
 
 Add originals under `assets/` and use the normal Markdown, figure, gallery

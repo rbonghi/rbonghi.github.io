@@ -2,6 +2,7 @@
 title: "NVIDIA Jetson TX1"
 excerpt: "The Jetson TX1 is a new board in NVIDIA embedded board family. This new board has new performance oriented for robotics application, drones, and other. In fact, this board has a compact form factor in only 50mm x 90mm."
 header:
+  og_image_alt: "Jetson TX1 on a workbench between a multimeter and an oscilloscope"
   teaser: /assets/review/NVIDIA-jetson-tx1/jetsonTX1.jpg
 categories:
   - Review

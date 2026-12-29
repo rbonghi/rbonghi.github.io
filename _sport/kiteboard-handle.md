@@ -5,6 +5,7 @@ excerpt: "You don't like the default handle, I made a set of personalized handle
 permalink: /sport/kiteboard-handle
 classes: wide
 header:
+  og_image_alt: "Black and orange handle on an RRD kiteboard"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/sport/handle/handle-rrd.jpg

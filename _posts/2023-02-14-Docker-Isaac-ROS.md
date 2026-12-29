@@ -4,6 +4,7 @@ excerpt: "How to build your workstation and your NVIDIA Jetson Isaac ROS. Starti
 link: https://gateway.on24.com/wcc/experience/elitenvidiabrill/1407606/3998202/isaac-ros-webinar-series
 classes: wide
 header:
+  og_image_alt: "Logos of robotics and development tools including ROS 2 and Docker"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/webinars/IsaacRoboticsPromoPackIsaacROSWebinarDevOpsTopic.jpg

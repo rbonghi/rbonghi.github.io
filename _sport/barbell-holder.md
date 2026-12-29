@@ -6,6 +6,7 @@ permalink: /sport/water-bottle-barbell-holder
 classes: wide
 link: https://makerworld.com/en/models/848206-water-bottle-barbell-holder
 header:
+  og_image_alt: "Water bottle suspended from a barbell by a printed holder"
   overlay_color: "#000"
   overlay_filter: "0.5"
   teaser: /assets/sport/barbell-holder/water-bottle-barbell-holder-cover.jpg

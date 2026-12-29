@@ -10,6 +10,7 @@ sidebar:
   - nav: "about"
 taxonomy: Publications
 header:
+  og_image_alt: "Research poster showing the Panther tracked robot and its components"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/GTCEU2016/panther.jpg

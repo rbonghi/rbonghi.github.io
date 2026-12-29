@@ -3,6 +3,7 @@ title: "nanosaur finalist on Best ROS robot 2022"
 excerpt: "nanosaur finalist on Best ROS robot 2022"
 classes: wide
 header:
+  og_image_alt: "Finalists for the 2022 Best ROS Robot award, including nanosaur"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/posts/nanosaur-finalist-2022.jpg

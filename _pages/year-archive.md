@@ -8,6 +8,7 @@ layout: posts
 author_profile: true
 classes: wide
 header:
+  og_image_alt: "The Colosseum in Rome under a blue sky"
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/images/Colosseum-panorama.jpg
