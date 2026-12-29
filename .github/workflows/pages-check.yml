@@ -49,6 +49,40 @@ jobs:
           bundle exec jekyll build --safe --config _config.yml,_config.dev.yml --destination "$RUNNER_TEMP/preview"
           python3 scripts/check_site.py "$RUNNER_TEMP/preview"
 
+      - name: Measure browser image selection
+        run: |
+          npm install --prefix "$RUNNER_TEMP/images" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          export NODE_PATH="$RUNNER_TEMP/images/node_modules"
+          curl -fsSL https://raw.githubusercontent.com/rbonghi/rbonghi.github.io/860db7987083137e2d305b7478222b824d8c0bbb/scripts/image_baseline.cjs > "$RUNNER_TEMP/probe.cjs"
+          python3 -m http.server 4000 --bind 127.0.0.1 --directory _site >/dev/null 2>&1 &
+          trap 'kill $!' EXIT
+          timeout 180 node "$RUNNER_TEMP/probe.cjs"
+          node <<'JS'
+          const {chromium} = require('playwright-core');
+          (async () => {
+            const b = await chromium.launch({channel:'chrome'});
+            try {
+              for (const width of [390, 1440]) {
+                const p = await b.newPage({viewport:{width,height:900},deviceScaleFactor:width===390?3:1,isMobile:width===390});
+                await p.route('**/*', r=>r.request().url().startsWith('http://127.0.0.1:4000/')?r.continue():r.abort());
+                for(const path of ['/sport/', '/project/', '/robot/arvi.html']) {
+                  await p.goto('http://127.0.0.1:4000'+path);
+                  const selections=await p.evaluate(async()=>{
+                    const rows=[];
+                    for (const img of document.querySelectorAll('img[srcset*="-400.webp"]')) {
+                      img.scrollIntoView();
+                      await img.decode();
+                      const {width:w,height:h}=img.getBoundingClientRect();
+                      rows.push([Math.round(w), Math.round(h),img.currentSrc.slice(-9),Math.round(100*Math.abs(w/h*img.naturalHeight/img.naturalWidth-1))]);
+                    }
+                    return rows;
+                  });
+                  console.log('SIZES',width,path,JSON.stringify(selections));
+                }
+              }
+            } finally {await b.close()}
+          })();
+          JS
       - name: Pass tested copies to the PR branch
         if: steps.images.outputs.changed == 'true'
         run: |

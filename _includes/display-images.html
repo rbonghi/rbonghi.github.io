@@ -12,14 +12,25 @@
     {%- assign extension = path | split: '.' | last | downcase -%}
     {%- assign first_char = id | slice: 0 -%}
     {{- include.prefix -}}
-    {%- assign result = piece -%}
+    {%- assign display = path -%}
     {%- if id and first_char != '-' -%}
       {%- if extension != 'gif' or teaser -%}
         {%- assign display = '/assets/optimized/' | append: id | append: '.webp' -%}
-        {%- assign result = piece | replace_first: path, display -%}
       {%- endif -%}
     {%- endif -%}
-    {{- result -}}
+    {%- assign hash = id | remove_first: '-' -%}
+    {%- assign thumb = site.data.images.thumbnails[hash] -%}
+    {%- assign link = 'a href="' | append: path | append: '"' -%}
+    {%- if thumb and include.quote == '"' -%}
+      {%- if teaser or tail contains link -%}
+        {%- assign base = '/assets/optimized/' | append: hash -%}
+        {%- capture candidates -%}
+          {{- base -}}-400.webp 400w, {% if thumb.large %}{{ base }}-800.webp 800w{% else %}{{ display }} {{ thumb.fallbackWidth }}w{% endif %}
+        {%- endcapture -%}
+        {%- capture display -%}{{ base }}-400.webp" srcset="{{ candidates }}" sizes="auto, 100vw" width="400" height="{{ thumb.height }}" loading="lazy" decoding="async{%- endcapture -%}
+      {%- endif -%}
+    {%- endif -%}
+    {{- piece | replace_first: path, display -}}
   {%- endif -%}
   {%- assign tail = piece | strip | split: '<' | last -%}
   {%- assign teaser = false -%}
