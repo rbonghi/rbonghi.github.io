@@ -286,6 +286,16 @@ def check(root):
         for route in ("sport/index.html", "robot/arvi.html"):
             if 'srcset="/assets/optimized/' not in (root / route).read_text():
                 errors.append(f"{route}: expected responsive thumbnails")
+        # Exercise gallery cases where the link cannot identify the display image.
+        xavier = (root / "review/nvidia-jetson-agx-xavier/index.html").read_text()
+        bottom = images["/assets/review/NVIDIA-jetson-AGX-xavier/Bottom.png"]
+        if f'srcset="/assets/optimized/{bottom}-400.webp 400w,' not in xavier:
+            errors.append("Expected responsive previews in the unlinked Xavier gallery")
+        panther = (root / "publications/panther/index.html").read_text()
+        poster = images["/assets/posts/GTCEU2016/Panther-poster-preview.jpg"]
+        if (f'src="/assets/optimized/{poster}.webp"' not in panther
+                or 'href="/assets/posts/GTCEU2016/Panther-poster.jpg"' not in panther):
+            errors.append("Expected the large Panther preview and original poster link")
         article = root / "review/nvidia-jetson-xavier-nx/index.html"
         if '<img src="/assets/review/NVIDIA-jetson-xavier-nx/XavierNX_cloud_native.gif"' not in article.read_text():
             errors.append("Expected original GIF in Xavier NX article")

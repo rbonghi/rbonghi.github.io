@@ -109,11 +109,17 @@ sources share one file. Delete the index before a full re-encode after
 changing quality settings. Reserve `assets/optimized/` for generated files.
 
 The default layout selects WebP for local image sources and hero backgrounds.
-For JPEG and PNG grid teasers and linked gallery images, the generator checks
+For JPEG and PNG grid teasers and gallery images, the generator checks
 `teaser` and `image_path` fields in Markdown, HTML and the site configuration.
 When the display file is at least 100 kB, it tries 400 and 800 pixel previews
 and keeps only copies saving at least 10%. The browser selects a size based on
-the rendered width and screen density. Click a gallery image for the original.
+the rendered width and screen density.
+
+The local Minimal Mistakes gallery include uses the same image source helper
+as grid teasers. A gallery with two or more images can use previews with or
+without links. Single images keep their large display copy. Each original
+`url` remains the link target, even when it differs from `image_path`.
+Existing named galleries, layout overrides and captions work as before.
 
 JPEG copies are at most 1920 pixels wide. Full-size PNG copies use lossless encoding.
 Only grid teasers use still GIF posters. Article animations, external URLs,
