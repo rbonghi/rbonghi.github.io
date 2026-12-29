@@ -59,7 +59,12 @@ jobs:
         if: steps.media.outputs.changed == 'true'
         run: |
           # Never copy unrelated changes from the merge base to the PR.
-          git diff --quiet HEAD^2 HEAD -- . || {
+          inputs=(assets _data/images.json scripts/optimize-images.cjs)
+          # Only icon updates depend on the entire rendered site.
+          if ! git diff --cached --quiet -- assets/icons.css; then
+            inputs=(.)
+          fi
+          git diff --quiet HEAD^2 HEAD -- "${inputs[@]}" || {
             echo 'Update your branch from the base before saving generated assets.'
             exit 1
           }

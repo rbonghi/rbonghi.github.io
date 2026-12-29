@@ -38,6 +38,7 @@ class Page(HTMLParser):
         self.video_errors = []
         self.redirect = False
         self.in_head = self.in_title = False
+        self.icon_styles = []
         self.metadata = {"title": [], "description": []}
         self.headings = []
         self.missing_alt = []
@@ -53,6 +54,10 @@ class Page(HTMLParser):
             self.publication_dates.add(attrs.get("datetime"))
         if tag == "head":
             self.in_head = True
+        elif self.in_head and tag == "link":
+            href = attrs.get("href") or ""
+            if "fontawesome" in href or href == "/assets/icons.css":
+                self.icon_styles.append(href)
         elif self.in_head and tag == "title":
             self.in_title = True
             self.metadata["title"].append("")
@@ -243,10 +248,7 @@ def check(root):
         if name.endswith(".html"):
             route = "/" + name
             page = Page(route.removesuffix("/index.html") + "/" if route.endswith("/index.html") else route)
-            html = (root / name).read_text(encoding="utf-8")
-            if "cdn.jsdelivr.net/npm/@fortawesome/" in html:
-                errors.append(f"{name}: theme still loads remote icons")
-            page.feed(html)
+            page.feed((root / name).read_text(encoding="utf-8"))
             pages[name] = page
 
     # Use the actual build, even when the shell no longer has JEKYLL_ENV set.
@@ -265,8 +267,9 @@ def check(root):
 
     for name, page in pages.items():
         errors.extend(f"{name}: {error}" for error in page.video_errors)
-        if not page.redirect and ("/assets/icons.css", "") not in page.references:
-            errors.append(f"{name}: missing local icon stylesheet")
+        # The theme has one preload and a fallback for browsers without JS.
+        if not page.redirect and page.icon_styles != ["/assets/icons.css"] * 2:
+            errors.append(f"{name}: unexpected icon stylesheets {page.icon_styles}")
         if page.youtube and ("/assets/js/youtube.js", "") not in page.references:
             errors.append(f"{name}: missing YouTube activation script")
         for video in page.youtube:
