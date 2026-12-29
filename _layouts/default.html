@@ -13,7 +13,9 @@
 -->
 <html lang="{{ page.locale | default: site.locale | slice: 0,2 | default: "en" }}" class="no-js" data-build="{{ jekyll.environment | escape }}">
   <head>
-    {% include head.html locale=page.locale %}
+    {% capture theme_head %}{% include head.html locale=page.locale %}{% endcapture %}
+    {% assign icons = '/assets/icons.css' | relative_url %}
+    {{ theme_head | replace: 'https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css', icons }}
     <!-- Google Tag Manager -->
     {% if jekyll.environment == 'production' and site.analytics.provider and page.analytics != false %}
       <script>

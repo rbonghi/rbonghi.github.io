@@ -243,7 +243,10 @@ def check(root):
         if name.endswith(".html"):
             route = "/" + name
             page = Page(route.removesuffix("/index.html") + "/" if route.endswith("/index.html") else route)
-            page.feed((root / name).read_text(encoding="utf-8"))
+            html = (root / name).read_text(encoding="utf-8")
+            if "cdn.jsdelivr.net/npm/@fortawesome/" in html:
+                errors.append(f"{name}: theme still loads remote icons")
+            page.feed(html)
             pages[name] = page
 
     # Use the actual build, even when the shell no longer has JEKYLL_ENV set.
@@ -262,6 +265,8 @@ def check(root):
 
     for name, page in pages.items():
         errors.extend(f"{name}: {error}" for error in page.video_errors)
+        if not page.redirect and ("/assets/icons.css", "") not in page.references:
+            errors.append(f"{name}: missing local icon stylesheet")
         if page.youtube and ("/assets/js/youtube.js", "") not in page.references:
             errors.append(f"{name}: missing YouTube activation script")
         for video in page.youtube:

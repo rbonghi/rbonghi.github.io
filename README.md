@@ -102,6 +102,29 @@ For non-redirect HTML pages, the audit reports three levels:
   descriptions shared only by generated pagination pages. Unexpected jumps
   remain warnings. Line numbers refer to generated HTML.
 
+## Icons in pull requests
+
+Use the theme's existing icon classes, for example `fab fa-x-twitter`.
+The PR check collects icons from rendered HTML and the theme's JavaScript,
+including copy buttons. It generates `assets/icons.css` with local SVG masks
+and checks that the preview uses the same icons. The layout replaces the
+theme's Font Awesome URL in both its preload and its no-script fallback.
+Normal builds use the checked-in CSS without installing icon tools.
+
+Wait for the generated assets commit on same-repository PRs. For a fork,
+run these commands after a full production build, then rebuild and check:
+
+```sh
+tools_dir=$(mktemp -d)
+npm install --prefix "$tools_dir" --ignore-scripts --no-audit --no-fund @fortawesome/fontawesome-free@7.3.1
+python3 scripts/icons.py _site "$tools_dir/node_modules/@fortawesome/fontawesome-free" --write
+git add assets/icons.css
+```
+
+[Font Awesome Free](https://fontawesome.com/) icons by Fonticons, Inc.
+are adapted as CSS masks under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+When upgrading the theme, check its stylesheet URL and dynamic icons again.
+
 ## Images in pull requests
 
 Add originals under `assets/` and use the normal Markdown, figure, gallery
