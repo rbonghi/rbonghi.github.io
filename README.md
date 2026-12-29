@@ -112,7 +112,7 @@ use the site portrait and name. The theme also inherits the site name as
 alt text if a custom picture has no description.
 
 The audit checks Open Graph title, description, URL, image and alt text,
-plus the Twitter card type. It warns about missing, blank or repeated tags,
+plus the X Cards type (`twitter:card`). It warns about missing, blank or repeated tags,
 alt text shared by different images and non-HTTPS production images.
 Missing local image files fail the build. Check external images manually.
 
