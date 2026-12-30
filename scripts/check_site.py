@@ -390,6 +390,28 @@ def check(root):
     if not archived or len(archived) != len(set(archived)):
         errors.append("Empty or duplicate Posts archive")
 
+    # The related grid uses the theme's permalink for each suggested post.
+    article_urls = set(archived)
+    groups = set()
+    for route in archived:
+        suggestions = read(route).posts
+        if not suggestions:
+            continue
+        if len(suggestions) > 4 or len(set(suggestions)) != len(suggestions):
+            errors.append(f"{route}: too many or duplicate related posts")
+        if route in suggestions or not set(suggestions) <= article_urls:
+            errors.append(f"{route}: invalid related posts {suggestions}")
+        groups.add(tuple(suggestions))
+    print(f"Related reading: {len(groups)} distinct non-empty groups across {len(archived)} posts")
+    for route, first in [
+        ("/review/nvidia-jetson-tx2/", "/review/e-con-systems-e-cam31_tx2/"),
+        ("/tech/che-nome-dare-robot/", "/publications/robot-explorer/"),
+    ]:
+        if read(route).posts[:1] != [first]:
+            errors.append(f"{route}: expected {first} as the first related post")
+    if "/review/nvidia-jetson-xavier-nx-unboxing/" not in read("/review/nvidia-jetson-xavier-nx/").posts:
+        errors.append("Expected the Xavier NX review to suggest the unboxing")
+
     # Posts are the only pages eligible for the manual banner.
     posts = set(archived) if environment == "production" else set()
     for name, page in pages.items():

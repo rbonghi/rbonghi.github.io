@@ -13,6 +13,9 @@ toc_label: "Tavola dei contenuti"
 toc_sticky: true
 redirect_from:
   - /2008/11/che-nome-da-dare-al-robot/
+related_urls:
+  - /publications/robot-explorer/
+  - /publications/robot-minisumo/
 categories:
   - Tech
 tags:

@@ -2,6 +2,11 @@
 title: "Hands-on Isaac ROS Visual SLAM with Nanosaur"
 excerpt: "ROS Developer Day 2022 (By Raffaello Bonghi, Developer Relations manager AI & Robotics - NVIDIA)"
 classes: wide
+related_urls:
+  - /interview/nanosaur-deep-dive/
+  - /interview/NVIDIA-Office-Hours-visual-slam/
+  - /events/localization-with-vslam/
+  - /interview/MakerLearn-nanosaur/
 categories:
   - Events
 header:

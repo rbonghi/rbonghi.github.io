@@ -1,0 +1,60 @@
+{%- assign locale = include.locale | default: site.locale -%}
+{%- assign visible = site.posts | where_exp: "item", "item.hidden != true" -%}
+{%- assign selected = "" | split: "," -%}
+{%- for url in page.related_urls -%}
+  {%- assign match = visible | where: "url", url | first -%}
+  {%- if match and url != page.url -%}
+    {%- unless selected contains url -%}
+      {%- assign selected = selected | push: url -%}
+    {%- endunless -%}
+  {%- endif -%}
+  {%- if selected.size == 4 -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+
+{%- if selected.size < 4 -%}
+  {%- assign terms = "tx1 tx2 nano xavier nanosaur camera slam localization" | split: " " -%}
+  {%- assign words = page.title | downcase | replace: "cameras", "camera" | replace: "vslam", "slam" | replace: "_", "-" | slugify | split: "-" | uniq -%}
+  {%- assign broad = site.posts.size | divided_by: 5 -%}
+  {%- assign specific = site.posts.size | divided_by: 10 -%}
+  {%- assign ranked = "" | split: "," -%}
+  {%- for item in visible -%}
+    {%- if item.url == page.url or selected contains item.url -%}{%- continue -%}{%- endif -%}
+    {%- assign score = 0 -%}
+    {%- assign other = item.title | downcase | replace: "cameras", "camera" | replace: "vslam", "slam" | replace: "_", "-" | slugify | split: "-" | uniq -%}
+    {%- for word in words -%}
+      {%- if terms contains word and other contains word -%}
+        {%- assign score = score | plus: 6 -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for tag in page.tags -%}
+      {%- if item.tags contains tag and site.tags[tag].size <= broad -%}
+        {%- assign score = score | plus: 2 -%}
+        {%- if site.tags[tag].size <= specific -%}{%- assign score = score | plus: 1 -%}{%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if score == 0 -%}{%- continue -%}{%- endif -%}
+    {%- if item.categories == page.categories -%}{%- assign score = score | plus: 1 -%}{%- endif -%}
+    {% comment %}Sort by score, then newest first. Liquid sorts strings lexicographically.{% endcomment %}
+    {%- capture key -%}{{ score | plus: 1000 }}|{{ item.date | date: "%Y%m%d%H%M%S" }}|{{ item.url }}{%- endcapture -%}
+    {%- assign ranked = ranked | push: key -%}
+  {%- endfor -%}
+  {%- assign ranked = ranked | sort | reverse -%}
+  {%- for key in ranked -%}
+    {%- assign url = key | split: "|" | last -%}
+    {%- assign selected = selected | push: url -%}
+    {%- if selected.size == 4 -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+
+{% if selected.size > 0 %}
+  <div class="page__related">
+    {% include before-related.html %}
+    <h2 class="page__related-title">{{ site.data.ui-text[locale].related_label | default: "You May Also Enjoy" }}</h2>
+    <div class="grid__wrapper">
+      {% for url in selected %}
+        {% assign post = visible | where: "url", url | first %}
+        {% include archive-single.html locale=locale type="grid" %}
+      {% endfor %}
+    </div>
+  </div>
+{% endif %}
