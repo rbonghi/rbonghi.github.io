@@ -36,6 +36,9 @@ These instructions apply throughout the repository.
 
 ## Review accuracy
 
+- Check internal links against Jekyll's generated routes. A dated file in `_posts/` can serve a URL with no matching source directory. With this site's `/:categories/:title/` pattern, posts in `Events` and `Publications` can generate URLs such as `/events/localization-with-vslam/` and `/publications/robot-minisumo/`. The archive URLs `/events/` and `/publications/` come from explicit permalinks in `_pages/events.md` and `_pages/pubblications.md`, respectively. Check explicit permalinks, slugs, collection settings and redirects before suggesting a URL change.
+- Do not report a 404 based only on source filenames or category capitalization. Cite the exact failing href and evidence from the PR build or the relevant routing rules. The Pages check runs `scripts/check_site.py` on both builds to validate local targets and fragments. The live sitemap can corroborate existing routes but cannot verify unpublished changes.
+
 - Trace Liquid includes through local overrides and the upstream Minimal Mistakes theme. A missing local copy does not mean the include is missing.
 - For SEO or accessibility findings, check the generated HTML and relevant test assertions for the current commit. Cite the affected route and expected versus observed behavior.
 - If the output or upstream implementation cannot be verified, label the concern as unverified. A passing build alone does not disprove an issue outside test coverage.
