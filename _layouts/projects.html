@@ -21,7 +21,10 @@ layout: archive
         {% if post.excerpt %}
           <p class="archive__item-excerpt p-summary" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>
         {% endif %}
-        {% if post.link %}
+        {% comment %}Only the primary link belongs on the card. Header actions include sponsorship and page navigation.{% endcomment %}
+        {% assign https_prefix = post.link | slice: 0, 8 | downcase %}
+        {% assign http_prefix = post.link | slice: 0, 7 | downcase %}
+        {% if https_prefix == 'https://' or http_prefix == 'http://' %}
           {% assign host = post.link | split: '/' | slice: 2, 1 | first | remove_first: 'www.' %}
           {% case host %}
             {% when 'github.com' %}{% assign platform = 'GitHub' %}

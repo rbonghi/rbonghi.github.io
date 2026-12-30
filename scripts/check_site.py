@@ -254,11 +254,16 @@ def check_collection_dates(root, pages, errors):
             if not page:
                 errors.append(f"{source}: missing page at {route}")
                 continue
-            expected.append(route + "/")
-            if collection == "_project":
+            hidden = re.search(r"^hidden:[ \t]+true[ \t]*(?:#.*)?$", header, re.M | re.I)
+            if not hidden:
+                expected.append(route + "/")
+            if collection == "_project" and not hidden:
                 resource = re.search(r"^link:[ \t]+['\"]?([^\s'\"]+)", header, re.M)
                 if resource:
-                    resources.append(resource[1])
+                    if not re.match(r"^https?://[^/\s?#]+", resource[1], re.I):
+                        errors.append(f"{source}: expected an HTTP or HTTPS project link")
+                    else:
+                        resources.append(resource[1])
             dates = dict(re.findall(r"^(date|last_modified_at):[ \t]+['\"]?(\d{4}-\d\d-\d\d)\b", header, re.M))
             if "date" not in dates:
                 errors.append(f"{source}: missing explicit publication date")
