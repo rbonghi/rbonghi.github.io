@@ -2,13 +2,9 @@
 title: Projects
 description: "My hardware and software projects include motor control boards, jetson-stats and ROS tools."
 excerpt: "Not only robotics! My project collection in this page."
-layout: collection
+layout: projects
 permalink: /project/
-collection: project
-entries_layout: grid
-sort_by: path
 classes: wide
-sort_order: reverse
 sidebar:
   - nav: "about"
 header:
