@@ -1,8 +1,8 @@
 ---
 layout: splash
 title: "Robotics, Software & Product Design"
-excerpt: "Raffaello Bonghi's robots, open-source software for NVIDIA Jetson and 3D-printed accessories for kitesurfing and CrossFit."
-tagline: "I'm Raffaello Bonghi, a robotics engineer who loves building things, from autonomous robots to kitesurfing gear."
+excerpt: "Raffaello Bonghi's work in robotics and Physical AI, open-source tools for NVIDIA Jetson and 3D-printed gear for kitesurfing and CrossFit."
+tagline: "I'm Raffaello Bonghi, a robotics engineer. I build mobile robots, write open-source software and design my own kitesurfing gear."
 header:
   og_image_alt: "Raffaello Bonghi at Maker Faire Rome with the exhibition floor behind him"
   overlay_color: "#000"
@@ -19,11 +19,13 @@ intro:
   - excerpt: |-
       👋 **Ciao, I'm Raffaello!**
 
-      I grew up in Rome 🛵 and now live in Manchester, England. I was building [robots](/robot/) long before I studied automation and robotics at [Sapienza University of Rome and Université Paris-Sud](/raffaello-bonghi).
+      I grew up in Rome 🛵 and now live in Manchester, England. I built my first [robots](/robot/) as a teenager, long before I started my [PhD in Automation](/raffaello-bonghi/#education).
+
+      How does a robot know where it is just by looking around? That's one of the questions I work on in Physical AI. Here's how [visual localization works on Jetson](/events/localization-with-vslam/).
 
       When I'm not working on my [open-source projects](/project/), you'll often find me kitesurfing or training at the CrossFit gym. Sometimes a day on the water sends me straight back to the 3D printer to make [something for my kiteboard](/sport/).
 
-      I write about my projects here, including the bits that didn't go to plan.
+      I write about my projects here, including the bits that didn't go to plan. You can also read about [what I do for work](/raffaello-bonghi/#current-work).
 feature_row:
   - image_path: https://nanosaur.ai/assets/images/intro.jpg
     alt: "nanosaur"

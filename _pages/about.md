@@ -1,6 +1,6 @@
 ---
 title: Raffaello Bonghi, PhD
-excerpt: "_**[NVIDIA  - Technical Marketing Engineer - AI & Robotics](#experience)**_<br/>_**[Ph.D. in Automation Engineering](#education)**_"
+excerpt: "I'm a robotics engineer from Rome. I work on Physical AI, build mobile robots and develop open-source tools for other engineers."
 permalink: /raffaello-bonghi/
 redirect_from:
   - /raffaello-bonghi/experience/
@@ -30,32 +30,33 @@ soloingegneria:
   - image_path: "/assets/websites/soloingegneria/website.jpg"
 ---
 
-Hello! Are you browsing here?
+Ciao, I'm Raffaello. I grew up in Rome and now live in Manchester. As a teenager I studied Greek and Latin at school and spent my evenings tinkering with electronics. I even took apart the family TV to see how it worked.
 
-**Let me present!**
+My first robotics competitions were in [minisumo](/publications/robot-minisumo/). My robot had to find its opponent and push it out of the ring without driving over the edge itself. [Dark-Blade](/robot/dark-blade) was the last minisumo robot I built.
 
-I'm **Raffaello Bonghi** an 🇮🇹 **Italian** enthusiastic 🤖 **robotics** engineer, born in the eternal city of 🛵 **Rome** and now I'm living in 🇬🇧 England.
+I went on to study automation at Sapienza University of Rome and Université Paris-Sud. My [PhD research](#2012-2016---phd-in-automation) focused on control systems for mobile robots.
 
-I studied systems automation and design and mobile platform implementation at the Sapienza University of Rome and Universite Paris-Sud (where I made my [**PhD**](#2012-2016---phd-in-automation)). But my passion for robots stems from my teens. I'd take apart everything, including the family TV, to see how things worked. Studying Greek and Latin by day (In Italy you can choose "Classic" studies) and electronics at night soon I built robots and entered competitions.
+## From minisumo to Physical AI
 
-For a youth robotics club, I created a [minisumo](/publications/robot-minisumo/) robot ([Dark-Blade](/robot/dark-blade) was my last one) with wheels to do battle in contests, similar to sumo wrestling events. Robots spot their enemy and fight, and his minisumo won.
+In the minisumo ring, the edge was a line on the floor. Outside the ring, how does a robot tell how far it's moved or recognize a place it's visited before? That's one part of Physical AI I work on. In [this session on visual localization](/events/localization-with-vslam/), I explore how a robot can use stereo cameras to track its movement and map its surroundings.
 
-As my robot-building skills developed and my university studies were enhancement me, I sought out to share all my knowledge online, making new [**robots**](/robot/) such as:
+I've built [robots](/robot/) at very different scales. [Panther](https://rpanther.github.io/) is a tracked robot with a stereo camera. [nanosaur](https://nanosaur.ai/) is a tiny dinosaur you can 3D print and build yourself.
 
-* 🦕 [nanosaur](https://nanosaur.ai/)
-* 🐆 [Panther](https://rpanther.github.io/)
+I also write [open-source software](/project/). If you run `jtop` to see what's happening on your Jetson, you're using my [jetson-stats](https://github.com/rbonghi/jetson_stats) project. Other tools I've built include [ros-jetson-stats](https://github.com/rbonghi/ros_jetson_stats), [roboteq-control](https://github.com/rbonghi/roboteq_control) and [jetson-easy](https://github.com/rbonghi/jetson_easy).
 
-During my last years I made [**open-source projects**](/project/), below the most popular:
+When I'm away from the workbench, I'm usually kitesurfing or training at the gym. Sometimes I come back with [a part I want to design and print](/sport/).
 
-* 📊 [jetson-stats](https://github.com/rbonghi/jetson_stats) - [ros-jetson-stats](https://github.com/rbonghi/ros_jetson_stats)
-* ⚙️ [roboteq-control](https://github.com/rbonghi/roboteq_control)
-* 🔩 [jetson-easy](https://github.com/rbonghi/jetson_easy)
+## Current work
 
-Below my professional 💼 [Experience](#experience), 👨‍🎓 [Education](#education), 🏆 [Awards](#awards) and my [Volunteering](#volunteering).
+I'm a **Technical Marketing Engineer in AI and Robotics at NVIDIA**. I help developers use Isaac ROS and Isaac Sim through demos, technical articles and live Q&A sessions.
+
+On Rnext I share my own projects and opinions.
+
+[Experience](#experience) · [Education](#education) · [Awards](#awards) · [Volunteering](#volunteering)
 
 ## Experience
 
-For my full resume watch my profile on [LinkedIn](https://www.linkedin.com/in/raffaello-bonghi/){: .btn .btn--info .btn--large}
+For my full résumé, see [LinkedIn](https://www.linkedin.com/in/raffaello-bonghi/){: .btn .btn--info .btn--large}
 
 ### 2021 Mar - NOW - NVIDIA
 
@@ -64,17 +65,13 @@ For my full resume watch my profile on [LinkedIn](https://www.linkedin.com/in/ra
 
 #### 2022 Apr - NOW - Technical Marketing Engineer - AI & Robotics
 
-Technical support for companies, marketing and new NVIDIA products on robotics & AI
-
-* Support the Developer community to use Isaac ROS packages
-  * Managing and active support all developers on the [NVIDIA Isaac ROS forum](https://forums.developer.nvidia.com/c/agx-autonomous-machines/isaac/isaac-ros/600)
-  * Managin and drive the [NVIDIA Isaac ROS Office Hours](https://www.youtube.com/playlist?list=PL3jK4xNnlCVePQFJ9zVOvMofngfK49xki)
-  * [NVIDIA Developer blog posts](https://developer.nvidia.com/blog/author/raffaellobonghi/)
-    * [Benchmarking Camera Performance on Your Workstation with NVIDIA Isaac Sim](https://developer.nvidia.com/blog/benchmarking-camera-performance-on-your-workstation-with-nvidia-isaac-sim/)
-    * [Simulate and Localize a Husky Robot with NVIDIA Isaac](https://developer.nvidia.com/blog/simulate-and-localize-a-husky-robot-with-nvidia-isaac/)
-    * [Design Your Robot on Hardware-in-the-Loop with NVIDIA Jetson](https://developer.nvidia.com/blog/design-your-robot-on-hardware-in-the-loop-with-nvidia-jetson/)
-    * [Designing Robots with NVIDIA Isaac GEMs for ROS](https://developer.nvidia.com/blog/designing-robots-with-isaac-gems-for-ros/)
-* Developing webinar for NVIDIA Isaac ROS and Isaac SIM
+* I answer developers' questions on the [NVIDIA Isaac ROS forum](https://forums.developer.nvidia.com/c/agx-autonomous-machines/isaac/isaac-ros/600) and host [NVIDIA Isaac ROS Office Hours](https://www.youtube.com/playlist?list=PL3jK4xNnlCVePQFJ9zVOvMofngfK49xki).
+* [NVIDIA Developer blog posts](https://developer.nvidia.com/blog/author/raffaellobonghi/)
+  * [Benchmarking Camera Performance on Your Workstation with NVIDIA Isaac Sim](https://developer.nvidia.com/blog/benchmarking-camera-performance-on-your-workstation-with-nvidia-isaac-sim/)
+  * [Simulate and Localize a Husky Robot with NVIDIA Isaac](https://developer.nvidia.com/blog/simulate-and-localize-a-husky-robot-with-nvidia-isaac/)
+  * [Design Your Robot on Hardware-in-the-Loop with NVIDIA Jetson](https://developer.nvidia.com/blog/design-your-robot-on-hardware-in-the-loop-with-nvidia-jetson/)
+  * [Designing Robots with NVIDIA Isaac GEMs for ROS](https://developer.nvidia.com/blog/designing-robots-with-isaac-gems-for-ros/)
+* Webinars on NVIDIA Isaac ROS and Isaac Sim
   * Be an Isaac ROS DevOps Hero with Containerized Development
   * Pinpoint, 250 fps, ROS 2 Localization with vSLAM on Jetson
   * The NVIDIA Isaac Platform for the Robotics Industry
