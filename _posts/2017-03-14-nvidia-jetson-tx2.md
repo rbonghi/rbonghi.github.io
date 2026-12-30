@@ -4,9 +4,6 @@ excerpt: "A full review of the NVIDIA Jetson TX2. The first feeling with the new
 header:
   og_image_alt: "Jetson TX2 developer kit in its open box"
   teaser: /assets/review/NVIDIA-jetson-tx2/jetsonTX2.jpg
-related_urls:
-  - /review/e-con-systems-e-cam31_tx2/
-  - /interview/Interview-TheConstruct/
 categories:
   - Review
 tags:

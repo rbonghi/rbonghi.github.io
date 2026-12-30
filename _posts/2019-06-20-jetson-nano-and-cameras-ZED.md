@@ -8,8 +8,6 @@ header:
   video:
     id: hZXizvT1bLE
     provider: youtube
-related_urls:
-  - /review/jetson-nano-and-cameras-e-cam30_CUNANO/
 categories:
   - Review
 tags:

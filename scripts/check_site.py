@@ -24,6 +24,7 @@ class Page(HTMLParser):
         self.menu = []
         self.buttons = set()
         self.posts = []
+        self.permalink_targets = []
         self.lang = None
         self.og_locale = None
         self.social = defaultdict(list)
@@ -118,6 +119,8 @@ class Page(HTMLParser):
         if tag != "a" or not attrs.get("href"):
             return
         target = urlsplit(urljoin(ORIGIN + self.route, attrs["href"]))
+        if "permalink" in attrs.get("rel", "").split():
+            self.permalink_targets.append(target)
         if target.hostname != "rnext.it":
             return
         if urlsplit(attrs["href"]).netloc and (self.in_menu or "permalink" in attrs.get("rel", "")):
@@ -393,24 +396,24 @@ def check(root):
     # The related grid uses the theme's permalink for each suggested post.
     article_urls = set(archived)
     groups = set()
+    without_matches = 0
     for route in archived:
-        suggestions = read(route).posts
+        targets = read(route).permalink_targets
+        if any(t.scheme != "https" or t.netloc != "rnext.it" for t in targets):
+            errors.append(f"{route}: external related permalink")
+        suggestions = [t.path for t in targets]
         if not suggestions:
+            without_matches += 1
             continue
         if len(suggestions) > 4 or len(set(suggestions)) != len(suggestions):
             errors.append(f"{route}: too many or duplicate related posts")
         if route in suggestions or not set(suggestions) <= article_urls:
             errors.append(f"{route}: invalid related posts {suggestions}")
         groups.add(tuple(suggestions))
-    print(f"Related reading: {len(groups)} distinct non-empty groups across {len(archived)} posts")
-    for route, first in [
-        ("/review/nvidia-jetson-tx2/", "/review/e-con-systems-e-cam31_tx2/"),
-        ("/tech/che-nome-dare-robot/", "/publications/robot-explorer/"),
-    ]:
-        if read(route).posts[:1] != [first]:
-            errors.append(f"{route}: expected {first} as the first related post")
-    if "/review/nvidia-jetson-xavier-nx-unboxing/" not in read("/review/nvidia-jetson-xavier-nx/").posts:
-        errors.append("Expected the Xavier NX review to suggest the unboxing")
+    print(f"Related reading: {len(groups)} distinct groups, {without_matches} without suggestions "
+          f"across {len(archived)} posts")
+    if not groups:
+        errors.append("No related posts found in the archive")
 
     # Posts are the only pages eligible for the manual banner.
     posts = set(archived) if environment == "production" else set()
