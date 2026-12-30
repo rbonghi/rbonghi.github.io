@@ -1,0 +1,90 @@
+{%- assign locale = include.locale | default: site.locale -%}
+{%- assign visible = site.posts | where_exp: "item", "item.hidden != true" -%}
+{%- assign selected = "" | split: "," -%}
+{%- for url in page.related_urls -%}
+  {%- assign match = visible | where: "url", url | first -%}
+  {%- if match and url != page.url -%}
+    {%- unless selected contains url -%}
+      {%- assign selected = selected | push: url -%}
+    {%- endunless -%}
+  {%- endif -%}
+  {%- if selected.size == 4 -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+
+{%- if selected.size < 4 -%}
+  {% comment %}Index distinct whole words once per visible title. Spaces prevent substring matches.{% endcomment %}
+  {%- assign words = "" | split: "," -%}
+  {%- assign titles = "" | split: "," -%}
+  {%- for item in visible -%}
+    {%- assign tokens = item.title | replace: "_", "-" | slugify | split: "-" | uniq -%}
+    {%- assign title_key = tokens | join: " " | prepend: " " | append: " " -%}
+    {%- assign titles = titles | push: title_key -%}
+    {%- if item.url == page.url -%}{%- assign words = tokens -%}{%- endif -%}
+  {%- endfor -%}
+  {%- assign broad = visible.size | divided_by: 5 | at_least: 2 -%}
+  {%- assign specific = visible.size | divided_by: 10 | at_least: 2 -%}
+  {%- assign terms = "" | split: "," -%}
+  {%- assign weights = "" | split: "," -%}
+  {%- for word in words -%}
+    {%- assign numeric = word | plus: 0 | append: "" -%}
+    {%- if word.size < 3 or numeric == word -%}{%- continue -%}{%- endif -%}
+    {%- if word.size == 3 -%}
+      {%- assign suffix = word | slice: -1 -%}
+      {%- unless "0123456789" contains suffix -%}{%- continue -%}{%- endunless -%}
+    {%- endif -%}
+    {%- assign token = word | prepend: " " | append: " " -%}
+    {%- assign count = titles | where_exp: "heading", "heading contains token" | size -%}
+    {%- if count < 2 or count > specific -%}{%- continue -%}{%- endif -%}
+    {%- assign weight = visible.size | divided_by: count | at_most: 30 -%}
+    {%- assign terms = terms | push: token -%}
+    {%- assign weights = weights | push: weight -%}
+  {%- endfor -%}
+  {%- assign ranked = "" | split: "," -%}
+  {%- for item in visible -%}
+    {%- if item.url == page.url or selected contains item.url -%}{%- continue -%}{%- endif -%}
+    {%- assign score = 0 -%}
+    {%- assign other = titles[forloop.index0] -%}
+    {%- for term in terms -%}
+      {%- if other contains term -%}
+        {%- assign score = score | plus: weights[forloop.index0] -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- for tag in page.tags -%}
+      {%- unless item.tags contains tag -%}{%- continue -%}{%- endunless -%}
+      {%- assign count = site.tags[tag] | where_exp: "entry", "entry.hidden != true" | size -%}
+      {%- if count <= broad -%}
+        {%- assign score = score | plus: 8 -%}
+        {%- if count <= specific -%}{%- assign score = score | plus: 4 -%}{%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if score == 0 -%}{%- continue -%}{%- endif -%}
+    {%- for category in page.categories -%}
+      {%- if item.categories contains category -%}
+        {%- assign score = score | plus: 1 -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {% comment %}Sort by score, then newest first. Liquid sorts strings lexicographically.{% endcomment %}
+    {%- capture key -%}{{ score | plus: 1000 }}|{{ item.date | date: "%Y%m%d%H%M%S" }}|{{ item.url }}{%- endcapture -%}
+    {%- assign ranked = ranked | push: key -%}
+  {%- endfor -%}
+  {%- assign ranked = ranked | sort | reverse -%}
+  {%- for key in ranked -%}
+    {%- assign url = key | split: "|" | last -%}
+    {%- assign selected = selected | push: url -%}
+    {%- if selected.size == 4 -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+
+{% if selected.size > 0 %}
+  <div class="page__related">
+    {% include before-related.html %}
+    <h2 class="page__related-title">{{ site.data.ui-text[locale].related_label | default: "You May Also Enjoy" }}</h2>
+    <div class="grid__wrapper">
+      {% for url in selected %}
+        {% assign post = visible | where: "url", url | first %}
+        {% include archive-single.html locale=locale type="grid" %}
+      {% endfor %}
+    </div>
+  </div>
+{% endif %}

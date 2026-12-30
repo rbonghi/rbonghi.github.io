@@ -26,6 +26,30 @@ For a full rebuild, stop the server and run:
 JEKYLL_ENV=preview bundle exec jekyll serve --config _config.yml,_config.dev.yml
 ```
 
+## Related reading
+
+A post can put up to four internal post URLs first in its front matter:
+
+```yaml
+related_urls:
+  - /review/e-con-systems-e-cam31_tx2/
+  - /interview/Interview-TheConstruct/
+```
+
+Use the published paths, including case and trailing slashes. The grid skips
+missing, hidden, duplicate and self links. Leave out `related_urls` for fully
+automatic selection, or set `related: false` to hide the section.
+
+The `page__related.html` override learns terms from visible titles at build
+time. Each word counts once per title. Words must have at least four characters
+(or three ending in a digit, like TX2). Numbers alone do not count.
+A word shared by at most 10% of visible posts scores the number of visible
+posts divided by its frequency, capped at 30. A shared tag scores 12 up to
+10% and 8 up to 20%. Both cutoffs allow at least two posts. One or more
+shared categories add one point only after a topic matches. Newer posts
+win ties. The grid disappears if there are no matches. Use a full rebuild
+to refresh older posts after changing titles or tags.
+
 ## Icons in pull requests
 
 Use the theme's existing icon classes, for example `fab fa-x-twitter`.

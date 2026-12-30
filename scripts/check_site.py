@@ -25,6 +25,7 @@ class Page(HTMLParser):
         self.buttons = set()
         self.posts = []
         self.project_resources = []
+        self.permalink_targets = []
         self.lang = None
         self.og_locale = None
         self.social = defaultdict(list)
@@ -121,6 +122,8 @@ class Page(HTMLParser):
         if "project-resource" in attrs.get("class", "").split():
             self.project_resources.append(attrs["href"])
         target = urlsplit(urljoin(ORIGIN + self.route, attrs["href"]))
+        if "permalink" in attrs.get("rel", "").split():
+            self.permalink_targets.append(target)
         if target.hostname != "rnext.it":
             return
         if urlsplit(attrs["href"]).netloc and (self.in_menu or "permalink" in attrs.get("rel", "")):
@@ -404,6 +407,28 @@ def check(root):
         errors.append("Expected the two latest posts and the full archive link on the splash")
     if not archived or len(archived) != len(set(archived)):
         errors.append("Empty or duplicate Posts archive")
+
+    # The related grid uses the theme's permalink for each suggested post.
+    article_urls = set(archived)
+    groups = set()
+    without_matches = 0
+    for route in archived:
+        targets = read(route).permalink_targets
+        if any(t.scheme != "https" or t.netloc != "rnext.it" for t in targets):
+            errors.append(f"{route}: external related permalink")
+        suggestions = [t.path for t in targets]
+        if not suggestions:
+            without_matches += 1
+            continue
+        if len(suggestions) > 4 or len(set(suggestions)) != len(suggestions):
+            errors.append(f"{route}: too many or duplicate related posts")
+        if route in suggestions or not set(suggestions) <= article_urls:
+            errors.append(f"{route}: invalid related posts {suggestions}")
+        groups.add(tuple(suggestions))
+    print(f"Related reading: {len(groups)} distinct groups, {without_matches} without suggestions "
+          f"across {len(archived)} posts")
+    if not groups:
+        errors.append("No related posts found in the archive")
 
     # Posts are the only pages eligible for the manual banner.
     posts = set(archived) if environment == "production" else set()
