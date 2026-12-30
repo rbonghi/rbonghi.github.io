@@ -24,6 +24,7 @@ class Page(HTMLParser):
         self.menu = []
         self.buttons = set()
         self.posts = []
+        self.project_resources = []
         self.lang = None
         self.og_locale = None
         self.social = defaultdict(list)
@@ -117,6 +118,8 @@ class Page(HTMLParser):
             self.redirect = attrs.get("content", "invalid")
         if tag != "a" or not attrs.get("href"):
             return
+        if "project-resource" in attrs.get("class", "").split():
+            self.project_resources.append(attrs["href"])
         target = urlsplit(urljoin(ORIGIN + self.route, attrs["href"]))
         if target.hostname != "rnext.it":
             return
@@ -239,6 +242,7 @@ def check_collection_dates(root, pages, errors):
         if not sources:
             errors.append(f"No source documents found in {collection}")
         expected = []
+        resources = []
         for source in sources:
             header = source.read_text(encoding="utf-8").split("\n---", 1)[0]
             link = re.search(r"^permalink:[ \t]+(\S+)", header, re.M)
@@ -251,6 +255,10 @@ def check_collection_dates(root, pages, errors):
                 errors.append(f"{source}: missing page at {route}")
                 continue
             expected.append(route + "/")
+            if collection == "_project":
+                resource = re.search(r"^link:[ \t]+['\"]?([^\s'\"]+)", header, re.M)
+                if resource:
+                    resources.append(resource[1])
             dates = dict(re.findall(r"^(date|last_modified_at):[ \t]+['\"]?(\d{4}-\d\d-\d\d)\b", header, re.M))
             if "date" not in dates:
                 errors.append(f"{source}: missing explicit publication date")
@@ -265,6 +273,8 @@ def check_collection_dates(root, pages, errors):
         gallery = rendered.get("/" + collection[1:])
         if not gallery or gallery.posts != expected:
             errors.append(f"{collection}: unexpected gallery order or missing links")
+        if collection == "_project" and gallery and gallery.project_resources != resources[::-1]:
+            errors.append("Unexpected or missing project resource links")
     print(f"Checked {count} collection dates and gallery order.")
 
 

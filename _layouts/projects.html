@@ -1,0 +1,38 @@
+---
+layout: archive
+---
+{{ content }}
+
+{% assign projects = site.project | where_exp: "item", "item.hidden != true" | sort: "path" | reverse %}
+<div class="entries-grid">
+  {% for post in projects %}
+    <div class="grid__item">
+      <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+        {% assign teaser = post.header.teaser | default: site.teaser %}
+        {% if teaser %}
+          <div class="archive__item-teaser">
+            <img src="{{ teaser | relative_url }}" alt="">
+          </div>
+        {% endif %}
+        <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+          <a class="u-url" href="{{ post.url | relative_url }}" rel="permalink">{{ post.title | escape }}</a>
+        </h2>
+        {% include page__meta.html type="grid" %}
+        {% if post.excerpt %}
+          <p class="archive__item-excerpt p-summary" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>
+        {% endif %}
+        {% if post.link %}
+          {% assign host = post.link | split: '/' | slice: 2, 1 | first | remove_first: 'www.' %}
+          {% case host %}
+            {% when 'github.com' %}{% assign platform = 'GitHub' %}
+            {% when 'makerworld.com' %}{% assign platform = 'MakerWorld' %}
+            {% when 'thingiverse.com' %}{% assign platform = 'Thingiverse' %}
+            {% when 'grabcad.com' %}{% assign platform = 'GrabCAD' %}
+            {% else %}{% assign platform = host %}
+          {% endcase %}
+          <a class="btn btn--inverse project-resource" href="{{ post.link | escape }}">View on {{ platform | escape }}<span class="sr-only"> for {{ post.title | escape }}</span></a>
+        {% endif %}
+      </article>
+    </div>
+  {% endfor %}
+</div>
