@@ -1,6 +1,6 @@
 ---
-title: "IIT Intership in Genoa (IT)"
-excerpt: "Intership on humanoid robots in Genoa (IT)"
+title: "IIT Internship in Genoa (IT)"
+excerpt: "Internship on humanoid robots in Genoa (IT)"
 classes: wide
 header:
   og_image_alt: "The iCub humanoid robot with its arms extended"
@@ -13,7 +13,7 @@ categories:
 tags:
   - IIT
   - PhD
-  - Intership
+  - Internship
 ---
 
 {% include figure image_path="/assets/posts/Awards/IIT/Intership_IIT.jpg" alt="Robot iCub" caption="Robot iCub" %}

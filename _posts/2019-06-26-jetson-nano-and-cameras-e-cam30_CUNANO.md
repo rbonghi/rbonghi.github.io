@@ -12,7 +12,7 @@ categories:
   - Review
 tags:
   - NVIDIA
-  - e-consystem 
+  - e-con Systems
 ---
 
 In this second clip I test and try the [e-consystems e-CAM30_CUNANO Jetson Nano](https://www.e-consystems.com/nvidia-cameras/jetson-nano-cameras/3mp-mipi-camera.asp
