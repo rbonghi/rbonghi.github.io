@@ -9,7 +9,7 @@ header:
 categories:
   - Events
 tags:
-  - Meet up
+  - meetup
   - NVIDIA
 korea-meetup:
   - url: /assets/posts/2016-japan-meetup/00-jetson-meetup.jpg
