@@ -25,9 +25,17 @@ header:
       url: "/events"
 soloingegneria:
   - image_path: "/assets/websites/soloingegneria/pre-site.jpg"
+    url: "/assets/websites/soloingegneria/pre-site.jpg"
+    alt: "Soloingegneria with green and purple sidebars"
   - image_path: "/assets/websites/soloingegneria/pre-site_2.jpg"
+    url: "/assets/websites/soloingegneria/pre-site_2.jpg"
+    alt: "Soloingegneria with a blue header and grey menus"
   - image_path: "/assets/websites/soloingegneria/website_old.jpg"
+    url: "/assets/websites/soloingegneria/website_old.jpg"
+    alt: "Soloingegneria with a red header and a forum sidebar"
   - image_path: "/assets/websites/soloingegneria/website.jpg"
+    url: "/assets/websites/soloingegneria/website.jpg"
+    alt: "Soloingegneria with a black header and a two-column forum"
 ---
 
 Ciao, I'm Raffaello. I grew up in Rome and now live in Manchester. As a teenager I studied Greek and Latin at school and spent my evenings tinkering with electronics. I even took apart the family TV to see how it worked.
@@ -56,11 +64,10 @@ On Rnext I share my own projects and opinions.
 
 [Full career history on LinkedIn](https://www.linkedin.com/in/raffaello-bonghi/){: .btn .btn--info .btn--large}
 
-### NVIDIA · March 2021 to present
+### [NVIDIA](https://www.nvidia.com/)
 {: id="2021-mar---now---nvidia"}
 
-**Website:** [NVIDIA](https://www.nvidia.com/)<br/>
-**Location:** Remote
+*March 2021 – present · Remote*
 
 #### Technical Product Marketing Manager · March 2026 to present
 {: id="current-work"}
@@ -81,21 +88,19 @@ In 2025, I supported the ROS community at ROSCon UK in Edinburgh and ROSCon in S
 
 I worked with robotics startups across Europe, the Middle East, Africa and the US. I tested new Isaac ROS features and helped developers get started with them.
 
-### Arm and SeeChange · September 2019 to March 2021
+### [Arm](https://www.arm.com/) and SeeChange
 {: id="2019-sep---2021-mar---arm---ai-technology-engineer"}
 
-**Website:** [Arm](https://www.arm.com/)<br/>
-**Location:** Manchester, UK
+*September 2019 – March 2021 · Manchester, UK*
 
 #### AI Technology Engineer
 
 At Arm, I developed computer vision models to estimate depth from a single camera. I also explored how stereo cameras and lidar could be used for 3D localization. I continued in the same role at SeeChange, where I integrated computer vision models into a retail shelf monitoring system.
 
-### NTT DATA Italia · March 2017 to September 2019
+### [NTT DATA Italia](https://it.nttdata.com/)
 {: id="2017-mar--2019-sep---ntt-data-italia"}
 
-**Website:** [NTT DATA Italia](https://it.nttdata.com/)<br/>
-**Location:** Rome, Tokyo and Milan
+*March 2017 – September 2019 · Rome, Tokyo and Milan*
 
 #### Junior Consultant, then Consultant
 
@@ -149,48 +154,48 @@ Here are my latest awards. See the 🏆 [Awards](/awards/) page for the full lis
 ## Community & Volunteering
 {: id="volunteering"}
 
-### Organizer - ROSCon Italy
+### Organizer – [ROSCon Italy](https://roscon.ros.org/it/2026/)
+{: id="organizer---roscon-italy"}
 
-* **Date:** 3 November 2026
-* **Location:** Bologna, Italy
-* **Website:** [ROSCon Italy 2026](https://roscon.ros.org/it/2026/)
+*3 November 2026 · Bologna, Italy*
 
 I helped organize the first ROSCon in Italy, bringing together the Italian ROS community to share experiences, projects and ideas.
 
-### Co-founder - 🍕 Pizzarobotics
+### Co-founder – 🍕 [Pizzarobotics](https://pizzarobotics.org/)
 {: id="co-founder---pizza-pizzarobotics"}
 
-* **Date:** 2021 - present
-* **Website:** [pizzarobotics.org](https://pizzarobotics.org/)
+*2021 – present*
 
-We are Italian Makers. We make Robots. In Pizza we crust
+We are Italian Makers. We make Robots. In Pizza we crust.
 
 We're a collective of robotics professionals and enthusiasts.
 
-### Co-founder and Vice President - Officine Robotiche
+### Co-founder and Vice President – [Officine Robotiche](https://www.officinerobotiche.it)
 {: id="co-founder--vice-president---officine-robotiche"}
 
-* **Date:** 2015 - 2021
-* **Website:** [officinerobotiche.it](https://www.officinerobotiche.it)
+*2015 – 2021*
 
 We promoted robotics, new technologies and digital manufacturing through a nonprofit association.
 
-### Member of IEEE
+### Founder – [Minisumo.net](https://minisumo.net)
+{: id="founder-minisumonet"}
 
-From 2008 to 2022, I was a member of [IEEE](https://www.ieee.org/), including the [Robotics and Automation Society](https://www.ieee-ras.org/) and the [Control Systems Society](http://ieeecss.org/).
-
-### Founder minisumo.net
-
-* **Date:** 2003 - present
-* **Website:** [minisumo.net](https://minisumo.net)
+*2003 – present*
 
 I created a website for Italian minisumo and sumo robot competitions.
 
-### Founder Soloingegneria.com
+### Founder – Soloingegneria.com
+{: id="founder-soloingegneriacom"}
 
-* **Date:** 2006 - 2012
-* **Website:** soloingegneria.com (discontinued)
+*2006 – 2012 · Discontinued*
 
 I started an unofficial forum for computer and control engineering students at Sapienza University of Rome.
 
-{% include gallery id="soloingegneria" caption="Soloingegneria website" layout="half" %}
+{% include gallery id="soloingegneria" caption="Evolution of Soloingegneria.com (2006–2012)" layout="half" class="compact-gallery" %}
+
+### Member of [IEEE](https://www.ieee.org/)
+{: id="member-of-ieee"}
+
+*2008 – 2022*
+
+Member of the [Robotics and Automation Society](https://www.ieee-ras.org/) and the [Control Systems Society](http://ieeecss.org/).

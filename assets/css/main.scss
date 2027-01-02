@@ -35,3 +35,13 @@
   &:hover span, &:focus span { background: #ac1515; }
   &:focus-visible span { outline: 3px solid white; }
 }
+
+figure.compact-gallery > a {
+  width: calc(50% - 0.5em);
+}
+
+@media (min-width: 48em) {
+  figure.compact-gallery > a {
+    width: calc(25% - 0.75em);
+  }
+}
