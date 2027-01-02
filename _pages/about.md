@@ -50,7 +50,7 @@ When I'm away from the workbench, I'm usually kitesurfing or training at the gym
 
 ## Current work
 
-I'm a **Technical Marketing Engineer in AI and Robotics at NVIDIA**. I help developers use Isaac ROS and Isaac Sim through demos, technical articles and live Q&A sessions.
+I'm a **Technical Product Marketing Manager at NVIDIA**. I help developers use Isaac ROS and Isaac Sim through demos, technical articles and live Q&A sessions.
 
 On Rnext I share my own projects and opinions.
 
@@ -58,77 +58,76 @@ On Rnext I share my own projects and opinions.
 
 ## Experience
 
-For my full résumé, see [LinkedIn](https://www.linkedin.com/in/raffaello-bonghi/){: .btn .btn--info .btn--large}
+[Full career history on LinkedIn](https://www.linkedin.com/in/raffaello-bonghi/){: .btn .btn--info .btn--large}
 
-### 2021 Mar - NOW - NVIDIA
+### NVIDIA · March 2021 to present
+{: id="2021-mar---now---nvidia"}
 
 **Website:** [NVIDIA](https://www.nvidia.com/)<br/>
 **Location:** Remote
 
-#### 2022 Apr - NOW - Technical Marketing Engineer - AI & Robotics
+#### Technical Product Marketing Manager · March 2026 to present
 
-* I answer developers' questions on the [NVIDIA Isaac ROS forum](https://forums.developer.nvidia.com/c/agx-autonomous-machines/isaac/isaac-ros/600) and host [NVIDIA Isaac ROS Office Hours](https://www.youtube.com/playlist?list=PL3jK4xNnlCVePQFJ9zVOvMofngfK49xki).
-* [NVIDIA Developer blog posts](https://developer.nvidia.com/blog/author/raffaellobonghi/)
-  * [Benchmarking Camera Performance on Your Workstation with NVIDIA Isaac Sim](https://developer.nvidia.com/blog/benchmarking-camera-performance-on-your-workstation-with-nvidia-isaac-sim/)
-  * [Simulate and Localize a Husky Robot with NVIDIA Isaac](https://developer.nvidia.com/blog/simulate-and-localize-a-husky-robot-with-nvidia-isaac/)
-  * [Design Your Robot on Hardware-in-the-Loop with NVIDIA Jetson](https://developer.nvidia.com/blog/design-your-robot-on-hardware-in-the-loop-with-nvidia-jetson/)
-  * [Designing Robots with NVIDIA Isaac GEMs for ROS](https://developer.nvidia.com/blog/designing-robots-with-isaac-gems-for-ros/)
-* Webinars on NVIDIA Isaac ROS and Isaac Sim
-  * Be an Isaac ROS DevOps Hero with Containerized Development
-  * Pinpoint, 250 fps, ROS 2 Localization with vSLAM on Jetson
-  * The NVIDIA Isaac Platform for the Robotics Industry
-  * Migrating ROS-Based robot simulations from Ignition Gazebo to NVIDIA Isaac SIM
+I help developers test Physical AI applications in Isaac Sim and run them on Jetson. I write for the [NVIDIA Developer Blog](https://developer.nvidia.com/blog/author/raffaellobonghi/) and co-manage [NVIDIA Robotics Office Hours](https://youtube.com/playlist?list=PL3jK4xNnlCVc3OpBRY-WF4p3W9O9j_tB8).
 
-#### 2021 Mar - 2022 Apr - Developer Relations Manager - AI & Robotics
+In 2026, I supported the ROS community at ROSCon Global in Toronto and at ROSCon UK in Edinburgh, ROSCon Spain in Valencia and ROSCon Italy in Bologna.
 
-* I worked with many start-ups in EMEA and USA, supporting from technical and business aspects
-* Testing new capabilities on Isaac ROS
+#### Technical Marketing Engineer · August 2024 to February 2026
+{: id="2022-apr---now---technical-marketing-engineer---ai--robotics"}
 
-### 2019 Sep - 2021 Mar - ARM - AI Technology Engineer
+I helped developers troubleshoot Isaac ROS and worked on its documentation. I brought recurring questions from the [NVIDIA Isaac ROS forum](https://forums.developer.nvidia.com/c/agx-autonomous-machines/isaac/isaac-ros/600) to the engineering team. I co-managed [NVIDIA Robotics Office Hours](https://youtube.com/playlist?list=PL3jK4xNnlCVc3OpBRY-WF4p3W9O9j_tB8), where I answered developers' questions about perception and navigation live.
 
-**Website:** [ARM](https://www.arm.com/)<br/>
+In 2025, I supported the ROS community at ROSCon UK in Edinburgh and ROSCon in Singapore, where I shared practical examples with developers.
+
+#### Developer Relations · March 2021 to July 2024
+{: id="2021-mar---2022-apr---developer-relations-manager---ai--robotics"}
+
+I worked with robotics startups across Europe, the Middle East, Africa and the US. I tested new Isaac ROS features and helped developers get started with them.
+
+### Arm and SeeChange · September 2019 to March 2021
+{: id="2019-sep---2021-mar---arm---ai-technology-engineer"}
+
+**Website:** [Arm](https://www.arm.com/)<br/>
 **Location:** Manchester, UK
 
-* Use and make new models for Monocular Depth Estimation (MDE)
-* 3D localization using different technologies (Active and Passive Stereocameras, cams, lidars)
+#### AI Technology Engineer
 
-### 2017 Mar -2019 Sep - NTT Data Italia
+At Arm, I developed computer vision models to estimate depth from a single camera. I also explored how stereo cameras and lidar could be used for 3D localization. I continued in the same role at SeeChange, where I integrated computer vision models into a retail shelf monitoring system.
 
-**Website:** [NTT Data Italia](https://it.nttdata.com/)
+### NTT DATA Italia · March 2017 to September 2019
+{: id="2017-mar--2019-sep---ntt-data-italia"}
 
-#### 2018 Oct - 2019 Sep - AI Engineer
+**Website:** [NTT DATA Italia](https://it.nttdata.com/)
+
+**Junior Consultant, then Consultant · IoT, Robotics and AI**
+
+#### AI Engineer · October 2018 to September 2019
+{: id="2018-oct---2019-sep---ai-engineer"}
 
 **Location:** Milan, Italy
 
-Design a crawler to autonomous recognize technologies from text in Social media and Websites
+I built a web crawler and trained models to identify technologies mentioned on websites and social media. I packaged the service using Docker.
 
-* Use and Train NLP or NER to recognize sentences from text
-* Develop on Docker a service environment
-
-#### 2017 Sep - 2018 Sep - Robotics engineer
+#### Robotics Engineer · September 2017 to September 2018
+{: id="2017-sep---2018-sep---robotics-engineer"}
 
 **Location:** Tokyo, Japan
 
-Center of excellence project for connected vehicles robotics and AI<br/>
-Highlights:
+I led the development of an autonomous test vehicle, from sourcing components to writing and integrating the software. I integrated ROS and Autoware on the vehicle.
 
-* Design and setup autonomous vehicles
-* ROS integration and application with Autoware
-* Develop robotic services in automotive environments
+#### IoT and Robotics Engineer · March 2017 to September 2017
+{: id="2017-mar---2017-sep---iot-and-robotics-engineer"}
 
-#### 2017 Mar - 2017 Sep - IoT and Robotics Engineer
+**Location:** Rome, Italy
 
-**Location:** Rome, Italy *for* DICT laboratory for ENEL SpA
-
-* IoT research and scouting products in domestic and industrial environments
-* IoT analysis and design for new products
-* Control theory and cost optimization
+I evaluated connected devices for homes and industrial sites and worked on product design for Enel.
 
 ## Education
 
-### 2012-2016 - PhD in Automation
+### Doctoral research in automatic control · Sapienza University of Rome and Université Paris-Sud · 2012 to 2016
+{: id="2012-2016---phd-in-automation"}
 
-University of Rome "La Sapienza" - Italy **&** L2S, Supélec, Université Paris Sud XI - France
+My research focused on how to control a mobile robot when its controller receives measurements and updates its commands at discrete intervals. I completed the doctorate under a joint supervision agreement between Italy and France.
 
 **Thesis:** Non linear sampled-data for mobile robotics <br/>
 **Italian tutor:** Prof. Salvatore Monaco, DIAG, Sapienza <br/>
@@ -136,9 +135,10 @@ University of Rome "La Sapienza" - Italy **&** L2S, Supélec, Université Pari
 
 {% include download.html name="RaffaelloBonghi-PhDThesis.pdf" url="https://drive.google.com/file/d/1TNp8s2uOxqsOj7bFWZpiokMjhZxKKTDL/view?usp=sharing" %}
 
-### 2009-2012 - MSc in System and Control Engineering
+### Master's degree in Systems Engineering · Sapienza University of Rome · 2012
+{: id="2009-2012---msc-in-system-and-control-engineering"}
 
-University of Rome "La Sapienza"
+I built on my undergraduate work by studying how an autonomous mobile platform could interact with an augmented reality environment.
 
 **Thesis:** An autonomous mobile platform in an "Augmented reality" environment <br/>
 **Tutor:** Prof. Salvatore Monaco, DIAG, La Sapienza <br/>
@@ -146,9 +146,10 @@ University of Rome "La Sapienza"
 
 {% include download.html name="RaffaelloBonghi-MasterThesis.pdf" url="https://drive.google.com/file/d/1H0ccsGpOpcry1UA5jGtlmFmLlzJjmiXd/view?usp=sharing" %}
 
-### 2006-2009 - BSc in Automation and System Engineering
+### Bachelor's degree in Automation Engineering · Sapienza University of Rome · 2010
+{: id="2006-2009---bsc-in-automation-and-system-engineering"}
 
-University of Rome, "La Sapienza"
+For my thesis, I designed and built an autonomous mobile platform.
 
 **Thesis:** Design and Realization of an autonomous mobile platform <br/>
 **Tutor:** Prof. Salvatore Monaco, DIAG, La Sapienza <br/>
@@ -156,52 +157,65 @@ University of Rome, "La Sapienza"
 
 {% include download.html name="RaffaelloBonghi-BachelorThesis.pdf" url="https://drive.google.com/file/d/1QgnzAhhU5dSZTWwJZ41hChs65VMQpl_j/view?usp=sharing" %}
 
+### Professional qualification · Italy, 2014
+
+I passed the Italian State Examination for industrial engineers.
+
 ## Awards
 
-In this section the latest awards I received, for a full list open the 🏆 [award](/awards) page.
+Here are my latest awards. See the 🏆 [Awards](/awards/) page for the full list.
 
 {% include latest_posts_page limit=5 page="awards" %}
 
 ## Volunteering
 
-### Co-Founder - :pizza: Pizzarobotics
+### Organizer - ROSCon Italy
 
-* **Date:** 2021 - NOW
+* **Date:** 3 November 2026
+* **Location:** Bologna, Italy
+
+I volunteered as one of the organizers of ROSCon Italy 2026. On 3 November, we brought the Italian ROS community together in Bologna to share what we learned building robots with ROS.
+
+### Co-founder - 🍕 Pizzarobotics
+{: id="co-founder---pizza-pizzarobotics"}
+
+* **Date:** 2021 - present
 * **Website:** [pizzarobotics.org](https://pizzarobotics.org/)
 
 We are Italian Makers. We make Robots. In Pizza we crust
 
-Collective of professionals and high-level enthusiasts roboticist.
+We're a collective of robotics professionals and enthusiasts.
 
-### Co-Founder & Vice president - Officine Robotiche
+### Co-founder and Vice President - Officine Robotiche
+{: id="co-founder--vice-president---officine-robotiche"}
 
 * **Date:** 2015 - 2021
 * **Website:** [officinerobotiche.it](https://www.officinerobotiche.it)
 
-Officine Robotiche is a No-Profit Association promoting knowledge in the area of robotics, new technologies, and digital manufacturing.
+We promoted robotics, new technologies and digital manufacturing through a nonprofit association.
 
 ### Member of IEEE
 
 * **Date:** 2008 - 2022
 * **Website:** [ieee.org](https://www.ieee.org/)
 
-The Institute of Electrical and Electronics Engineers is a 501 professional association for electronic engineering.
+I was also a member of two IEEE societies.
 
-* [IEEE RAS member](https://www.ieee-ras.org/)
-* [IEEE CSS member](http://ieeecss.org/)
+* [IEEE Robotics and Automation Society](https://www.ieee-ras.org/)
+* [IEEE Control Systems Society](http://ieeecss.org/)
 
 ### Founder minisumo.net
 
-* **Date:**  2003 - NOW
+* **Date:** 2003 - present
 * **Website:** [minisumo.net](https://minisumo.net)
 
-Official Italian website for minisumo and sumo competitions
+I created a website for Italian minisumo and sumo robot competitions.
 
 ### Founder Soloingegneria.com
 
-* **Date:**  2006 - 2012
+* **Date:** 2006 - 2012
 * **Website:** soloingegneria.com (discontinued)
 
-Founder of the unofficial informatics and control theory engineers forum for Sapienza university of Rome
+I started an unofficial forum for computer and control engineering students at Sapienza University of Rome.
 
 {% include gallery id="soloingegneria" caption="Soloingegneria website" layout="half" %}
