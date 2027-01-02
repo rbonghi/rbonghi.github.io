@@ -50,7 +50,7 @@ When I'm away from the workbench, I'm usually kitesurfing or training at the gym
 
 On Rnext I share my own projects and opinions.
 
-[Experience](#experience) · [Education](#education) · [Awards](#awards) · [Volunteering](#volunteering)
+[Experience](#experience) · [Education](#education) · [Awards](#awards) · [Community & Volunteering](#volunteering)
 
 ## Experience
 
@@ -140,24 +140,22 @@ For my thesis, I designed and built an autonomous mobile platform.
 
 {% include download.html name="RaffaelloBonghi-BachelorThesis.pdf" url="https://drive.google.com/file/d/1QgnzAhhU5dSZTWwJZ41hChs65VMQpl_j/view?usp=sharing" %}
 
-### Professional qualification · Italy, 2014
-
-I passed the Italian State Examination for industrial engineers.
-
 ## Awards
 
 Here are my latest awards. See the 🏆 [Awards](/awards/) page for the full list.
 
 {% include latest_posts_page limit=5 page="awards" %}
 
-## Volunteering
+## Community & Volunteering
+{: id="volunteering"}
 
 ### Organizer - ROSCon Italy
 
 * **Date:** 3 November 2026
 * **Location:** Bologna, Italy
+* **Website:** [ROSCon Italy 2026](https://roscon.ros.org/it/2026/)
 
-I volunteered as one of the organizers of ROSCon Italy 2026. On 3 November, we brought the Italian ROS community together in Bologna to share what we learned building robots with ROS.
+I helped organize the first ROSCon in Italy, bringing together the Italian ROS community to share experiences, projects and ideas.
 
 ### Co-founder - 🍕 Pizzarobotics
 {: id="co-founder---pizza-pizzarobotics"}
@@ -179,13 +177,7 @@ We promoted robotics, new technologies and digital manufacturing through a nonpr
 
 ### Member of IEEE
 
-* **Date:** 2008 - 2022
-* **Website:** [ieee.org](https://www.ieee.org/)
-
-I was also a member of two IEEE societies.
-
-* [IEEE Robotics and Automation Society](https://www.ieee-ras.org/)
-* [IEEE Control Systems Society](http://ieeecss.org/)
+From 2008 to 2022, I was a member of [IEEE](https://www.ieee.org/), including the [Robotics and Automation Society](https://www.ieee-ras.org/) and the [Control Systems Society](http://ieeecss.org/).
 
 ### Founder minisumo.net
 
