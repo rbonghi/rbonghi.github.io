@@ -38,7 +38,7 @@ soloingegneria:
     alt: "Soloingegneria with a black header and a two-column forum"
 ---
 
-Ciao, I'm Raffaello. I grew up in Rome and now live in Manchester. As a teenager I studied Greek and Latin at school and spent my evenings tinkering with electronics. I even took apart the family TV to see how it worked.
+Ciao, I'm Raffaello. I grew up in 🛵 Rome and now live in Manchester. As a teenager I studied Greek and Latin at school and spent my evenings tinkering with electronics. I even took apart the family TV to see how it worked.
 
 My first robotics competitions were in [minisumo](/publications/robot-minisumo/). My robot had to find its opponent and push it out of the ring without driving over the edge itself. [Dark-Blade](/robot/dark-blade) was the last minisumo robot I built.
 
@@ -50,13 +50,11 @@ I went on to study automation at Sapienza University of Rome and Université Par
 
 In the minisumo ring, the edge was a line on the floor. Outside the ring, how does a robot tell how far it's moved or recognize a place it's visited before? That's one part of Physical AI I work on. In [this session on visual localization](/events/localization-with-vslam/), I explore how a robot can use stereo cameras to track its movement and map its surroundings.
 
-I've built [robots](/robot/) at very different scales. [Panther](https://rpanther.github.io/) is a tracked robot with a stereo camera. [nanosaur](https://nanosaur.ai/) is a tiny dinosaur you can 3D print and build yourself.
+I've built 🤖 [robots](/robot/) at very different scales. [Panther](https://rpanther.github.io/) is a tracked robot with a stereo camera. [nanosaur](https://nanosaur.ai/) is a tiny dinosaur you can 3D print and build yourself.
 
 I also write [open-source software](/project/). If you run `jtop` to see what's happening on your Jetson, you're using my [jetson-stats](https://github.com/rbonghi/jetson_stats) project. Other tools I've built include [ros-jetson-stats](https://github.com/rbonghi/ros_jetson_stats), [roboteq-control](https://github.com/rbonghi/roboteq_control) and [jetson-easy](https://github.com/rbonghi/jetson_easy).
 
 When I'm away from the workbench, I'm usually kitesurfing or training at the gym. Sometimes I come back with [a part I want to design and print](/sport/).
-
-On Rnext I share my own projects and opinions.
 
 [Experience](#experience) · [Education](#education) · [Awards](#awards) · [Community & Volunteering](#volunteering)
 
@@ -88,7 +86,7 @@ In 2025, I supported the ROS community at ROSCon UK in Edinburgh and ROSCon in S
 
 I worked with robotics startups across Europe, the Middle East, Africa and the US. I tested new Isaac ROS features and helped developers get started with them.
 
-### [Arm](https://www.arm.com/) and SeeChange
+### [Arm](https://www.arm.com/) and [SeeChange](https://seechange.com/)
 {: id="2019-sep---2021-mar---arm---ai-technology-engineer"}
 
 *September 2019 – March 2021 · Manchester, UK*
