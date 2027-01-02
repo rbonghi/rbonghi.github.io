@@ -36,6 +36,8 @@ My first robotics competitions were in [minisumo](/publications/robot-minisumo/)
 
 I went on to study automation at Sapienza University of Rome and Université Paris-Sud. My [PhD research](#2012-2016---phd-in-automation) focused on control systems for mobile robots.
 
+<a href="#experience" class="btn btn--info" onclick="window.gtag?.('event', 'resume_click')">View Résumé</a>
+
 ## From minisumo to Physical AI
 
 In the minisumo ring, the edge was a line on the floor. Outside the ring, how does a robot tell how far it's moved or recognize a place it's visited before? That's one part of Physical AI I work on. In [this session on visual localization](/events/localization-with-vslam/), I explore how a robot can use stereo cameras to track its movement and map its surroundings.
