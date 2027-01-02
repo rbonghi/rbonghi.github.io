@@ -130,7 +130,7 @@ pagination and Lunr, stop the server and restart without `--incremental`.
 The PR workflow always uses full builds.
 
 **Posts** opens the yearly archive at `/posts/`, with category and tag views.
-The splash shows the two latest posts. `/page2/` onwards keeps the original
+The splash shows the three latest posts. `/page2/` onwards keeps the original
 five-post pagination. `/blog/` redirects to `/posts/` as before.
 The original relative Install link targets `jetson_stats`; the documentation
 is hosted separately and isn't built by this repository.
