@@ -48,10 +48,6 @@ I also write [open-source software](/project/). If you run `jtop` to see what's 
 
 When I'm away from the workbench, I'm usually kitesurfing or training at the gym. Sometimes I come back with [a part I want to design and print](/sport/).
 
-## Current work
-
-I'm a **Technical Product Marketing Manager at NVIDIA**. I help developers use Isaac ROS and Isaac Sim through demos, technical articles and live Q&A sessions.
-
 On Rnext I share my own projects and opinions.
 
 [Experience](#experience) · [Education](#education) · [Awards](#awards) · [Volunteering](#volunteering)
@@ -67,6 +63,7 @@ On Rnext I share my own projects and opinions.
 **Location:** Remote
 
 #### Technical Product Marketing Manager · March 2026 to present
+{: id="current-work"}
 
 I help developers test Physical AI applications in Isaac Sim and run them on Jetson. I write for the [NVIDIA Developer Blog](https://developer.nvidia.com/blog/author/raffaellobonghi/) and co-manage [NVIDIA Robotics Office Hours](https://youtube.com/playlist?list=PL3jK4xNnlCVc3OpBRY-WF4p3W9O9j_tB8).
 
@@ -97,30 +94,16 @@ At Arm, I developed computer vision models to estimate depth from a single camer
 ### NTT DATA Italia · March 2017 to September 2019
 {: id="2017-mar--2019-sep---ntt-data-italia"}
 
-**Website:** [NTT DATA Italia](https://it.nttdata.com/)
+**Website:** [NTT DATA Italia](https://it.nttdata.com/)<br/>
+**Location:** Rome, Tokyo and Milan
 
-**Junior Consultant, then Consultant · IoT, Robotics and AI**
+#### Junior Consultant, then Consultant
 
-#### AI Engineer · October 2018 to September 2019
-{: id="2018-oct---2019-sep---ai-engineer"}
+I worked on IoT, robotics and artificial intelligence across Italy and Japan.
 
-**Location:** Milan, Italy
-
-I built a web crawler and trained models to identify technologies mentioned on websites and social media. I packaged the service using Docker.
-
-#### Robotics Engineer · September 2017 to September 2018
-{: id="2017-sep---2018-sep---robotics-engineer"}
-
-**Location:** Tokyo, Japan
-
-I led the development of an autonomous test vehicle, from sourcing components to writing and integrating the software. I integrated ROS and Autoware on the vehicle.
-
-#### IoT and Robotics Engineer · March 2017 to September 2017
-{: id="2017-mar---2017-sep---iot-and-robotics-engineer"}
-
-**Location:** Rome, Italy
-
-I evaluated connected devices for homes and industrial sites and worked on product design for Enel.
+* **Rome**{: id="2017-mar---2017-sep---iot-and-robotics-engineer"} – I researched IoT devices and worked on product design for Enel.
+* **Tokyo**{: id="2017-sep---2018-sep---robotics-engineer"} – I led the development of an autonomous vehicle using ROS and Autoware.
+* **Milan**{: id="2018-oct---2019-sep---ai-engineer"} – I developed NLP models to identify emerging technologies from websites and social media.
 
 ## Education
 
