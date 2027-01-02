@@ -403,8 +403,8 @@ def check(root):
         destination = f"/interview/{slug}/"
         read(destination)
         read(f"/interview/{slug}-copy/", redirect_to=destination)
-    if home.posts != archived[:2] or "/posts/" not in home.links:
-        errors.append("Expected the two latest posts and the full archive link on the splash")
+    if home.posts != archived[:3] or "/posts/" not in home.links:
+        errors.append("Expected the three latest posts and the full archive link on the splash")
     if not archived or len(archived) != len(set(archived)):
         errors.append("Empty or duplicate Posts archive")
 
